@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-27T19:27-08:00",
+ "updated": "2026-11-28T06:11-08:00",
  "baseline": "2026-11-27",
- "count": 197,
+ "count": 194,
  "source_counts": {
-  "Fairytale Town": 50,
-  "Old Sacramento": 61,
+  "Fairytale Town": 49,
+  "Old Sacramento": 59,
   "Historic Folsom": 60,
   "Downtown Davis": 33,
   "Visit Davis": 24,
@@ -12,65 +12,6 @@
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "52da59d5c8c1",
-   "title": "Story Time in the Story Center",
-   "start": "2026-11-27T11:00",
-   "end": "2026-11-27T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-4/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in November for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "78790da5c85c",
-   "title": "Nick Guerra – Live Comedy",
-   "start": "2026-11-27T19:00",
-   "end": "2026-11-27T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/nick-guerra-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-30.jpg",
-   "cost": "",
-   "description": "Nick Guerra is definitely a comedian that will catch you off guard BUT in a good way.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3a51481b0162",
-   "title": "Nick Guerra – Live Comedy",
-   "start": "2026-11-27T21:30",
-   "end": "2026-11-27T23:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/nick-guerra-live-comedy-2/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-301.jpg",
-   "cost": "",
-   "description": "Nick Guerra is definitely a comedian that will catch you off guard BUT in a good way.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "81234fd71104",
    "title": "Small Business Saturday Historic Folsom",
