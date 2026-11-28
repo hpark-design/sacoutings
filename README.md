@@ -1,0 +1,67 @@
+# 🌳 SacOutings — things to do around Sacramento
+
+A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom,
+Citrus Heights, and — with a Ticketmaster key — the whole region within 40 miles) and
+makes it easy to find **date night** ideas, **family & kids** outings, and **free** events.
+
+- `scraper/fetch_events.py` — pulls events from public calendars, tags them, remembers
+  when each one first appeared (for the "NEW" badge), and writes `site/data/`.
+  Standard-library Python only; nothing to install.
+- `site/` — the website (plain HTML/CSS/JS, no build step).
+- `.github/workflows/update-and-deploy.yml` — runs the scraper twice a day and
+  publishes the site to GitHub Pages, so new events keep showing up on their own.
+
+## Run it on your computer
+
+```bash
+python3 scraper/fetch_events.py
+python3 -m http.server 8123 --directory site
+```
+
+Then open http://localhost:8123
+
+## Publish it live (free, on GitHub Pages)
+
+1. Create a free account at https://github.com and a new **public** repository
+   (e.g. `sacoutings`). Don't add a README.
+2. Push this folder to it:
+   ```bash
+   git remote add origin https://github.com/<your-username>/sacoutings.git
+   git push -u origin main
+   ```
+3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+4. **Actions** tab → "Update events and deploy site" → **Run workflow**.
+   When it finishes, the site is live at `https://<your-username>.github.io/sacoutings/`.
+
+From then on it refreshes automatically every morning and afternoon.
+
+### Optional: many more events via Ticketmaster (recommended)
+
+Concerts, Kings games, theater, Disney on Ice, etc. come from the free Ticketmaster
+Discovery API.
+
+1. Sign up at https://developer-acct.ticketmaster.com/user/register and copy your
+   **Consumer Key**.
+2. In your GitHub repo: **Settings → Secrets and variables → Actions → New repository
+   secret**. Name: `TICKETMASTER_API_KEY`, value: your key.
+3. Run the workflow again.
+
+### Optional: your own domain
+
+Buy a domain (e.g. `sacoutings.com`), then in **Settings → Pages → Custom domain** enter
+it and follow GitHub's DNS instructions.
+
+## Adding more event sources
+
+Many local organizations use the WordPress "The Events Calendar" plugin. If
+`https://<their-site>/wp-json/tribe/events/v1/events` shows JSON, add the site to
+`TRIBE_SOURCES` at the top of `scraper/fetch_events.py`. City calendars built on
+CivicPlus can be added to `CIVICPLUS_SOURCES` if their
+`/RSSFeed.aspx?ModID=58&CID=All-calendar.xml` feed loads.
+
+## Notes
+
+- GitHub pauses scheduled workflows in repositories with no activity for 60 days; the
+  bot's daily data commits normally count as activity, but if updates ever stop, open
+  the Actions tab and re-enable the workflow.
+- If one source is down, the scraper keeps that source's events from the previous run.

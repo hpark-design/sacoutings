@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SacOutings — Date nights &amp; family days around Sacramento</title>
+  <meta name="description" content="Find things to do in Sacramento and nearby: date night ideas, family and kids events, free events, concerts, festivals and more. Updated daily.">
+  <meta property="og:title" content="SacOutings — things to do around Sacramento">
+  <meta property="og:description" content="Date nights, family days, free events and more around Sacramento. Updated daily.">
+  <meta name="theme-color" content="#1f4d3a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌳</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <a class="brand" href="./">🌳 SacOutings</a>
+      <h1>What should we do?</h1>
+      <p class="lede">Date nights, family days and free fun around Sacramento, Davis, Folsom and nearby — gathered from local calendars and refreshed every day.</p>
+
+      <div class="who" role="tablist" aria-label="Who's going">
+        <button role="tab" data-who="all" aria-selected="true"><span>✨</span> Everything</button>
+        <button role="tab" data-who="date-night" aria-selected="false"><span>💞</span> Date night</button>
+        <button role="tab" data-who="family" aria-selected="false"><span>👨‍👩‍👧</span> Family &amp; kids</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filters" aria-label="Filters">
+      <div class="row">
+        <label class="search">
+          <span class="sr-only">Search events</span>
+          <input id="q" type="search" placeholder="Search: jazz, pumpkin, museum, Folsom…" autocomplete="off">
+        </label>
+        <select id="when" aria-label="When">
+          <option value="today">Today</option>
+          <option value="tomorrow">Tomorrow</option>
+          <option value="weekend">This weekend</option>
+          <option value="week" selected>Next 7 days</option>
+          <option value="month">Next 30 days</option>
+          <option value="any">Anytime</option>
+        </select>
+        <select id="area" aria-label="Area"><option value="">All areas</option></select>
+      </div>
+      <div class="row toggles">
+        <label class="toggle"><input type="checkbox" id="free"> <span>Free only</span></label>
+        <label class="toggle"><input type="checkbox" id="new"> <span>New this week</span></label>
+        <div class="chips" id="cats" aria-label="Categories"></div>
+      </div>
+    </section>
+
+    <p class="summary" id="summary" aria-live="polite"></p>
+    <section id="results"></section>
+    <div class="more"><button id="more" hidden>Show more events</button></div>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="updated"></p>
+    <p>Events come from public calendars: <span id="sources"></span>. Always check the event's own page before you go — times and prices can change.</p>
+    <p>Know a local calendar we should include? Add it to <code>scraper/fetch_events.py</code>.</p>
+  </footer>
+
+  <script src="data/events.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
