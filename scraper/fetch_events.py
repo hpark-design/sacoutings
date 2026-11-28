@@ -56,10 +56,21 @@ TRIBE_SOURCES = [
     {"name": "Visit Davis", "base": "https://www.visitdavis.org", "default_city": "Davis"},
 ]
 
-# CivicPlus city calendars (RSS). Add more cities whose RSS endpoint responds.
-CIVICPLUS_SOURCES = [
-    {"name": "City of Citrus Heights", "base": "https://www.citrusheights.net", "default_city": "Citrus Heights"},
-]
+# CivicPlus city calendars (RSS). Before adding a city, check its /robots.txt:
+# only add it if /RSSFeed.aspx is NOT disallowed.
+# (Citrus Heights was removed because its robots.txt disallows /RSSFeed.aspx.)
+CIVICPLUS_SOURCES = []
+
+# ---------------------------------------------------------------------------
+# Opt-outs. If an organizer asks to be removed, add them here and push.
+#   BLOCKED_SOURCES:    source names exactly as in the lists above (stops fetching entirely)
+#   BLOCKED_EVENT_TEXT: any event whose title or link contains one of these is dropped
+# ---------------------------------------------------------------------------
+BLOCKED_SOURCES = set()
+BLOCKED_EVENT_TEXT = []
+
+# Shown descriptions are kept to a short teaser; the full text stays on the organizer's site.
+TEASER_CHARS = 160
 
 # Titles matching this are civic business, not things to do.
 SKIP_TITLE_RE = re.compile(
@@ -403,6 +414,21 @@ def dedupe(events):
     return out
 
 
+def teaser(text, limit=TEASER_CHARS):
+    """First sentence (or two short ones) of a description, at most `limit` characters."""
+    text = (text or "").strip()
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if len(out) + len(sentence) + 1 > limit:
+            break
+        out = (out + " " + sentence).strip()
+    if not out:
+        out = text[:limit].rsplit(" ", 1)[0].rstrip(",;:-–") + "…"
+    return out
+
+
 def main():
     now = dt.datetime.now(TZ)
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -415,6 +441,8 @@ def main():
     jobs = [(s["name"], lambda s=s: fetch_tribe(s, today, horizon)) for s in TRIBE_SOURCES]
     jobs += [(s["name"], lambda s=s: fetch_civicplus(s, today, horizon)) for s in CIVICPLUS_SOURCES]
     jobs.append(("Ticketmaster", lambda: fetch_ticketmaster(now, horizon)))
+    jobs = [(name, job) for name, job in jobs if name not in BLOCKED_SOURCES]
+    known_sources = {name for name, _ in jobs}
 
     all_events, source_counts, failures = [], {}, []
     for name, job in jobs:
@@ -440,6 +468,12 @@ def main():
     for ev in all_events:
         if not ev["title"] or SKIP_TITLE_RE.search(ev["title"]):
             continue
+        # Drop removed/blocked sources (also clears their old events from previous runs).
+        if ev.get("source") not in known_sources:
+            continue
+        haystack = (ev["title"] + " " + ev.get("url", "")).lower()
+        if any(b.lower() in haystack for b in BLOCKED_EVENT_TEXT):
+            continue
         # Drop events that already ended, or start past the horizon.
         if (ev["end"] or ev["start"])[:10] < today_str or ev["start"][:10] > horizon.strftime("%Y-%m-%d"):
             continue
@@ -453,6 +487,7 @@ def main():
     out = dedupe(out)
     for ev in out:
         ev.pop("category_text", None)
+        ev["description"] = teaser(ev["description"])
     out.sort(key=lambda e: (e["start"], e["title"]))
 
     if not out and previous.get("events"):

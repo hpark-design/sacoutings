@@ -1,7 +1,7 @@
 # 🌳 SacOutings — things to do around Sacramento
 
 A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom,
-Citrus Heights, and — with a Ticketmaster key — the whole region within 40 miles) and
+and — with a Ticketmaster key — the whole region within 40 miles) and
 makes it easy to find **date night** ideas, **family & kids** outings, and **free** events.
 
 - `scraper/fetch_events.py` — pulls events from public calendars, tags them, remembers
@@ -58,6 +58,17 @@ Many local organizations use the WordPress "The Events Calendar" plugin. If
 `TRIBE_SOURCES` at the top of `scraper/fetch_events.py`. City calendars built on
 CivicPlus can be added to `CIVICPLUS_SOURCES` if their
 `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml` feed loads.
+
+## Removal requests and good-citizen rules
+
+- **Organizer asks to be removed?** In `scraper/fetch_events.py`, add the source name to
+  `BLOCKED_SOURCES` (stops fetching it entirely) or a word from the event's title/link to
+  `BLOCKED_EVENT_TEXT` (drops just that event). Commit and push; the next update applies it.
+  Requests arrive as GitHub Issues on the repository (linked in the site footer).
+- **Before adding a new source**, check its `/robots.txt` and terms of use. Only add it if
+  the feed path isn't disallowed and the terms don't forbid automated access.
+- Descriptions are trimmed to a short teaser (`TEASER_CHARS`), with "Details" linking to
+  the organizer's own page.
 
 ## Notes
 
