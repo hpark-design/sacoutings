@@ -1,217 +1,17 @@
 {
- "updated": "2026-11-28T13:54-08:00",
+ "updated": "2026-11-29T06:13-08:00",
  "baseline": "2026-11-27",
- "count": 194,
+ "count": 186,
  "source_counts": {
-  "Fairytale Town": 49,
-  "Old Sacramento": 59,
-  "Historic Folsom": 60,
+  "Fairytale Town": 46,
+  "Old Sacramento": 57,
+  "Historic Folsom": 57,
   "Downtown Davis": 33,
   "Visit Davis": 24,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "81234fd71104",
-   "title": "Small Business Saturday Historic Folsom",
-   "start": "2026-11-28T00:00",
-   "end": "2026-11-28T23:59",
-   "all_day": true,
-   "venue": "600-900 Blocks of Sutter Street",
-   "address": "Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/small-business-saturday-historic-folsom-2/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2024/08/cute-family-resized-e1741299648482.jpg",
-   "cost": "",
-   "description": "🎉 Celebrate Small Business Saturday in Historic Folsom! 🎉 📅 Saturday, November 28 | All Day | Historic Folsom District Shop small. Support big.",
-   "source": "Historic Folsom",
-   "tags": [
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "db871f16ec8e",
-   "title": "Davis Farmers Market",
-   "start": "2026-11-28T08:00",
-   "end": "2026-11-28T13:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2026-11-28/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3a000f6d95b8",
-   "title": "Farmers Market in the Plaza",
-   "start": "2026-11-28T08:00",
-   "end": "2026-11-28T13:00",
-   "all_day": false,
-   "venue": "Sutter Street Plaza – Railroad Turntable",
-   "address": "Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/farmers-market-in-the-plaza-5-4-2-3-2-2-2/2026-11-28/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/06/FarmersMarket-Option-4.png",
-   "cost": "Free",
-   "description": "🌿 Shop Fresh. Shop Local. Every Saturday! 🌿 Same Saturday tradition. New stewardship. Kindness leads the way.",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
-    "free",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3b5aab1cbee7",
-   "title": "Saturday Morning Skate School",
-   "start": "2026-11-28T08:30",
-   "end": "2026-11-28T10:30",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/saturday-morning-skate-school/2026-11-28/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2025/10/KidsThumbs-up-EDIT-EDIT-1.jpg",
-   "cost": "",
-   "description": "Skate Classes 2026–2027 Make the most of your time on the ice this holiday season!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "b0686ead1af4",
-   "title": "Holiday Gift Wrapping",
-   "start": "2026-11-28T11:00",
-   "end": "2026-11-28T17:00",
-   "all_day": false,
-   "venue": "Elevate Athleisure",
-   "address": "709 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/6302/2026-11-28/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/wrappingflyer.jpeg",
-   "cost": "",
-   "description": "🎁🎄 HOLIDAY GIFT WRAPPING IN HISTORIC FOLSOM! 🎄🎁 Make your holiday season a little merrier and your gift-giving a whole lot easier!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "47851d353294",
-   "title": "Tractor Tales",
-   "start": "2026-11-28T11:00",
-   "end": "2026-11-28T11:20",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/tractor-tales-11/2026-11-28/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/01/Website-Calendar-Images-623-x-265-px-14.png",
-   "cost": "",
-   "description": "Join us on November 28 & 29 at 11am in the Story Center Classroom for Tractor Tales featuring Oliver, the eclectus parrot!",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "2b870fac174a",
-   "title": "Theater Show: Three Little Pigs",
-   "start": "2026-11-28T13:00",
-   "end": "2026-11-28T13:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/theater-show-three-little-pigs-6/2026-11-28/1/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/04/Website-Banner-NorCal-Theater-Shows-3.png",
-   "cost": "",
-   "description": "Join us for a magical, original fairytale performance created especially for young audiences this weekend in the Children’s Theater, thanks to NorCal Arts!",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "6b39445d7a6f",
-   "title": "Theater Show: Three Little Pigs",
-   "start": "2026-11-28T14:00",
-   "end": "2026-11-28T14:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/theater-show-three-little-pigs-6/2026-11-28/2/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/04/Website-Banner-NorCal-Theater-Shows-3.png",
-   "cost": "",
-   "description": "Join us for a magical, original fairytale performance created especially for young audiences this weekend in the Children’s Theater, thanks to NorCal Arts!",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "849f6f445d83",
-   "title": "Nick Guerra – Live Comedy",
-   "start": "2026-11-28T19:00",
-   "end": "2026-11-28T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/nick-guerra-live-comedy-3/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-302.jpg",
-   "cost": "",
-   "description": "Nick Guerra is definitely a comedian that will catch you off guard BUT in a good way.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "855cef671358",
-   "title": "Nick Guerra – Live Comedy",
-   "start": "2026-11-28T21:30",
-   "end": "2026-11-28T23:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/nick-guerra-live-comedy-4/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-303.jpg",
-   "cost": "",
-   "description": "Nick Guerra is definitely a comedian that will catch you off guard BUT in a good way.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "2eaa7161065f",
    "title": "Déjà Vuu Vintage Market",
@@ -3902,6 +3702,47 @@
     "free"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "7f6d739a7673",
+   "title": "Davis Farmers Market",
+   "start": "2027-02-27T08:00",
+   "end": "2027-02-27T13:00",
+   "all_day": false,
+   "venue": "Central Park",
+   "address": "301 C St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-27/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
+   "cost": "",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "62ed6a2a30ee",
+   "title": "Farmers Market in the Plaza",
+   "start": "2027-02-27T08:00",
+   "end": "2027-02-27T13:00",
+   "all_day": false,
+   "venue": "Sutter Street Plaza – Railroad Turntable",
+   "address": "Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/farmers-market-in-the-plaza-5-4-2-3-2-2-2/2027-02-27/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/06/FarmersMarket-Option-4.png",
+   "cost": "Free",
+   "description": "🌿 Shop Fresh. Shop Local. Every Saturday! 🌿 Same Saturday tradition. New stewardship. Kindness leads the way.",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-11-29"
   }
  ]
 }
