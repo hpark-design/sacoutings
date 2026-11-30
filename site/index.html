@@ -7,62 +7,73 @@
   <meta name="description" content="Find things to do in Sacramento and nearby: date night ideas, family and kids events, free events, concerts, festivals and more. Updated daily.">
   <meta property="og:title" content="SacOutings — things to do around Sacramento">
   <meta property="og:description" content="Date nights, family days, free events and more around Sacramento. Updated daily.">
-  <meta name="theme-color" content="#1f4d3a">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌳</text></svg>">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <a class="brand" href="./">🌳 SacOutings</a>
-      <h1>What should we do?</h1>
-      <p class="lede">Date nights, family days and free fun around Sacramento, Davis, Folsom and nearby — gathered from local calendars and refreshed every day.</p>
-
-      <div class="who" role="tablist" aria-label="Who's going">
-        <button role="tab" data-who="all" aria-selected="true"><span>✨</span> Everything</button>
-        <button role="tab" data-who="date-night" aria-selected="false"><span>💞</span> Date night</button>
-        <button role="tab" data-who="family" aria-selected="false"><span>👨‍👩‍👧</span> Family &amp; kids</button>
-      </div>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" id="home-link"><span aria-hidden="true">🌳</span> SacOutings</a>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search events</span>
+        <input id="q" type="search" placeholder="Search events, places, things to do" autocomplete="off">
+      </label>
+      <button class="saved-btn" id="saved-btn" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        <span>Saved</span> <span class="count" id="saved-count">0</span>
+      </button>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="filters" aria-label="Filters">
-      <div class="row">
-        <label class="search">
-          <span class="sr-only">Search events</span>
-          <input id="q" type="search" placeholder="Search: jazz, pumpkin, museum, Folsom…" autocomplete="off">
-        </label>
-        <select id="when" aria-label="When">
+    <nav class="cats" id="cats" aria-label="Categories"></nav>
+
+    <div class="pills" aria-label="Filters">
+      <label class="pill select">
+        <span class="sr-only">When</span>
+        <select id="when">
+          <option value="">Any date</option>
           <option value="today">Today</option>
           <option value="tomorrow">Tomorrow</option>
           <option value="weekend">This weekend</option>
-          <option value="week" selected>Next 7 days</option>
+          <option value="week">Next 7 days</option>
           <option value="month">Next 30 days</option>
-          <option value="any">Anytime</option>
         </select>
-        <select id="area" aria-label="Area"><option value="">All areas</option></select>
-      </div>
-      <div class="row toggles">
-        <label class="toggle"><input type="checkbox" id="free"> <span>Free only</span></label>
-        <label class="toggle"><input type="checkbox" id="new"> <span>New this week</span></label>
-        <div class="chips" id="cats" aria-label="Categories"></div>
-      </div>
-    </section>
+      </label>
+      <label class="pill select">
+        <span class="sr-only">Area</span>
+        <select id="area"><option value="">All areas</option></select>
+      </label>
+      <button type="button" class="pill" id="free" aria-pressed="false">Free</button>
+      <button type="button" class="pill" id="new" aria-pressed="false">New this week</button>
+    </div>
 
-    <p class="summary" id="summary" aria-live="polite"></p>
-    <section id="results"></section>
-    <div class="more"><button id="more" hidden>Show more events</button></div>
+    <section id="home" aria-label="Featured events"></section>
+
+    <section id="list" hidden>
+      <div class="list-head">
+        <h1 id="list-title">Events</h1>
+        <button type="button" class="link" id="clear">Clear filters</button>
+      </div>
+      <p class="summary" id="summary" aria-live="polite"></p>
+      <div id="results"></div>
+      <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+    </section>
   </main>
 
   <footer class="wrap foot">
     <p id="updated"></p>
-    <p>Event listings come from public calendars published by <span id="sources"></span>. Descriptions and images belong to their organizers; follow “Details” for the full listing, and always check the organizer's page before you go — times and prices can change.</p>
+    <p>Event listings come from public calendars published by <span id="sources"></span>. Descriptions and images belong to their organizers; follow an event's link for the full listing, and always check the organizer's page before you go — times and prices can change.</p>
     <p>SacOutings is an independent community guide and is not affiliated with, endorsed by, or sponsored by any venue or organization listed here.</p>
     <p><strong>Organizers:</strong> want a listing corrected or removed, or your calendar excluded? <a href="https://github.com/hpark-design/sacoutings/issues/new?title=Listing%20request" target="_blank" rel="noopener">Send a request</a> and we'll take care of it promptly.</p>
   </footer>
 
   <script src="data/events.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
