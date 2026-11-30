@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Explore 916">
+  <title>Explore 916</title>
+  <!-- Map pin -->
+  <path fill="#1f4d3a" d="M24 1.5C12.7 1.5 3.6 10.4 3.6 21.4c0 13.6 17.1 24.2 19.2 25.4a2.3 2.3 0 0 0 2.4 0c2.1-1.2 19.2-11.8 19.2-25.4C44.4 10.4 35.3 1.5 24 1.5z"/>
+  <!-- Small sun/spark above the numbers: "explore" -->
+  <circle cx="24" cy="10.2" r="2.2" fill="#f2b544"/>
+  <!-- 916 -->
+  <text x="24" y="27.6" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="-0.6" fill="#ffffff">916</text>
+</svg>

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Sacramento Events Finder - aggregator.
+Explore 916 (Sacramento events) - aggregator.
 
 Pulls upcoming events from public event feeds around the Sacramento region,
 normalizes them, tags them (date night, family, free, ...), remembers when each
@@ -35,7 +35,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "site", "data")
 TZ = ZoneInfo("America/Los_Angeles")
-USER_AGENT = "SacramentoEventsFinder/1.0 (community events aggregator)"
+USER_AGENT = "Explore916/1.0 (community events aggregator)"
 DAYS_AHEAD = int(os.environ.get("DAYS_AHEAD", "90"))
 
 # Sacramento city center, used for Ticketmaster radius search.

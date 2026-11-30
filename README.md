@@ -1,4 +1,4 @@
-# 🌳 SacOutings — things to do around Sacramento
+# Explore 916 — things to do around Sacramento
 
 A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom,
 and — with a Ticketmaster key — the whole region within 40 miles) and
@@ -48,7 +48,7 @@ Discovery API.
 
 ### Optional: your own domain
 
-Buy a domain (e.g. `sacoutings.com`), then in **Settings → Pages → Custom domain** enter
+Buy a domain (e.g. `explore916.com`), then in **Settings → Pages → Custom domain** enter
 it and follow GitHub's DNS instructions.
 
 ## Adding more event sources

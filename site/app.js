@@ -172,7 +172,7 @@
     { title: "Date night ideas", opts: { topic: "date-night", when: "2weeks" }, see: { topic: "date-night", when: "month" } },
     { title: "Family days out", opts: { topic: "family", when: "2weeks" }, see: { topic: "family", when: "month" } },
     { title: "Free things to do", opts: { topic: "free", when: "month" } },
-    { title: "Just added", sub: () => "New on SacOutings this week", opts: { new: true } },
+    { title: "Just added", sub: () => "New on Explore 916 this week", opts: { new: true } },
   ];
 
   function renderHome() {
@@ -239,8 +239,8 @@
   function icsFor(e) {
     const stamp = (iso) => iso.replace(/[-:]/g, "").slice(0, 13) + "00";
     const escI = (s) => String(s || "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
-    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//SacOutings//EN", "BEGIN:VEVENT",
-      `UID:${e.id}@sacoutings`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`];
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Explore 916//EN", "BEGIN:VEVENT",
+      `UID:${e.id}@explore916`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`];
     if (e.all_day) {
       lines.push(`DTSTART;VALUE=DATE:${e._startDay.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${addDays(e._endDay, 1).replace(/-/g, "")}`);
     } else {
