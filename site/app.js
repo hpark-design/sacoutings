@@ -277,7 +277,15 @@
     $("#free").setAttribute("aria-pressed", String(state.free));
     $("#new").setAttribute("aria-pressed", String(state.new));
     $("#saved-btn").setAttribute("aria-pressed", String(state.saved));
+    const tab = state.saved ? "saved" : state.q ? "search" : "home";
+    document.querySelectorAll(".tabbar [data-tab]").forEach((b) => b.toggleAttribute("aria-current", b.dataset.tab === tab));
+    updateSavedCount();
+  }
+  function updateSavedCount() {
     $("#saved-count").textContent = saved.size;
+    const dot = $("#tab-saved-count");
+    dot.textContent = saved.size;
+    dot.hidden = saved.size === 0;
   }
   const update = (patch) => { Object.assign(state, { title: "" }, patch, { shown: PAGE }); render(); window.scrollTo({ top: 0 }); };
   const reset = () => update({ ...DEFAULTS });
@@ -295,6 +303,13 @@
   $("#new").addEventListener("click", () => update({ new: !state.new }));
   $("#saved-btn").addEventListener("click", () => update(state.saved ? { ...DEFAULTS } : { ...DEFAULTS, saved: true }));
   $("#clear").addEventListener("click", reset);
+  // Phone tab bar
+  document.querySelector(".tabbar").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-tab]"); if (!b) return;
+    if (b.dataset.tab === "home") reset();
+    else if (b.dataset.tab === "saved") update(state.saved ? { ...DEFAULTS } : { ...DEFAULTS, saved: true });
+    else { if (state.saved) update({ ...DEFAULTS }); window.scrollTo({ top: 0 }); $("#q").focus(); }
+  });
   $("#home-link").addEventListener("click", (ev) => { ev.preventDefault(); reset(); });
   $("#more").addEventListener("click", () => { state.shown += PAGE; renderList(); });
 
@@ -307,7 +322,7 @@
       saved.has(id) ? saved.delete(id) : saved.add(id);
       persist();
       document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach((b) => b.setAttribute("aria-pressed", String(saved.has(id))));
-      $("#saved-count").textContent = saved.size;
+      updateSavedCount();
       if (state.saved && !saved.has(id)) renderList();
       return;
     }

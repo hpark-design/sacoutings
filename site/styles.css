@@ -118,16 +118,71 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
   .track { grid-auto-columns: calc((100% - var(--gap)) / 2); }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.region, .tabbar { display: none; }
+
+/* ---------- Phones ---------- */
 @media (max-width: 600px) {
-  .wrap { padding: 0 16px; }
-  .topbar-inner { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 10px; gap: 10px; }
-  .search { order: 3; flex-basis: 100%; max-width: none; margin-left: 0; }
-  .saved-btn { margin-left: auto; height: 36px; }
-  .cat { width: 72px; }
-  .cat .ico { width: 56px; height: 56px; font-size: 26px; }
-  .track { grid-auto-columns: 82%; }
-  .row-head h2 { font-size: 1.2rem; }
-  .row-head .sub { display: none; }
-  .row-head .arrow { display: none; }
-  .grid { grid-template-columns: 1fr; }
+  :root { --gap: 12px; --pad: 16px; }
+  body { font-size: 15px; padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .wrap { padding: 0 var(--pad); }
+
+  /* Header: logo row scrolls away, search stays pinned */
+  .topbar { top: -40px; border-bottom: 0; box-shadow: 0 1px 0 var(--line); }
+  .topbar-inner { flex-wrap: wrap; height: auto; gap: 0; padding-top: 6px; padding-bottom: 10px; }
+  .brand { height: 42px; display: flex; align-items: center; gap: 5px; font-size: 1.15rem; }
+  .region { display: block; margin-left: auto; color: var(--muted); font-size: .8rem; font-weight: 500; }
+  .search { order: 3; flex-basis: 100%; max-width: none; margin: 0; height: 44px; font-size: 16px; }
+  .search input { font-size: 16px; } /* 16px stops iOS from zooming in on focus */
+  .saved-btn { display: none; }
+
+  /* Edge-to-edge horizontal scrollers */
+  .cats, .pills, .track { margin-left: calc(-1 * var(--pad)); margin-right: calc(-1 * var(--pad));
+    padding-left: var(--pad); padding-right: var(--pad); scroll-padding-left: var(--pad); }
+  .cats { gap: 2px; padding-top: 14px; padding-bottom: 4px; }
+  .cat { width: 66px; font-size: .74rem; gap: 5px; }
+  .cat .ico { width: 52px; height: 52px; font-size: 24px; }
+  .pills { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-top: 10px; padding-bottom: 6px; gap: 6px; }
+  .pills::-webkit-scrollbar { display: none; }
+  .pill { flex: none; height: 34px; font-size: .84rem; }
+
+  /* Home rows */
+  .row { margin: 22px 0 4px; }
+  .row-head { margin-bottom: 10px; }
+  .row-head h2 { font-size: 1.15rem; letter-spacing: -.3px; }
+  .row-head .sub, .row-head .arrow { display: none; }
+  .link { font-size: .85rem; color: var(--muted); }
+  .track { grid-auto-columns: 78%; }
+  .card h3 { font-size: .98rem; }
+  .icon-btn { width: 40px; height: 40px; margin: -9px -8px 0 -4px; }
+  .meta { font-size: .84rem; }
+
+  /* List view: compact rows with a thumbnail */
+  .list-head { margin-top: 18px; flex-wrap: wrap; row-gap: 0; }
+  .list-head h1 { font-size: 1.35rem; }
+  .list-head .link { margin-left: auto; }
+  #results { margin-top: 12px; }
+  .grid { grid-template-columns: 1fr; gap: 0; }
+  .grid .card { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: start;
+    padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .grid .media { aspect-ratio: 1; border-radius: 10px; }
+  .grid .media .ph { font-size: 32px; }
+  .grid .badges { top: 6px; left: 6px; }
+  .grid .badge { font-size: .65rem; padding: 2px 7px; }
+  .grid .info { padding: 0; }
+  .grid .card h3 { font-size: .95rem; }
+  .more { margin: 20px 0; }
+  .more button { width: 100%; }
+
+  .foot { margin-top: 28px; }
+
+  /* Bottom tab bar */
+  .tabbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(255,255,255,.97);
+    backdrop-filter: blur(8px); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+  .tabbar button { flex: 1; height: 58px; border: 0; background: none; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 3px; font-size: .7rem; font-weight: 600; color: var(--faint); cursor: pointer; position: relative; }
+  .tabbar button svg { width: 22px; height: 22px; }
+  .tabbar button[aria-current="page"] { color: var(--ink); }
+  .tabbar button[aria-current="page"][data-tab="saved"] svg { fill: var(--ink); }
+  .tabbar .dot { position: absolute; top: 7px; left: 50%; margin-left: 6px; min-width: 16px; height: 16px; padding: 0 4px;
+    border-radius: 999px; background: var(--ink); color: #fff; font-size: .62rem; line-height: 16px; text-align: center; }
 }
