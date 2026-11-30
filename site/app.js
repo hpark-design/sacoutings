@@ -46,6 +46,7 @@
       case "week": return [today, addDays(today, 6)];
       case "month": return [today, addDays(today, 29)];
       case "2weeks": return [today, addDays(today, 13)];
+      case "nextdays": return [addDays(today, 1), addDays(today, 7)];
       default: return [today, "9999-12-31"];
     }
   }
@@ -166,7 +167,7 @@
     { title: "Happening today", sub: () => fmt(today, { weekday: "long", month: "long", day: "numeric" }), opts: { when: "today" } },
     // On Sundays "this weekend" is just today, so look ahead to the week instead.
     dow(today) === 0
-      ? { title: "Coming up this week", opts: { when: "week" } }
+      ? { title: "Coming up this week", opts: { when: "nextdays" }, see: { when: "week" } }
       : { title: "This weekend", opts: { when: "weekend" } },
     { title: "Date night ideas", opts: { topic: "date-night", when: "2weeks" }, see: { topic: "date-night", when: "month" } },
     { title: "Family days out", opts: { topic: "family", when: "2weeks" }, see: { topic: "family", when: "month" } },
