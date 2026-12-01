@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T14:08-08:00",
+ "updated": "2026-11-30T17:32-08:00",
  "baseline": "2026-11-27",
- "count": 181,
+ "count": 182,
  "source_counts": {
   "Fairytale Town": 43,
-  "Old Sacramento": 56,
+  "Old Sacramento": 57,
   "Historic Folsom": 56,
   "Downtown Davis": 33,
   "Visit Davis": 24,
@@ -572,6 +572,28 @@
     "holiday"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "bae34f7e1663",
+   "title": "Holiday Paint & Sip",
+   "start": "2026-12-06T16:00",
+   "end": "2026-12-06T18:00",
+   "all_day": false,
+   "venue": "Ecojoyous",
+   "address": "110 L Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/holiday-paint-sip/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/11/judieecojoyousevent.jpg",
+   "cost": "$45",
+   "description": "Hosted by Artist Judie Martinez of The Artists’ Collaborative Gallery & Hope Suson of Ecojoyous, this is a fun holiday workshop you won’t want to miss!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "date-night",
+    "family",
+    "holiday"
+   ],
+   "first_seen": "2026-11-30"
   },
   {
    "id": "70cdd0350cf0",
