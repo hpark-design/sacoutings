@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <header class="topbar">
@@ -69,10 +69,24 @@
   </main>
 
   <footer class="wrap foot">
-    <p id="updated"></p>
-    <p>Event listings come from public calendars published by <span id="sources"></span>. Descriptions and images belong to their organizers; follow an event's link for the full listing, and always check the organizer's page before you go — times and prices can change.</p>
-    <p>Explore 916 is an independent community guide and is not affiliated with, endorsed by, or sponsored by any venue or organization listed here.</p>
-    <p><strong>Organizers:</strong> want a listing corrected or removed, or your calendar excluded? <a href="https://github.com/hpark-design/sacoutings/issues/new?title=Listing%20request" target="_blank" rel="noopener">Send a request</a> and we'll take care of it promptly.</p>
+    <div class="foot-cols">
+      <div>
+        <h2>Sources &amp; accuracy</h2>
+        <p>Event listings come from public calendars published by <span id="sources"></span>. Descriptions and images belong to their organizers; follow an event's link for the full listing, and always check the organizer's page before you go — times and prices can change.</p>
+      </div>
+      <div>
+        <h2>Independent guide</h2>
+        <p>Explore 916 is an independent community guide and is not affiliated with, endorsed by, or sponsored by any venue or organization listed here.</p>
+      </div>
+      <div>
+        <h2>For organizers</h2>
+        <p>Organizers: want a listing corrected or removed, or your calendar excluded? <a href="https://github.com/hpark-design/sacoutings/issues/new?title=Listing%20request" target="_blank" rel="noopener">Send a request</a> and we'll take care of it promptly.</p>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <p id="updated"></p>
+      <p>Designed by hpark-design © 2026 Explore 916. All rights reserved.</p>
+    </div>
   </footer>
 
   <!-- Phone-only bottom tab bar -->
@@ -89,6 +103,6 @@
   </nav>
 
   <script src="data/events.js"></script>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

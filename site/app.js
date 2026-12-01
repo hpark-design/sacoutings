@@ -14,6 +14,23 @@
     ["markets", "Markets", "🛍️"], ["holiday", "Holiday", "🎄"], ["sports", "Sports", "🏀"],
   ];
   const TOPIC = Object.fromEntries(TOPICS.map(([k, label, emoji]) => [k, { label, emoji }]));
+  // Line icons for the category rail (from the Figma components board).
+  const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.split("|").map((x) => `<path d="${x}"/>`).join("")}</svg>`;
+  const CAT_ICON = {
+    "": svg("M9.25 4C10 8.5 11 9.5 15.25 10.25C11 11 10 12 9.25 16.5C8.5 12 7.5 11 3.25 10.25C7.5 9.5 8.5 8.5 9.25 4Z|M17.25 13C17.75 15.25 18.5 16 20.75 16.5C18.5 17 17.75 17.75 17.25 20C16.75 17.75 16 17 13.75 16.5C16 16 16.75 15.25 17.25 13Z"),
+    "date-night": svg("M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"),
+    family: svg("M9.5 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z|M19.5 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z|M7.25 18.75H4v-4c0-2.25 1.5-3.25 3.25-3.25M16.75 11.5c1.75 0 3.25 1 3.25 3.25v4h-3.25|M14 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z|M8.5 19.5v-1.25c0-2 1.5-2.75 3.5-2.75s3.5.75 3.5 2.75v1.25h-7Z"),
+    free: svg("M12 8.75c-3.25 0-6-.75-6-2.5 0-2.5 3.5-2.75 4.75-.25L12 8.75Zm0 0c3.25 0 6-.75 6-2.5 0-2.5-3.5-2.75-4.75-.25L12 8.75Z|M4.75 8.75h14.5a.75.75 0 0 1 .75.75V12a.75.75 0 0 1-.75.75H4.75A.75.75 0 0 1 4 12V9.5a.75.75 0 0 1 .75-.75Z|M5.5 12.75v6c0 .67.33 1 1 1h11c.67 0 1-.33 1-1v-6M12 9v10.75"),
+    music: svg("M9.5 16.5V7l10-2.5V14M9.5 10.5l10-2.5|M9.5 17.25c0 1.24-1.12 2.25-2.5 2.25s-2.5-1-2.5-2.25S5.62 15 7 15s2.5 1 2.5 2.25Z|M19.5 14.75c0 1.24-1.12 2.25-2.5 2.25s-2.5-1-2.5-2.25 1.12-2.25 2.5-2.25 2.5 1 2.5 2.25Z"),
+    arts: svg("M4 4.25c3.17 1.17 6.33 1.17 9.5 0V10c0 3.75-2.5 6-4.75 6.75C6.5 16 4 13.75 4 10V4.25Z|M6.75 8.5H7M10.5 8.5h.25M6.75 11.75c1.33 1.67 2.67 1.67 4 0|M16.25 8.25c1.17 0 2.42-.25 3.75-.75v6c0 3.5-2.5 5.5-4.75 6.25-1.5-.5-2.67-1.25-3.5-2.25|M16.75 11.75H17M14.5 16.25c.83-1 1.75-1 2.75 0"),
+    comedy: svg("M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z|M9 9.25v.5M15 9.25v.5M8 13.75c2.67 3.17 5.33 3.17 8 0"),
+    "food-drink": svg("M4.75 4.38v4.5c0 1.83 1 2.75 3 2.75s3-.92 3-2.75v-4.5M7.75 4.38v15.25|M19.25 19.63V4.38C16.25 5.88 15 8.88 15 12.38v1h4.25"),
+    outdoors: svg("M6.5 16.88C2.75 12.13 5.5 6.63 10.75 5.63c3.5-.75 6.5 0 9-1.5 0 5.75-.5 11.25-5 13.5-3 1.5-6 1-8.25-.75Z|M4.25 19.88 15 9.63M9.5 10.63v4.25h4.25"),
+    festivals: svg("M12 6.25l9 7.5h-2.25M12 6.25l-9 7.5h2.25M12 6.25l-3.75 7.5M12 6.25l3.75 7.5M12 6.25V4.88M8.25 13.75h7.5M8.25 13.75h-3M15.75 13.75h3M5.25 13.75v8H9m0 0h6m-6 0s1-4.25 3-4.25 3 4.25 3 4.25m0 0h3.75v-8M12 4.88V2l5 1-5 1.88Z"),
+    markets: svg("M16 10.63c0 2.75 4 2.75 4 0V9.38l-1.75-4.75H5.75L4 9.38v1.25c0 2.75 4 2.75 4 0M20 9.38H4M16 9.38v1.25M12 9.38v1.25M8 9.38v1.25M16 10.63c0 2.75-4 2.75-4 0M8 10.63c0 2.75 4 2.75 4 0|M5.75 13.13v6.25h12.5v-6.25M5.75 16.13h12.5"),
+    holiday: svg("M12 3.38l1 2.25 2.5.25-1.75 1.75.5 2.5L12 8.88l-2.25 1.25.5-2.5L8.5 5.88l2.5-.25 1-2.25Z|M9 11.38l-2.5 3H9l-4.25 4h14.5l-4.25-4h2.5l-2.5-3M12 18.38v2.25"),
+    sports: svg("M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z|M4 12h16M12 4v16M6.25 6.5c4.5 2.5 4.5 8.5 0 11M17.75 6.5c-4.5 2.5-4.5 8.5 0 11"),
+  };
   const EMOJI_ORDER = ["family", "date-night", "music", "arts", "comedy", "food-drink", "outdoors", "festivals", "markets", "holiday", "sports"];
 
   const $ = (s) => document.querySelector(s);
@@ -147,7 +164,7 @@
     const price = free ? "Free" : e.cost;
     const isSaved = saved.has(e.id);
     const link = (inner, cls) => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
-    const badges = [isNewSince(e, addDays(today, -3)) ? '<span class="badge new">New</span>' : "", free ? '<span class="badge">Free</span>' : ""].join("");
+    const badges = [isNewSince(e, addDays(today, -3)) ? '<span class="badge new">New</span>' : "", free ? '<span class="badge free">Free</span>' : ""].join("");
     return `<article class="card">
       ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="ph" aria-hidden="true">${emoji}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
       <div class="info">
@@ -156,7 +173,7 @@
           <button type="button" class="icon-btn" data-ics="${esc(e.id)}" aria-label="Add ${esc(e.title)} to calendar" title="Add to calendar">${ICON.cal}</button>
           <button type="button" class="icon-btn" data-save="${esc(e.id)}" aria-pressed="${isSaved}" aria-label="Save ${esc(e.title)}" title="Save">${ICON.heart}</button>
         </div>
-        <p class="meta"><strong>${esc(whenText(item, withDay))}</strong>${price ? ` · ${esc(price)}` : ""}</p>
+        <p class="meta when">${esc(whenText(item, withDay))}${price ? ` · ${esc(price)}` : ""}</p>
         <p class="meta" title="${esc(e.description || "")}">${esc(where || e.source)}</p>
       </div>
     </article>`;
@@ -264,8 +281,8 @@
   // ---------- controls ----------
   const areas = [...new Set(events.map((e) => e.city).filter(Boolean))].sort();
   $("#area").insertAdjacentHTML("beforeend", areas.map((a) => `<option>${esc(a)}</option>`).join(""));
-  $("#cats").innerHTML = TOPICS.map(([k, label, emoji]) =>
-    `<button type="button" class="cat" data-topic="${k}" aria-pressed="false"><span class="ico" aria-hidden="true">${emoji}</span>${esc(label)}</button>`).join("");
+  $("#cats").innerHTML = TOPICS.map(([k, label]) =>
+    `<button type="button" class="cat" data-topic="${k}" aria-pressed="false"><span class="ico" aria-hidden="true">${CAT_ICON[k]}</span>${esc(label)}</button>`).join("");
 
   function syncControls() {
     document.querySelectorAll(".cat").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.topic === state.topic && (!!state.topic || isHome()))));
