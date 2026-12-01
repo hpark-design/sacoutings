@@ -139,6 +139,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
   const ICON = {
+    search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
     heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
     cal: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M12 13v4M10 15h4"/></svg>',
     left: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
@@ -235,7 +236,7 @@
     if (!list.length) {
       out.push(state.saved
         ? `<div class="empty"><div class="ico heart">${ICON.heart}</div><p>Nothing saved yet. Tap the heart on any event to keep it here.</p><button type="button" data-reset>Browse events</button></div>`
-        : `<div class="empty"><div class="ico">🔍</div><p>No events match those filters.</p><button type="button" data-reset>Clear filters</button></div>`);
+        : `<div class="empty"><div class="ico line">${ICON.search}</div><p>No events match those filters.</p><button type="button" data-reset>Clear filters</button></div>`);
     }
     $("#results").innerHTML = out.join("");
     $("#list-title").textContent = listTitle();
