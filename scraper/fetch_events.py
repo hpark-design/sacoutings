@@ -54,6 +54,9 @@ TRIBE_SOURCES = [
     {"name": "Historic Folsom", "base": "https://www.historicfolsom.org", "default_city": "Folsom"},
     {"name": "Downtown Davis", "base": "https://www.davisdowntown.com", "default_city": "Davis"},
     {"name": "Visit Davis", "base": "https://www.visitdavis.org", "default_city": "Davis"},
+    {"name": "Sacramento History Museum", "base": "https://www.sachistorymuseum.org", "default_city": "Sacramento"},
+    {"name": "Capital Stage", "base": "https://capstage.org", "default_city": "Sacramento",
+     "extra_tags": ["arts", "date-night"]},
     # Roseville
     {"name": "Blue Line Arts", "base": "https://www.bluelinearts.org", "default_city": "Roseville"},
     # Only has events during fair week (late June). Skip the livestock judging and
@@ -70,6 +73,15 @@ TRIBE_SOURCES = [
 # only add it if /RSSFeed.aspx is NOT disallowed.
 # (Citrus Heights was removed because its robots.txt disallows /RSSFeed.aspx.)
 CIVICPLUS_SOURCES = []
+
+# Trumba calendars (public JSON feeds; trumba.com/robots.txt allows all).
+#   keep_types: only events whose "Event Type" includes one of these (skips meetings, classes, etc.)
+TRUMBA_SOURCES = [
+    {"name": "Sac State", "url": "https://www.trumba.com/calendars/sacramento-state-events.json",
+     "venue": "Sacramento State", "default_city": "Sacramento",
+     "keep_types": {"Concert", "Performance", "Dance", "Movie", "Sporting Event", "Exhibit"},
+     "skip_title": r"\b(pop-?up|poster forum|senior show)\b"},
+]
 
 # ---------------------------------------------------------------------------
 # Opt-outs. If an organizer asks to be removed, add them here and push.
@@ -265,6 +277,52 @@ def fetch_tribe(src, start, end):
 
 
 # ---------------------------------------------------------------------------
+# Source: Trumba calendar JSON
+# ---------------------------------------------------------------------------
+def fetch_trumba(src, start, end):
+    events = []
+    skip = re.compile(src["skip_title"], re.I) if src.get("skip_title") else None
+    for e in json.loads(http_get(src["url"])):
+        if str(e.get("canceled")).lower() == "true":
+            continue
+        fields = {f.get("label"): clean_text(f.get("value")) for f in (e.get("customFields") or []) if isinstance(f, dict)}
+        types = {t.strip() for t in fields.get("Event Type", "").split(",")}
+        if src.get("keep_types") and not types & src["keep_types"]:
+            continue
+        title = clean_text(e.get("title"))
+        if not title or (skip and skip.search(title)):
+            continue
+        try:
+            s = dt.datetime.strptime(e["startDateTime"][:19], "%Y-%m-%dT%H:%M:%S")
+            en = dt.datetime.strptime((e.get("endDateTime") or e["startDateTime"])[:19], "%Y-%m-%dT%H:%M:%S")
+        except (KeyError, ValueError):
+            continue
+        if en.date() < start.date() or s.date() > end.date():
+            continue
+        image = e.get("eventImage") if isinstance(e.get("eventImage"), dict) else {}
+        ev = base_event(
+            id=make_id("trumba", src["url"], e.get("eventID"), e.get("startDateTime")),
+            title=title,
+            start=iso_local(s),
+            end=iso_local(en),
+            all_day=str(e.get("allDay")).lower() == "true",
+            venue=src.get("venue", ""),
+            address=clean_text(e.get("location"))[:120],
+            city=src.get("default_city", ""),
+            url=e.get("permaLinkUrl") or "",
+            image=image.get("url", "") if image else "",
+            cost=fields.get("Cost", "")[:60],
+            description=clean_text(e.get("description"), 600),
+            source=src["name"],
+            category_text=", ".join(sorted(types)),
+        )
+        ev["_extra_tags"] = src.get("extra_tags", [])
+        ev["_exclude_tags"] = src.get("exclude_tags", [])
+        events.append(ev)
+    return events
+
+
+# ---------------------------------------------------------------------------
 # Source: CivicPlus city calendar RSS
 # ---------------------------------------------------------------------------
 def _parse_civic_date(s):
@@ -455,6 +513,7 @@ def main():
 
     jobs = [(s["name"], lambda s=s: fetch_tribe(s, today, horizon)) for s in TRIBE_SOURCES]
     jobs += [(s["name"], lambda s=s: fetch_civicplus(s, today, horizon)) for s in CIVICPLUS_SOURCES]
+    jobs += [(s["name"], lambda s=s: fetch_trumba(s, today, horizon)) for s in TRUMBA_SOURCES]
     jobs.append(("Ticketmaster", lambda: fetch_ticketmaster(now, horizon)))
     jobs = [(name, job) for name, job in jobs if name not in BLOCKED_SOURCES]
     known_sources = {name for name, _ in jobs}
