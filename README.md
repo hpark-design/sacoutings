@@ -1,6 +1,6 @@
 # Explore 916 — things to do around Sacramento
 
-A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom,
+A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom, Roseville,
 and — with a Ticketmaster key — the whole region within 40 miles) and
 makes it easy to find **date night** ideas, **family & kids** outings, and **free** events.
 

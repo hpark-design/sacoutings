@@ -279,7 +279,9 @@
   }
 
   // ---------- controls ----------
-  const areas = [...new Set(events.map((e) => e.city).filter(Boolean))].sort();
+  // The four main areas always show, in this order; any other cities follow alphabetically.
+  const MAIN_AREAS = ["Davis", "Folsom", "Sacramento", "Roseville"];
+  const areas = [...MAIN_AREAS, ...[...new Set(events.map((e) => e.city).filter(Boolean))].filter((c) => !MAIN_AREAS.includes(c)).sort()];
   $("#area").insertAdjacentHTML("beforeend", areas.map((a) => `<option>${esc(a)}</option>`).join(""));
   $("#cats").innerHTML = TOPICS.map(([k, label]) =>
     `<button type="button" class="cat" data-topic="${k}" aria-pressed="false"><span class="ico" aria-hidden="true">${CAT_ICON[k]}</span>${esc(label)}</button>`).join("");

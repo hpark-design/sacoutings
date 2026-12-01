@@ -54,6 +54,16 @@ TRIBE_SOURCES = [
     {"name": "Historic Folsom", "base": "https://www.historicfolsom.org", "default_city": "Folsom"},
     {"name": "Downtown Davis", "base": "https://www.davisdowntown.com", "default_city": "Davis"},
     {"name": "Visit Davis", "base": "https://www.visitdavis.org", "default_city": "Davis"},
+    # Roseville
+    {"name": "Blue Line Arts", "base": "https://www.bluelinearts.org", "default_city": "Roseville"},
+    # Only has events during fair week (late June). Skip the livestock judging and
+    # sales; keep the crowd events (contests, shows, concerts). robots.txt asks for
+    # a 10-second crawl delay between requests.
+    {"name": "Placer County Fair", "base": "https://www.placercountyfair.org", "default_city": "Roseville",
+     "extra_tags": ["family", "festivals"], "crawl_delay": 10,
+     "skip_title": r"\b(swine|sheep|poultry|goats?|rabbits?|cavy|cavies|cattle|beef|dairy|steers?|heifers?|"
+                   r"livestock|market animals?|small animals?|large animals?)\b.*\b(show|showmanship|judging|auction|sale)\b"
+                   r"|\b(showmanship|judging|auction|weigh-?in|check-?in|technology show)\b"},
 ]
 
 # CivicPlus city calendars (RSS). Before adding a city, check its /robots.txt:
@@ -214,7 +224,10 @@ def fetch_tribe(src, start, end):
     })
     url = f"{src['base']}/wp-json/tribe/events/v1/events?{params}"
     pages = 0
+    skip = re.compile(src["skip_title"], re.I) if src.get("skip_title") else None
     while url and pages < 20:
+        if pages and src.get("crawl_delay"):
+            time.sleep(src["crawl_delay"])
         data = json.loads(http_get(url))
         pages += 1
         for e in data.get("events", []):
@@ -225,6 +238,8 @@ def fetch_tribe(src, start, end):
                 s = dt.datetime.strptime(e["start_date"], "%Y-%m-%d %H:%M:%S")
                 en = dt.datetime.strptime(e["end_date"], "%Y-%m-%d %H:%M:%S")
             except (KeyError, ValueError):
+                continue
+            if skip and skip.search(clean_text(e.get("title"))):
                 continue
             ev = base_event(
                 id=make_id("tribe", src["base"], e.get("id"), e.get("start_date")),
