@@ -1,5 +1,7 @@
 # Explore 916 — things to do around Sacramento
 
+Live at **https://explore916.com** (domain registered at Porkbun; DNS points to GitHub Pages).
+
 A free website that collects upcoming events in Sacramento and nearby (Davis, Folsom, Roseville,
 and — with a Ticketmaster key — the whole region within 40 miles) and
 makes it easy to find **date night** ideas, **family & kids** outings, and **free** events.
@@ -46,10 +48,13 @@ Discovery API.
    secret**. Name: `TICKETMASTER_API_KEY`, value: your key.
 3. Run the workflow again.
 
-### Optional: your own domain
+### Custom domain (set up)
 
-Buy a domain (e.g. `explore916.com`), then in **Settings → Pages → Custom domain** enter
-it and follow GitHub's DNS instructions.
+`explore916.com` is set in **Settings → Pages → Custom domain**, with **Enforce HTTPS** on,
+and verified under the GitHub account's **Settings → Pages → Verified domains**.
+DNS at Porkbun: four `A` records on the bare domain (185.199.108.153, .109.153, .110.153,
+.111.153), a `CNAME` for `www` → `hpark-design.github.io`, and the `_github-pages-challenge-hpark-design`
+`TXT` verification record. Keep auto-renew on at Porkbun.
 
 ## Adding more event sources
 
