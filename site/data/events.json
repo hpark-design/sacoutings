@@ -1,19 +1,42 @@
 {
- "updated": "2026-12-01T07:23-08:00",
+ "updated": "2026-12-01T08:22-08:00",
  "baseline": "2026-11-27",
- "count": 185,
+ "count": 277,
  "source_counts": {
   "Fairytale Town": 42,
   "Old Sacramento": 57,
   "Historic Folsom": 55,
   "Downtown Davis": 33,
   "Visit Davis": 24,
+  "Sacramento History Museum": 7,
+  "Capital Stage": 59,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
+  "Sac State": 26,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
+  {
+   "id": "d5f24772c800",
+   "title": "\"Conversations From the Rack\"",
+   "start": "2026-10-27T12:00",
+   "end": "2026-12-10T16:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Library Gallery, University Library",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207186960",
+   "image": "https://www.trumba.com/i/DgALr3N9iDGMvtqOL0sUZGy%2A.jpg",
+   "cost": "Free",
+   "description": "University Galleries presents: \"Conversations From the Rack\" by John Yoyogi Fortes Reception: Thursday, 11/12, 5-7PM Artist Talk: Thursday, 11/19, 5-6PM…",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "free"
+   ],
+   "first_seen": "2026-12-01"
+  },
   {
    "id": "50fa206ce5d9",
    "title": "Giving Tuesday",
@@ -51,6 +74,49 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "84c879f15153",
+   "title": "Student Recital: Gustavo Cano, trombone",
+   "start": "2026-12-01T19:00",
+   "end": "2026-12-01T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D204329193",
+   "image": "https://www.trumba.com/i/DgBMy77nV-dtDJhPKegh-G0v.jpg",
+   "cost": "FREE",
+   "description": "Junior trombone recital of Gustavo Cano, student of Steve Perdicaris. With John Cozza, piano.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "c43592d1eed4",
+   "title": "Noon Live: The Grinch",
+   "start": "2026-12-02T12:00",
+   "end": "2026-12-02T13:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "The University Union at Sacramento State Redwood Room, 1st Floor 6000 J Street Sacramento, CA 9581",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D205489539",
+   "image": "https://www.trumba.com/i/DgAQCllNGRKIIM9gww9Mb6fl.jpg",
+   "cost": "Free",
+   "description": "DESCRIPTION Celebrate the holidays with a free screening of The Grinch , the 2018 animated comedy inspired by the beloved Dr. Seuss classic!",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "comedy",
+    "free"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "9b21a1c93ee3",
@@ -92,6 +158,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "396081b58c82",
+   "title": "Concert Band",
+   "start": "2026-12-02T19:00",
+   "end": "2026-12-02T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956098",
+   "image": "https://www.trumba.com/i/DgBztzH4CFyRUoM9TqI06Auf.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Our student Concert Band performs, under the direction of Dr. Matthew Morse.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "216258cd666c",
    "title": "Laugh It Forward – Live Comedy",
    "start": "2026-12-02T19:00",
@@ -110,6 +197,66 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "2d1b796440bd",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-02T19:00",
+   "end": "2026-12-02T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-02/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "1a270c302843",
+   "title": "University Dance Company - ALUMNI NIGHT",
+   "start": "2026-12-02T19:00",
+   "end": "2026-12-02T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Theatre, Shasta Hall 113",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802816",
+   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
+   "cost": "Pay What You Can Donation",
+   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
+   "source": "Sac State",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "f2cfc5ae69dd",
+   "title": "Korea Day: Korean Music Meets the World",
+   "start": "2026-12-03T10:30",
+   "end": "2026-12-03T14:45",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Union, Hinde Auditorium",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214418033",
+   "image": "https://www.trumba.com/i/DgDiExPOBRtJJLWPTN2spHkd.jpg",
+   "cost": "Free",
+   "description": "",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "eb840ab4924b",
@@ -213,6 +360,104 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "67e72b2af3a0",
+   "title": "Women's Basketball vs Cal State Fullerton",
+   "start": "2026-12-03T18:30",
+   "end": "2026-12-03T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757013",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "0bf06ed2b20c",
+   "title": "Jazz Ensembles",
+   "start": "2026-12-03T19:00",
+   "end": "2026-12-03T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956101",
+   "image": "https://www.trumba.com/i/DgDkj8ElmsdvHoI4Sy9ckcHC.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Our award-winning jazz ensembles perform, featuring our big bands and Latin Jazz Band under the direction of Dr. Greg Johnson and Mike Rocha.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "61ddc7ca097a",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-03T19:00",
+   "end": "2026-12-03T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-03/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "8ae848ce8910",
+   "title": "University Dance Company 2026",
+   "start": "2026-12-03T19:00",
+   "end": "2026-12-03T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Theatre, Shasta Hall 113",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802808",
+   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
+   "cost": "$12-$22",
+   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
+   "source": "Sac State",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "2886b4605588",
+   "title": "CapChat",
+   "start": "2026-12-03T21:00",
+   "end": "2026-12-03T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-32/2026-12-03/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "069de2e5d65b",
    "title": "Scholastic Book Fair!",
    "start": "2026-12-04T00:00",
@@ -253,6 +498,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "a4ca404c183b",
+   "title": "Clarinet Studio",
+   "start": "2026-12-04T16:00",
+   "end": "2026-12-04T17:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Hall 151",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956103",
+   "image": "https://www.trumba.com/i/DgBYyahh1-SoUNGs-RFgwLPe.jpg",
+   "cost": "FREE",
+   "description": "Clarinet students of Sandra McPherson perform. With John Cozza, piano.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "b66e0687db77",
    "title": "Christmas Tree Lighting",
    "start": "2026-12-04T18:00",
@@ -271,6 +537,26 @@
     "holiday"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "3cfbbbf23f45",
+   "title": "Community Night (Pay-What-You-Will)",
+   "start": "2026-12-04T19:00",
+   "end": "2026-12-04T20:30",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/community-night-pay-what-you-will/2026-12-04/",
+   "image": "https://capstage.org/wp-content/uploads/Community-Nights-logo-colorblack.png",
+   "cost": "",
+   "description": "@ Community Nights (Pay-What-You-Will) Capital Stage welcomes local community groups and organizations into our theatre, patron lounge, and patio to connect…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "99ccba885fd1",
@@ -292,6 +578,65 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "42a9b333cae1",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-04T19:00",
+   "end": "2026-12-04T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-04/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "8ea78b1cf4db",
+   "title": "University Dance Company 2026",
+   "start": "2026-12-04T19:00",
+   "end": "2026-12-04T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Theatre, Shasta Hall 113",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802809",
+   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
+   "cost": "$12-$22",
+   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
+   "source": "Sac State",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "6fce11e72a14",
+   "title": "Vocal Jazz Ensembles",
+   "start": "2026-12-04T19:00",
+   "end": "2026-12-04T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956107",
+   "image": "",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Our award-winning Vocal Jazz Ensembles perform, under the direction of Gaw Vang Williams. PARKING INFO: Sac State uses virtual parking permits.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "814a79985382",
@@ -395,6 +740,23 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5e74153bb208",
+   "title": "Japantown Mochitsuki",
+   "start": "2026-12-05T11:00",
+   "end": "2026-12-05T15:00",
+   "all_day": false,
+   "venue": "Sacramento History Museum",
+   "address": "101 I Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/mochitsuki/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Mochitsuki_Day_1080x1080.png",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "ec3bcc8f6f3d",
    "title": "Monthly Family Activity Day | December",
    "start": "2026-12-05T11:00",
@@ -456,6 +818,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "16abdbe8f040",
+   "title": "Women's Basketball vs Utah Valley",
+   "start": "2026-12-05T12:00",
+   "end": "2026-12-05T14:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757015",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "dd57ba58d478",
    "title": "Winter Wonderland",
    "start": "2026-12-05T13:00",
@@ -474,6 +855,85 @@
     "holiday"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "a9aabf8b96cf",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-05T14:00",
+   "end": "2026-12-05T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-05/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "23bdd57c7d81",
+   "title": "Holiday Cheer!",
+   "start": "2026-12-05T15:00",
+   "end": "2026-12-05T18:00",
+   "all_day": false,
+   "venue": "The Hasting Annex",
+   "address": "1002 2nd Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/holiday-cheer/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "holiday"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "575941261019",
+   "title": "University Dance Company 2026",
+   "start": "2026-12-05T19:00",
+   "end": "2026-12-05T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Theatre, Shasta Hall 113",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802810",
+   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
+   "cost": "$12-$22",
+   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
+   "source": "Sac State",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "5dbb4e0a0529",
+   "title": "Deaf Night Live",
+   "start": "2026-12-05T20:00",
+   "end": "2026-12-05T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/deaf-night-live-2/",
+   "image": "https://capstage.org/wp-content/uploads/Deaf-Night-Live-flyer-square-no-dates.png",
+   "cost": "$20.00",
+   "description": "@ Deaf Night Live Deaf Night Live Theater V58, Inc. Presents Deaf Night Live!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "e9e5d297d566",
@@ -576,6 +1036,65 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "94345f314c2e",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-06T14:00",
+   "end": "2026-12-06T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-06/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fc54d1779a5a",
+   "title": "University Dance Company 2026",
+   "start": "2026-12-06T14:00",
+   "end": "2026-12-06T16:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "University Theatre, Shasta Hall 113",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802811",
+   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
+   "cost": "$12-$22",
+   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
+   "source": "Sac State",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "77c1ce25e134",
+   "title": "CapChat",
+   "start": "2026-12-06T16:00",
+   "end": "2026-12-06T17:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-31/2026-12-06/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "bae34f7e1663",
    "title": "Holiday Paint & Sip",
    "start": "2026-12-06T16:00",
@@ -598,6 +1117,26 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "33e097f58cec",
+   "title": "Carol Concert",
+   "start": "2026-12-06T19:00",
+   "end": "2026-12-06T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956133",
+   "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale present their annual holiday-inspired concert, under the direction of Dr. Brett Judson.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "70cdd0350cf0",
    "title": "Princess & Superhero Party at the Ice Rink",
    "start": "2026-12-07T16:00",
@@ -615,6 +1154,46 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "e84994abefc7",
+   "title": "Violin Studio",
+   "start": "2026-12-07T19:00",
+   "end": "2026-12-07T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Hall 151",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956141",
+   "image": "https://www.trumba.com/i/DgCrzV3BQlpfioNwCCx8YWyG.jpg",
+   "cost": "FREE",
+   "description": "Violin students of Anna Presler perform. With John Cozza, piano.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "d026dcdbdc5d",
+   "title": "Women's Basketball vs San Francisco",
+   "start": "2026-12-08T18:30",
+   "end": "2026-12-08T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757032",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "ff9f1f73796b",
@@ -635,6 +1214,106 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "fc61e1b993ba",
+   "title": "West End Blues: G.I.R.L.S. Rock Sacramento",
+   "start": "2026-12-09T18:00",
+   "end": "2026-12-09T18:00",
+   "all_day": false,
+   "venue": "Sacramento History Museum",
+   "address": "101 I Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/west-end-blues-g-i-r-l-s-rock-sacramento/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/10/WEB-129-Website-bug-1102026.jpg",
+   "cost": "",
+   "description": "G.I.R.L.S. Rock Sacramento promotes an environment that fosters self-confidence, creativity and teamwork.",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "family",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "8ea13a9c1a77",
+   "title": "Wine Wednesday",
+   "start": "2026-12-09T18:00",
+   "end": "2026-12-09T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/wine-wednesday-13/2026-12-09/",
+   "image": "https://capstage.org/wp-content/uploads/2324-Wine-Wed-1080x1080-generic.png",
+   "cost": "",
+   "description": "@ Wine Wednesdays Join us on our patio from 6:00-7:00 pm for select Wednesday performances throughout the season for wine tasting from our season wine sponsor…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "34ab63a63e1c",
+   "title": "Men's Basketball vs Bethesda",
+   "start": "2026-12-09T19:00",
+   "end": "2026-12-09T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746800",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "c31045c5307d",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-09T19:00",
+   "end": "2026-12-09T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-09/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "97972b5b4865",
+   "title": "Symphonic Wind Ensemble",
+   "start": "2026-12-09T19:00",
+   "end": "2026-12-09T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956145",
+   "image": "https://www.trumba.com/i/DgCG%2AS0czv0CAvPFmVBhBfDg.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Our auditioned Symphonic Wind Ensemble performs, under the direction of Dr. Matthew Morse.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "7d81b77c0b86",
@@ -734,6 +1413,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "d94225c88374",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-10T19:00",
+   "end": "2026-12-10T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-10/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "60573a531e7d",
    "title": "Sharief Johnson – Live Comedy",
    "start": "2026-12-10T19:00",
@@ -753,6 +1452,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "c636ec5110aa",
+   "title": "Symphony Orchestra",
+   "start": "2026-12-10T19:00",
+   "end": "2026-12-10T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956147",
+   "image": "https://www.trumba.com/i/DgCBb1OK18hZjTrS8%2AGP2eKV.jpeg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Our student Symphony Orchestra performs, under the direction of Ryan Murray.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "ced5aa1ee9a0",
@@ -837,6 +1556,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "59897df07de0",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-11T19:00",
+   "end": "2026-12-11T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-11/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "c364d9563bf3",
@@ -940,6 +1679,29 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "33b895b01f2a",
+   "title": "Winter Jazz Festival",
+   "start": "2026-12-12T08:00",
+   "end": "2026-12-12T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956156",
+   "image": "https://www.trumba.com/i/DgDkj8ElmsdvHoI4Sy9ckcHC.jpg",
+   "cost": "$15 all day pass",
+   "description": "The annual Winter Jazz Festival brings out junior and high school jazz bands, vocal jazz groups, and combos to perform and be critiqued.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "festivals",
+    "holiday",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "28cc4660aea4",
    "title": "Saturday Morning Skate School",
    "start": "2026-12-12T08:30",
@@ -1040,6 +1802,45 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "bc8e3a0207fc",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-12T14:00",
+   "end": "2026-12-12T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-12/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "b16a8afb2125",
+   "title": "Holiday Cheer",
+   "start": "2026-12-12T15:00",
+   "end": "2026-12-12T18:00",
+   "all_day": false,
+   "venue": "The Hasting Annex",
+   "address": "1002 2nd Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/holiday-cheer-1212/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "holiday"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "a399a7b57af9",
    "title": "Tahir Moore – Special Comedy Event",
    "start": "2026-12-12T19:00",
@@ -1120,6 +1921,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "54ff83f630ef",
+   "title": "Extra Innings: Baseball Talk",
+   "start": "2026-12-13T11:00",
+   "end": "2026-12-13T14:00",
+   "all_day": false,
+   "venue": "Sacramento History Museum",
+   "address": "101 I Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/baseball-talk/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/BB-talk-Website-bug-rev-1111826.jpg",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "0a523a4c61d2",
    "title": "Holiday Gift Wrapping",
    "start": "2026-12-13T11:00",
@@ -1181,6 +2001,85 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "cac90236d68e",
+   "title": "Men's Basketball vs Pepperdine",
+   "start": "2026-12-13T14:00",
+   "end": "2026-12-13T16:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746828",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "61a149643e03",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-13T14:00",
+   "end": "2026-12-13T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-13/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "2ebc72593f3f",
+   "title": "CapChat",
+   "start": "2026-12-13T16:00",
+   "end": "2026-12-13T17:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-31/2026-12-13/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "f85aea6898fa",
+   "title": "Carol Concert",
+   "start": "2026-12-13T19:00",
+   "end": "2026-12-13T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956136",
+   "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale present their annual holiday-inspired concert, under the direction of Dr. Brett Judson.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "6dc4fb85fe98",
    "title": "Movies on Ice – Elf",
    "start": "2026-12-15T18:00",
@@ -1219,6 +2118,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "a78f0af2b08b",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-16T19:00",
+   "end": "2026-12-16T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-16/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "12f10da8bd46",
@@ -1297,6 +2216,46 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "6ee30307ed2c",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-17T19:00",
+   "end": "2026-12-17T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-17/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "3ec7bce603d0",
+   "title": "CapChat",
+   "start": "2026-12-17T21:00",
+   "end": "2026-12-17T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-32/2026-12-17/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "e76ab5c28dfe",
@@ -1400,6 +2359,46 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "f0574db2e5c5",
+   "title": "ASL Interpreted Performance",
+   "start": "2026-12-18T19:00",
+   "end": "2026-12-18T20:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/asl-interpreted-performance/2026-12-18/",
+   "image": "https://capstage.org/wp-content/uploads/CapStage-ASL-logo-1080x1080-2.png",
+   "cost": "",
+   "description": "@ ASL Interpreted Performance American Sign Language Interpreted Performances Capital Stage offers American Sign Language Interpreted Performances of each main…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "e73dc6d50a50",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-18T19:00",
+   "end": "2026-12-18T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-18/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "908083c68cc8",
    "title": "LabRats Live @ The Melon Ball",
    "start": "2026-12-18T19:30",
@@ -1435,6 +2434,25 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "70ff76b66018",
+   "title": "Holiday Cheer",
+   "start": "2026-12-19T03:00",
+   "end": "2026-12-19T18:00",
+   "all_day": false,
+   "venue": "The Hasting Annex",
+   "address": "1002 2nd Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/holiday-cheer-1219/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "holiday"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "3a25ce272944",
@@ -1578,6 +2596,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "759c976aa3c9",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-19T14:00",
+   "end": "2026-12-19T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-19/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "7786c10e3f7d",
    "title": "ALL AGES Comedy & Magic with Justin Rivera",
    "start": "2026-12-19T15:00",
@@ -1679,6 +2717,45 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "de40e0d05ff2",
+   "title": "Women's Basketball vs Simpson University",
+   "start": "2026-12-20T13:00",
+   "end": "2026-12-20T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757034",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "2c9de0b5d3ab",
+   "title": "My Mama and the Full-Scale Invasion",
+   "start": "2026-12-20T14:00",
+   "end": "2026-12-20T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-20/",
+   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "77f8fd81ccee",
    "title": "Winter Workshop l – Handmade Holiday Frames & Cards",
    "start": "2026-12-21T09:00",
@@ -1699,6 +2776,25 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "b5d6bd4da5a5",
+   "title": "The Ghost Writers of Christmas Past",
+   "start": "2026-12-21T18:00",
+   "end": "2026-12-21T20:30",
+   "all_day": false,
+   "venue": "Sacramento History Museum",
+   "address": "101 I Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/the-ghost-writers-of-christmas-past/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Ghost_Writers_Christmas_Past_under_2MB.jpg",
+   "cost": "",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [
+    "holiday"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "a6d338080279",
    "title": "Winter Workshop ll – Tote Bags & Handmade Cards",
    "start": "2026-12-22T09:00",
@@ -1717,6 +2813,25 @@
     "holiday"
    ],
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "a10ba8f4d656",
+   "title": "Men's Basketball vs Pacific",
+   "start": "2026-12-22T19:00",
+   "end": "2026-12-22T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746830",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "a7a4e5bdc271",
@@ -2715,6 +3830,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "9120c0648829",
+   "title": "Things That Are Round",
+   "start": "2027-01-20T19:00",
+   "end": "2027-01-20T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-20/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "128d06968432",
    "title": "Thursday Night Market",
    "start": "2027-01-21T17:30",
@@ -2733,6 +3868,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "b7dc5c61c8b1",
+   "title": "Things That Are Round",
+   "start": "2027-01-21T19:00",
+   "end": "2027-01-21T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-21/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "98cad1783289",
@@ -2772,6 +3927,47 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "7e4f4fb22d93",
+   "title": "Opening Night",
+   "start": "2027-01-22T19:00",
+   "end": "2027-01-22T22:30",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/opening-night/2027-01-22/",
+   "image": "https://capstage.org/wp-content/uploads/Opening-Night-logo-color.png",
+   "cost": "",
+   "description": "@ Opening Night Join us for our Opening Nights!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "7341c7d39919",
+   "title": "Things That Are Round",
+   "start": "2027-01-22T19:00",
+   "end": "2027-01-22T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-22/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "bb927ddd0a22",
@@ -2835,6 +4031,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "8fe27ac1b33f",
+   "title": "Things That Are Round",
+   "start": "2027-01-23T14:00",
+   "end": "2027-01-23T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-01-23/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "231496db6d6c",
    "title": "Cash Levy – Live Comedy",
    "start": "2027-01-23T19:00",
@@ -2895,6 +4111,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "1dad011595cd",
+   "title": "Things That Are Round",
+   "start": "2027-01-24T14:00",
+   "end": "2027-01-24T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-01-24/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "409af7455799",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
    "start": "2027-01-27T15:00",
@@ -2913,6 +4149,47 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "b20af8ba07f5",
+   "title": "Wine Wednesday",
+   "start": "2027-01-27T18:00",
+   "end": "2027-01-27T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/wine-wednesday-13/2027-01-27/",
+   "image": "https://capstage.org/wp-content/uploads/2324-Wine-Wed-1080x1080-generic.png",
+   "cost": "",
+   "description": "@ Wine Wednesdays Join us on our patio from 6:00-7:00 pm for select Wednesday performances throughout the season for wine tasting from our season wine sponsor…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "628537588217",
+   "title": "Things That Are Round",
+   "start": "2027-01-27T19:00",
+   "end": "2027-01-27T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-27/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "c21dbac739fa",
@@ -2955,6 +4232,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ff295cfc86e2",
+   "title": "Things That Are Round",
+   "start": "2027-01-28T19:00",
+   "end": "2027-01-28T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-28/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "30d025ebc2c0",
    "title": "Bistro Nights at Upper Crust Baking Co.",
    "start": "2027-01-29T16:00",
@@ -2972,6 +4269,27 @@
     "food-drink"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "0aa8b10b081f",
+   "title": "Beer Friday",
+   "start": "2027-01-29T18:00",
+   "end": "2027-01-29T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/beer-friday-7/2027-01-29/",
+   "image": "https://capstage.org/wp-content/uploads/2223-Beer-Fridays-square-calendar-logo.png",
+   "cost": "",
+   "description": "@ Beer Friday Beer Fridays at Capital Stage are beer tastings hosted by Oak Park Brewing Co. 6:00-7:00pm every 2nd Friday performance!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "126387ad5491",
@@ -2992,6 +4310,26 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "b3fbd786d2e7",
+   "title": "Things That Are Round",
+   "start": "2027-01-29T19:00",
+   "end": "2027-01-29T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-01-29/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "c5c7f9484e9a",
@@ -3035,6 +4373,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "0a24725b49bf",
+   "title": "Things That Are Round",
+   "start": "2027-01-30T14:00",
+   "end": "2027-01-30T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-01-30/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "9e5a4d5b1224",
    "title": "Keon Polee – Live Comedy",
    "start": "2027-01-30T19:00",
@@ -3073,6 +4431,46 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "9b2d61923bb6",
+   "title": "Things That Are Round",
+   "start": "2027-01-31T14:00",
+   "end": "2027-01-31T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-01-31/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "5c24daa52503",
+   "title": "CapChat",
+   "start": "2027-01-31T16:00",
+   "end": "2027-01-31T17:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-31/2027-01-31/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "a57c65d8a879",
@@ -3115,6 +4513,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ac3a8d847666",
+   "title": "Things That Are Round",
+   "start": "2027-02-03T19:00",
+   "end": "2027-02-03T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-03/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "f809b32a0a05",
    "title": "Thursday Night Market",
    "start": "2027-02-04T17:30",
@@ -3135,6 +4553,46 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "428ce435c62d",
+   "title": "Things That Are Round",
+   "start": "2027-02-04T19:00",
+   "end": "2027-02-04T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-04/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "7b97b7c4715a",
+   "title": "CapChat",
+   "start": "2027-02-04T21:00",
+   "end": "2027-02-04T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-32/2027-02-04/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "bdf5afc074ef",
    "title": "Homeschool Clubhouse: Art History",
    "start": "2027-02-05T11:00",
@@ -3153,6 +4611,46 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "404330766588",
+   "title": "Community Night (Pay-What-You-Will)",
+   "start": "2027-02-05T19:00",
+   "end": "2027-02-05T20:30",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/community-night-pay-what-you-will/2027-02-05/",
+   "image": "https://capstage.org/wp-content/uploads/Community-Nights-logo-colorblack.png",
+   "cost": "",
+   "description": "@ Community Nights (Pay-What-You-Will) Capital Stage welcomes local community groups and organizations into our theatre, patron lounge, and patio to connect…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "8be9e004d798",
+   "title": "Things That Are Round",
+   "start": "2027-02-05T19:00",
+   "end": "2027-02-05T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-05/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "4db48ad0f7ac",
@@ -3196,6 +4694,66 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "7a3b68e7d4ab",
+   "title": "Things That Are Round",
+   "start": "2027-02-06T14:00",
+   "end": "2027-02-06T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-06/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "fec97023b13a",
+   "title": "Things That Are Round",
+   "start": "2027-02-07T14:00",
+   "end": "2027-02-07T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-07/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "620ee807fe99",
+   "title": "CapChat",
+   "start": "2027-02-07T16:00",
+   "end": "2027-02-07T17:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-31/2027-02-07/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "af70af1bd538",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
    "start": "2027-02-10T15:00",
@@ -3214,6 +4772,47 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "5b9f495412e8",
+   "title": "Wine Wednesday",
+   "start": "2027-02-10T18:00",
+   "end": "2027-02-10T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/wine-wednesday-13/2027-02-10/",
+   "image": "https://capstage.org/wp-content/uploads/2324-Wine-Wed-1080x1080-generic.png",
+   "cost": "",
+   "description": "@ Wine Wednesdays Join us on our patio from 6:00-7:00 pm for select Wednesday performances throughout the season for wine tasting from our season wine sponsor…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "08d6b031c500",
+   "title": "Things That Are Round",
+   "start": "2027-02-10T19:00",
+   "end": "2027-02-10T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-10/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "ec6fc5f45ae9",
@@ -3253,6 +4852,26 @@
     "food-drink"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "9dfa12d2a1bc",
+   "title": "Things That Are Round",
+   "start": "2027-02-11T19:00",
+   "end": "2027-02-11T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-11/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "cf6a4d837d35",
@@ -3296,6 +4915,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f02df4f871f2",
+   "title": "Things That Are Round",
+   "start": "2027-02-12T19:00",
+   "end": "2027-02-12T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-12/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "b1465999a6fc",
@@ -3360,6 +4999,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "e80d65efe948",
+   "title": "Things That Are Round",
+   "start": "2027-02-13T14:00",
+   "end": "2027-02-13T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-13/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "a157748eb90b",
    "title": "Saul Trujillo – Live Comedy",
    "start": "2027-02-13T19:00",
@@ -3400,6 +5059,46 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "4394710a2b2b",
+   "title": "Things That Are Round",
+   "start": "2027-02-14T14:00",
+   "end": "2027-02-14T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-14/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "8e59d83423b1",
+   "title": "CapChat",
+   "start": "2027-02-14T16:00",
+   "end": "2027-02-14T17:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-31/2027-02-14/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "c4abe00f44b9",
@@ -3464,6 +5163,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5e6a88480b12",
+   "title": "Things That Are Round",
+   "start": "2027-02-17T19:00",
+   "end": "2027-02-17T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-17/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "e5dbbefbc69e",
    "title": "Thursday Night Market",
    "start": "2027-02-18T17:30",
@@ -3482,6 +5201,46 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "e26b7c92b94e",
+   "title": "Things That Are Round",
+   "start": "2027-02-18T19:00",
+   "end": "2027-02-18T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-18/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "9e159729ad81",
+   "title": "CapChat",
+   "start": "2027-02-18T21:00",
+   "end": "2027-02-18T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-32/2027-02-18/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "0cc9ea79a317",
@@ -3503,6 +5262,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "7b8785e7d313",
+   "title": "ASL Interpreted Performance",
+   "start": "2027-02-19T19:00",
+   "end": "2027-02-19T20:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/asl-interpreted-performance/2027-02-19/",
+   "image": "https://capstage.org/wp-content/uploads/CapStage-ASL-logo-1080x1080-2.png",
+   "cost": "",
+   "description": "@ ASL Interpreted Performance American Sign Language Interpreted Performances Capital Stage offers American Sign Language Interpreted Performances of each main…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "0dee17c6aa29",
    "title": "Mike Paramore – Live Comedy",
    "start": "2027-02-19T19:00",
@@ -3522,6 +5301,26 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "be1bf011e122",
+   "title": "Things That Are Round",
+   "start": "2027-02-19T19:00",
+   "end": "2027-02-19T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round/2027-02-19/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "e3b45fb67e46",
@@ -3586,6 +5385,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "0d84fa2f9733",
+   "title": "Things That Are Round",
+   "start": "2027-02-20T14:00",
+   "end": "2027-02-20T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-20/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "9be341c39e89",
    "title": "Mike Paramore – Live Comedy",
    "start": "2027-02-20T19:00",
@@ -3626,6 +5445,26 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "20328795e443",
+   "title": "Things That Are Round",
+   "start": "2027-02-21T14:00",
+   "end": "2027-02-21T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/things-that-are-round-2/2027-02-21/",
+   "image": "https://capstage.org/wp-content/uploads/ROUND-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Things That Are Round by Callie Kimball Directed by Dena Martinez January 20 – February 21, 2027 Learn More Capital Stage 916-995-5464 View Organizer Website…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "f1995cd3dc8f",
