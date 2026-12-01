@@ -16,7 +16,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=11">
+  <!-- Google Analytics (GA4). The tag only loads on the live domain, so local previews aren't counted. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    if (location.hostname === "explore916.com") {
+      var ga = document.createElement("script");
+      ga.async = true;
+      ga.src = "https://www.googletagmanager.com/gtag/js?id=G-SXTX2GCQ88";
+      document.head.appendChild(ga);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-SXTX2GCQ88");
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -88,6 +101,7 @@
     </div>
     <div class="foot-meta">
       <p id="updated"></p>
+      <p class="privacy-note">Explore 916 uses Google Analytics to count visits and see which events people find useful. No ads, and we don't sell data. <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Opt out of Google Analytics</a>.</p>
       <p>Designed by hpark-design © 2026 Explore 916. All rights reserved.</p>
     </div>
   </footer>
@@ -106,6 +120,6 @@
   </nav>
 
   <script src="data/events.js"></script>
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

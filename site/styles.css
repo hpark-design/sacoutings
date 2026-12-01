@@ -132,6 +132,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .foot p { margin: 0; }
 .foot-meta { margin-top: 24px; display: grid; gap: 4px; }
 #updated { font-style: italic; }
+.foot-meta .privacy-note { margin: 12px 0; }
 .foot a { color: var(--ink); }
 
 @media (max-width: 900px) {

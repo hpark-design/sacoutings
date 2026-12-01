@@ -166,7 +166,7 @@
     const isSaved = saved.has(e.id);
     const link = (inner, cls) => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
     const badges = [isNewSince(e, addDays(today, -3)) ? '<span class="badge new">New</span>' : "", free ? '<span class="badge free">Free</span>' : ""].join("");
-    return `<article class="card">
+    return `<article class="card" data-id="${esc(e.id)}">
       ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="ph" aria-hidden="true">${emoji}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
       <div class="info">
         <div class="title-row">
@@ -307,39 +307,49 @@
     dot.textContent = saved.size;
     dot.hidden = saved.size === 0;
   }
+  // ---------- analytics (Google Analytics events; no-ops if the tag isn't loaded) ----------
+  const track = (name, params = {}) => { try { if (typeof window.gtag === "function") window.gtag("event", name, params); } catch (e) { /* ignore */ } };
+  const eventInfo = (id) => { const e = events.find((x) => x.id === id); return e ? { event_title: e.title.slice(0, 100), event_source: e.source, event_city: e.city } : {}; };
+  let lastSearch = "", searchTimer;
+  const trackSearch = (q) => { clearTimeout(searchTimer); searchTimer = setTimeout(() => {
+    const term = q.toLowerCase(); if (term.length >= 2 && term !== lastSearch) { lastSearch = term; track("search", { search_term: term }); } }, 1500); };
+
   const update = (patch) => { Object.assign(state, { title: "" }, patch, { shown: PAGE }); render(); window.scrollTo({ top: 0 }); };
   const reset = () => update({ ...DEFAULTS });
 
   $("#cats").addEventListener("click", (ev) => {
     const b = ev.target.closest(".cat"); if (!b) return;
     const t = b.dataset.topic;
+    if (t !== state.topic) track("select_category", { category: TOPIC[t].label });
     update({ topic: t === state.topic ? "" : t });
   });
   let typing;
-  $("#q").addEventListener("input", (ev) => { clearTimeout(typing); typing = setTimeout(() => { Object.assign(state, { q: ev.target.value.trim(), title: "", shown: PAGE }); render(); }, 200); });
-  $("#when").addEventListener("change", (ev) => update({ when: ev.target.value }));
-  $("#area").addEventListener("change", (ev) => update({ area: ev.target.value }));
-  $("#free").addEventListener("click", () => update({ free: !state.free }));
-  $("#new").addEventListener("click", () => update({ new: !state.new }));
+  $("#q").addEventListener("input", (ev) => { clearTimeout(typing); typing = setTimeout(() => { Object.assign(state, { q: ev.target.value.trim(), title: "", shown: PAGE }); render(); trackSearch(state.q); }, 200); });
+  $("#when").addEventListener("change", (ev) => { track("filter", { filter_type: "date", filter_value: ev.target.selectedOptions[0].textContent }); update({ when: ev.target.value }); });
+  $("#area").addEventListener("change", (ev) => { track("filter", { filter_type: "area", filter_value: ev.target.value || "All areas" }); update({ area: ev.target.value }); });
+  $("#free").addEventListener("click", () => { track("filter", { filter_type: "free", filter_value: state.free ? "off" : "on" }); update({ free: !state.free }); });
+  $("#new").addEventListener("click", () => { track("filter", { filter_type: "new", filter_value: state.new ? "off" : "on" }); update({ new: !state.new }); });
   $("#saved-btn").addEventListener("click", () => update(state.saved ? { ...DEFAULTS } : { ...DEFAULTS, saved: true }));
   $("#clear").addEventListener("click", reset);
   // Phone tab bar
   document.querySelector(".tabbar").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-tab]"); if (!b) return;
+    track("tab_bar", { tab: b.dataset.tab });
     if (b.dataset.tab === "home") reset();
     else if (b.dataset.tab === "saved") update(state.saved ? { ...DEFAULTS } : { ...DEFAULTS, saved: true });
     else { if (state.saved) update({ ...DEFAULTS }); window.scrollTo({ top: 0 }); $("#q").focus(); }
   });
   $("#home-link").addEventListener("click", (ev) => { ev.preventDefault(); reset(); });
-  $("#more").addEventListener("click", () => { state.shown += PAGE; renderList(); });
+  $("#more").addEventListener("click", () => { track("show_more", { list: listTitle() }); state.shown += PAGE; renderList(); });
 
   document.addEventListener("click", (ev) => {
     const ics = ev.target.closest("[data-ics]");
-    if (ics) { const e = events.find((x) => x.id === ics.dataset.ics); if (e) downloadIcs(e); return; }
+    if (ics) { const e = events.find((x) => x.id === ics.dataset.ics); if (e) { track("add_to_calendar", eventInfo(e.id)); downloadIcs(e); } return; }
     const sv = ev.target.closest("[data-save]");
     if (sv) {
       const id = sv.dataset.save;
       saved.has(id) ? saved.delete(id) : saved.add(id);
+      track(saved.has(id) ? "save_event" : "unsave_event", eventInfo(id));
       persist();
       document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach((b) => b.setAttribute("aria-pressed", String(saved.has(id))));
       updateSavedCount();
@@ -348,7 +358,9 @@
     }
     if (ev.target.closest("[data-reset]")) { reset(); return; }
     const see = ev.target.closest("[data-see]");
-    if (see) { const r = ROWS[+see.dataset.see]; update({ ...DEFAULTS, ...(r.see || r.opts), title: r.title }); return; }
+    if (see) { const r = ROWS[+see.dataset.see]; track("see_all", { row: r.title }); update({ ...DEFAULTS, ...(r.see || r.opts), title: r.title }); return; }
+    const out = ev.target.closest(".card a[href]");
+    if (out) { track("open_event", { ...eventInfo(out.closest(".card").dataset.id), link_url: out.href }); return; }
     const arrow = ev.target.closest(".arrow");
     if (arrow) { const t = arrow.closest(".row").querySelector(".track"); t.scrollBy({ left: +arrow.dataset.dir * t.clientWidth * 0.9 }); }
   });
