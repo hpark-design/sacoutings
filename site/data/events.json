@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T09:11-08:00",
+ "updated": "2026-12-01T12:24-08:00",
  "baseline": "2026-11-27",
- "count": 277,
+ "count": 286,
  "source_counts": {
   "Fairytale Town": 42,
   "Old Sacramento": 57,
   "Historic Folsom": 55,
   "Downtown Davis": 33,
-  "Visit Davis": 24,
+  "Visit Davis": 33,
   "Sacramento History Museum": 7,
   "Capital Stage": 59,
   "Blue Line Arts": 4,
@@ -95,6 +95,23 @@
     "free",
     "music"
    ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "7334b02cf3e3",
+   "title": "Beginner Yoga at the Vineyard",
+   "start": "2026-12-02T12:00",
+   "end": "2026-12-02T14:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/beginner-yoga-at-the-vineyard-12/",
+   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
+   "cost": "$10.00",
+   "description": "Beginner Yoga at the Vineyard in Davis Wednesday, December 2 | 12-1 PM Ticket Includes: Yoga Class Enjoy fresh air, gentle movement, and beautiful vineyard…",
+   "source": "Visit Davis",
+   "tags": [],
    "first_seen": "2026-12-01"
   },
   {
@@ -317,6 +334,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "b77b5498178d",
+   "title": "Wine & Chocolate Paired Tasting",
+   "start": "2026-12-03T17:00",
+   "end": "2026-12-03T20:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/wine-chocolate-paired-tasting/",
+   "image": "https://visitdavis.org/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled-OoIRnT.jpg",
+   "cost": "$30.00",
+   "description": "Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis Thursday, December 3 | 5–8pm Friday, December 4 | 12–5pm Saturday, December 5 |…",
+   "source": "Visit Davis",
+   "tags": [
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "269b286afa48",
    "title": "Thursday Night Market",
    "start": "2026-12-03T17:30",
@@ -514,6 +551,27 @@
    "tags": [
     "date-night",
     "free",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "0e3fdc26a8ac",
+   "title": "Pop-Up Live Music & Food Truck Friday!",
+   "start": "2026-12-04T17:00",
+   "end": "2026-12-04T20:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/pop-up-live-music-food-truck-friday/",
+   "image": "https://visitdavis.org/wp-content/uploads/VD-Great-Bear-Vineyards-155-scaled-e1747859960495-iu0vKY.jpg",
+   "cost": "$15.00",
+   "description": "Pop-Up Live Music & Food Truck Friday in Davis Friday, December 4 | 5–8 PM Surprise! We’re adding a little extra magic to your Friday night!",
+   "source": "Visit Davis",
+   "tags": [
+    "date-night",
+    "food-drink",
     "music"
    ],
    "first_seen": "2026-12-01"
@@ -740,6 +798,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "6205819b0cac",
+   "title": "Tai Chi Basics",
+   "start": "2026-12-05T09:00",
+   "end": "2026-12-05T10:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/tai-chi-basics-2/",
+   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
+   "cost": "$7.00",
+   "description": "Tai Chi Basics Course in Davis Saturday, December 5 | 9–10am Slow down, breathe deep, and start your Saturday with some mindful movement at the vineyard!",
+   "source": "Visit Davis",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "5e74153bb208",
    "title": "Japantown Mochitsuki",
    "start": "2026-12-05T11:00",
@@ -798,6 +875,28 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "7ea6cb152440",
+   "title": "Holiday Gifts & Crafts Event",
+   "start": "2026-12-05T11:30",
+   "end": "2026-12-05T17:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/holiday-gifts-crafts-event/",
+   "image": "https://visitdavis.org/wp-content/uploads/VD-Great-Bear-Vineyards-155-scaled-e1747859960495-iu0vKY.jpg",
+   "cost": "Free",
+   "description": "Holiday Gifts & Crafts at Great Bear Vineyards in Davis Saturday, December 5 | 11:30am–5pm ‘Tis the season to shop, sip, and spread a little holiday cheer!",
+   "source": "Visit Davis",
+   "tags": [
+    "food-drink",
+    "free",
+    "holiday",
+    "markets"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "64fc63f69b0c",
    "title": "Tiny Show at The Pence Gallery",
    "start": "2026-12-05T11:30",
@@ -816,6 +915,25 @@
     "free"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "7eb7d9b4a06c",
+   "title": "Paint n’ Sip",
+   "start": "2026-12-05T12:00",
+   "end": "2026-12-05T14:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/paint-n-sip-2/",
+   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
+   "cost": "$60.00",
+   "description": "Holiday Paint & Sip at Great Bear Vineyards in Davis Saturday, December 5 | 12–2pm Add a little creativity and holiday cheer to your December!",
+   "source": "Visit Davis",
+   "tags": [
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "16abdbe8f040",
@@ -1196,6 +1314,23 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "702898748f76",
+   "title": "Beginner Yoga at the Vineyard",
+   "start": "2026-12-09T12:00",
+   "end": "2026-12-09T13:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/beginner-yoga-at-the-vineyard-13/",
+   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
+   "cost": "$10.00",
+   "description": "Beginner Yoga at the Vineyard in Davis Wednesday, December 9 | 12-1 PM Ticket Includes: Yoga Class Enjoy fresh air, gentle movement, and beautiful vineyard…",
+   "source": "Visit Davis",
+   "tags": [],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "ff9f1f73796b",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
    "start": "2026-12-09T15:00",
@@ -1374,6 +1509,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "8d1c9842a454",
+   "title": "Wine & Chocolate Paired Tasting",
+   "start": "2026-12-10T17:00",
+   "end": "2026-12-10T20:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/wine-chocolate-paired-tasting-2/",
+   "image": "https://visitdavis.org/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled-OoIRnT.jpg",
+   "cost": "$30.00",
+   "description": "Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis!",
+   "source": "Visit Davis",
+   "tags": [
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "7d64b3a1da81",
    "title": "Thursday Night Market",
    "start": "2026-12-10T17:30",
@@ -1411,6 +1566,25 @@
     "food-drink"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "e4a649a0309b",
+   "title": "The Great Bear Nose-Off",
+   "start": "2026-12-10T18:00",
+   "end": "2026-12-10T20:00",
+   "all_day": false,
+   "venue": "Great Bear Vineyards",
+   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/the-great-bear-nose-off/",
+   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
+   "cost": "$5.00",
+   "description": "The Great Bear Nose-Off in Davis Thursday, December 10 | Challenge starts at 6pm Think you’ve got a good nose? It’s time to put it to the test!",
+   "source": "Visit Davis",
+   "tags": [
+    "food-drink"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "d94225c88374",
