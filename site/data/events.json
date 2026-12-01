@@ -1,21 +1,23 @@
 {
- "updated": "2026-12-01T12:24-08:00",
+ "updated": "2026-12-01T14:50-08:00",
  "baseline": "2026-11-27",
- "count": 286,
+ "count": 288,
  "source_counts": {
   "Fairytale Town": 42,
-  "Old Sacramento": 57,
+  "Old Sacramento": 60,
   "Historic Folsom": 55,
   "Downtown Davis": 33,
   "Visit Davis": 33,
-  "Sacramento History Museum": 7,
   "Capital Stage": 59,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 26,
-  "Ticketmaster": 0
+  "Ticketmaster": 0,
+  "Sacramento History Museum": 7
  },
- "failed_sources": [],
+ "failed_sources": [
+  "Sacramento History Museum"
+ ],
  "events": [
   {
    "id": "d5f24772c800",
@@ -834,6 +836,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "fe1ffe9e8a9c",
+   "title": "Mochitsuki Day",
+   "start": "2026-12-05T11:00",
+   "end": "2026-12-05T15:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/mochitsuki-day/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/JT-mochitsuki-Website-bug-1111826.jpg",
+   "cost": "",
+   "description": "Experience the traditional Japanese art of mochitsuki (rice pounding) with fun activities for all ages!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "family",
+    "markets"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "ec3bcc8f6f3d",
    "title": "Monthly Family Activity Day | December",
    "start": "2026-12-05T11:00",
@@ -995,20 +1018,22 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "23bdd57c7d81",
+   "id": "758747f16fb8",
    "title": "Holiday Cheer!",
    "start": "2026-12-05T15:00",
-   "end": "2026-12-05T18:00",
+   "end": "2026-12-19T18:00",
    "all_day": false,
-   "venue": "The Hasting Annex",
-   "address": "1002 2nd Street",
+   "venue": "",
+   "address": "",
    "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/holiday-cheer/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
+   "url": "https://www.oldsacramento.com/event/holiday-cheer/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Holiday-cheer-Website-bug-26-1111926.jpg",
    "cost": "",
-   "description": "",
-   "source": "Sacramento History Museum",
+   "description": "Thousands of Sacramentans come down to Old Sacramento during the Holidays to see the K Street Christmas Tree, attend Theatre of Lights, get in some holiday…",
+   "source": "Old Sacramento",
    "tags": [
+    "arts",
+    "family",
     "holiday"
    ],
    "first_seen": "2026-12-01"
@@ -1349,6 +1374,27 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "917fcda9e732",
+   "title": "West End Blues Concert",
+   "start": "2026-12-09T18:00",
+   "end": "2026-12-09T20:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/west-end-blues-concert/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/WEB-129-Website-bug-1102026.jpg",
+   "cost": "",
+   "description": "Celebrate the holiday season with the Sacramento History Museum at a special edition of West End Blues, honoring the remarkable women who helped shape…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "fc61e1b993ba",
