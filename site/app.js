@@ -234,7 +234,7 @@
     const out = shown.length ? [`<div class="grid">${shown.map((item) => card(item, true)).join("")}</div>`] : [];
     if (!list.length) {
       out.push(state.saved
-        ? `<div class="empty"><div class="ico">🤍</div><p>Nothing saved yet. Tap the heart on any event to keep it here.</p><button type="button" data-reset>Browse events</button></div>`
+        ? `<div class="empty"><div class="ico heart">${ICON.heart}</div><p>Nothing saved yet. Tap the heart on any event to keep it here.</p><button type="button" data-reset>Browse events</button></div>`
         : `<div class="empty"><div class="ico">🔍</div><p>No events match those filters.</p><button type="button" data-reset>Clear filters</button></div>`);
     }
     $("#results").innerHTML = out.join("");
@@ -295,7 +295,7 @@
     $("#new").setAttribute("aria-pressed", String(state.new));
     $("#saved-btn").setAttribute("aria-pressed", String(state.saved));
     const tab = state.saved ? "saved" : state.q ? "search" : "home";
-    document.querySelectorAll(".tabbar [data-tab]").forEach((b) => b.toggleAttribute("aria-current", b.dataset.tab === tab));
+    document.querySelectorAll(".tabbar [data-tab]").forEach((b) => b.dataset.tab === tab ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
     updateSavedCount();
   }
   function updateSavedCount() {
