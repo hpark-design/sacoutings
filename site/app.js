@@ -209,7 +209,7 @@
         <div class="track">${items.map((it) => card(it, r.opts.when !== "today")).join("")}</div>
       </section>`;
     }).join("");
-    $("#home").innerHTML = html || `<div class="empty"><div class="ico">🌳</div><p>No upcoming events right now — check back tomorrow.</p></div>`;
+    $("#home").innerHTML = html || `<div class="empty"><div class="ico line">${CAT_ICON.outdoors}</div><p>No upcoming events right now — check back tomorrow.</p></div>`;
     document.querySelectorAll("#home .row").forEach(updateArrows);
   }
   function updateArrows(row) {
