@@ -1,23 +1,21 @@
 {
- "updated": "2026-12-01T14:50-08:00",
+ "updated": "2026-12-01T21:59-08:00",
  "baseline": "2026-11-27",
  "count": 288,
  "source_counts": {
   "Fairytale Town": 42,
-  "Old Sacramento": 60,
+  "Old Sacramento": 61,
   "Historic Folsom": 55,
   "Downtown Davis": 33,
   "Visit Davis": 33,
+  "Sacramento History Museum": 7,
   "Capital Stage": 59,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 26,
-  "Ticketmaster": 0,
-  "Sacramento History Museum": 7
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Sacramento History Museum"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "d5f24772c800",
@@ -2996,20 +2994,21 @@
    "first_seen": "2026-11-30"
   },
   {
-   "id": "b5d6bd4da5a5",
+   "id": "1fec1c193d53",
    "title": "The Ghost Writers of Christmas Past",
    "start": "2026-12-21T18:00",
-   "end": "2026-12-21T20:30",
+   "end": "2026-12-23T20:30",
    "all_day": false,
-   "venue": "Sacramento History Museum",
-   "address": "101 I Street",
+   "venue": "",
+   "address": "",
    "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/the-ghost-writers-of-christmas-past/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Ghost_Writers_Christmas_Past_under_2MB.jpg",
+   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
    "cost": "",
-   "description": "",
-   "source": "Sacramento History Museum",
+   "description": "Step inside \"A Christmas Carol\" as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
+   "source": "Old Sacramento",
    "tags": [
+    "arts",
     "holiday"
    ],
    "first_seen": "2026-12-01"
