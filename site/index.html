@@ -11,12 +11,18 @@
   <meta property="og:url" content="https://explore916.com/">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://explore916.com/">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131313" media="(prefers-color-scheme: dark)">
+  <script>
+    // Apply a saved light/dark choice before the page draws, so it never flashes the wrong theme.
+    try { var t = localStorage.getItem("explore916:theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="styles.css?v=13">
   <!-- Google Analytics (GA4). The tag only loads on the live domain, so local previews aren't counted. -->
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -41,10 +47,20 @@
         <span class="sr-only">Search events</span>
         <input id="q" type="search" placeholder="Search events, places, things to do" autocomplete="off">
       </label>
-      <button class="saved-btn" id="saved-btn" type="button" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
-        <span>Saved</span> <span class="count" id="saved-count">0</span>
-      </button>
+      <div class="header-actions">
+        <div class="theme-toggle" id="theme-toggle" role="group" aria-label="Color theme">
+          <button type="button" data-theme-choice="light" aria-pressed="true" aria-label="Light mode" title="Light mode">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M12 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path d="M9 4V2.5M12.5355 5.4645L13.5962 4.4038M14 9H15.5M12.5355 12.5355L13.5962 13.5962M9 14V15.5M5.4645 12.5355L4.4038 13.5962M4 9H2.5M5.4645 5.4645L4.4038 4.4038"/></svg>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark mode" title="Dark mode">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9.9 3.85C6.65 3.25 3.75 5.75 3.75 9C3.75 11.9 6.1 14.25 9 14.25C11.35 14.25 13.45 12.7 14.2 10.55C12.25 11.45 9.95 10.85 8.8 9.05C7.65 7.25 8.1 5.1 9.9 3.85Z"/></svg>
+          </button>
+        </div>
+        <button class="saved-btn" id="saved-btn" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+          <span>Saved</span> <span class="count" id="saved-count">0</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -120,6 +136,6 @@
   </nav>
 
   <script src="data/events.js"></script>
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

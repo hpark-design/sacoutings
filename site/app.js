@@ -376,6 +376,28 @@
   }
   $("#sources").textContent = Object.keys(data.source_counts || {}).filter((k) => data.source_counts[k] > 0).join(", ") || "—";
 
+  // ---------- light / dark toggle ----------
+  const THEME_KEY = "explore916:theme";
+  const darkQuery = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  const currentTheme = () => document.documentElement.getAttribute("data-theme") || (darkQuery && darkQuery.matches ? "dark" : "light");
+  function syncThemeToggle() {
+    const t = currentTheme();
+    document.querySelectorAll("[data-theme-choice]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeChoice === t)));
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", t === "dark" ? "#131313" : "#ffffff"));
+  }
+  $("#theme-toggle").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-theme-choice]"); if (!b) return;
+    const t = b.dataset.themeChoice;
+    if (t === currentTheme() && document.documentElement.hasAttribute("data-theme")) return;
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem(THEME_KEY, t); } catch (e) { /* private mode */ }
+    track("theme", { theme: t });
+    syncThemeToggle();
+  });
+  // With no saved choice, keep following the device if it switches (e.g. automatic dark mode at night).
+  if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", syncThemeToggle);
+  syncThemeToggle();
+
   readHash();
   render();
   window.addEventListener("hashchange", () => { readHash(); render(); });
