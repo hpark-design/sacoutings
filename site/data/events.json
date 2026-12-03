@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-02T18:37-08:00",
+ "updated": "2026-12-03T07:40-08:00",
  "baseline": "2026-11-27",
- "count": 285,
+ "count": 278,
  "source_counts": {
   "Fairytale Town": 41,
-  "Old Sacramento": 61,
-  "Historic Folsom": 54,
-  "Downtown Davis": 33,
-  "Visit Davis": 33,
+  "Old Sacramento": 60,
+  "Historic Folsom": 53,
+  "Downtown Davis": 32,
+  "Visit Davis": 32,
   "Sacramento History Museum": 7,
-  "Capital Stage": 59,
+  "Capital Stage": 58,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 25,
+  "Sac State": 23,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -34,163 +34,6 @@
    "tags": [
     "arts",
     "free"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "7334b02cf3e3",
-   "title": "Beginner Yoga at the Vineyard",
-   "start": "2026-12-02T12:00",
-   "end": "2026-12-02T14:00",
-   "all_day": false,
-   "venue": "Great Bear Vineyards",
-   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/beginner-yoga-at-the-vineyard-12/",
-   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
-   "cost": "$10.00",
-   "description": "Beginner Yoga at the Vineyard in Davis Wednesday, December 2 | 12-1 PM Ticket Includes: Yoga Class Enjoy fresh air, gentle movement, and beautiful vineyard…",
-   "source": "Visit Davis",
-   "tags": [],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "c43592d1eed4",
-   "title": "Noon Live: The Grinch",
-   "start": "2026-12-02T12:00",
-   "end": "2026-12-02T13:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "The University Union at Sacramento State Redwood Room, 1st Floor 6000 J Street Sacramento, CA 9581",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D205489539",
-   "image": "https://www.trumba.com/i/DgAQCllNGRKIIM9gww9Mb6fl.jpg",
-   "cost": "Free",
-   "description": "DESCRIPTION Celebrate the holidays with a free screening of The Grinch , the 2018 animated comedy inspired by the beloved Dr. Seuss classic!",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "comedy",
-    "free"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "9b21a1c93ee3",
-   "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
-   "start": "2026-12-02T15:00",
-   "end": "2026-12-02T18:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-year-round-fresh-local-in-central-park-50th-anniversary-year-2-3-2/2026-12-02/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "The Davis Farmers Market continues every Wednesday in Central Park with new fall hours!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "c365f52ddd17",
-   "title": "Donate & Skate: Carl Sundahl Elementary",
-   "start": "2026-12-02T18:00",
-   "end": "2026-12-02T20:00",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/donate-skate-carl-sundahl-elementary/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/10/2.png",
-   "cost": "",
-   "description": "Donate & Skate: Carl Sundahl Elementary Wednesday, December 2, 2026 6:00 PM Skate Session Only Historic Folsom Ice Rink ⛸️ Skate for a cause!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "396081b58c82",
-   "title": "Concert Band",
-   "start": "2026-12-02T19:00",
-   "end": "2026-12-02T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956098",
-   "image": "https://www.trumba.com/i/DgBztzH4CFyRUoM9TqI06Auf.jpg",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Our student Concert Band performs, under the direction of Dr. Matthew Morse.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "family",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "216258cd666c",
-   "title": "Laugh It Forward – Live Comedy",
-   "start": "2026-12-02T19:00",
-   "end": "2026-12-02T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/laugh-it-forward-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/data-8.jpg",
-   "cost": "",
-   "description": "$20 of every admission goes to the Embarcadero Lions Club Headliner Tristan Johnson",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "2d1b796440bd",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-02T19:00",
-   "end": "2026-12-02T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-02/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "1a270c302843",
-   "title": "University Dance Company - ALUMNI NIGHT",
-   "start": "2026-12-02T19:00",
-   "end": "2026-12-02T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "University Theatre, Shasta Hall 113",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802816",
-   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
-   "cost": "Pay What You Can Donation",
-   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
-   "source": "Sac State",
-   "tags": [
-    "arts"
    ],
    "first_seen": "2026-12-01"
   },
@@ -3328,6 +3171,25 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "1b44c6c7cc41",
+   "title": "Men's Basketball vs CSUN",
+   "start": "2026-12-31T13:00",
+   "end": "2026-12-31T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746902",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-03"
   },
   {
    "id": "9f2487f02a04",
