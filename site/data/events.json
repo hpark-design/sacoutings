@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-03T14:51-08:00",
+ "updated": "2026-12-04T06:28-08:00",
  "baseline": "2026-11-27",
- "count": 278,
+ "count": 291,
  "source_counts": {
-  "Fairytale Town": 41,
+  "Fairytale Town": 39,
   "Old Sacramento": 60,
-  "Historic Folsom": 53,
-  "Downtown Davis": 32,
-  "Visit Davis": 32,
+  "Historic Folsom": 52,
+  "Downtown Davis": 55,
+  "Visit Davis": 30,
   "Sacramento History Museum": 7,
-  "Capital Stage": 58,
+  "Capital Stage": 56,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 23,
+  "Sac State": 21,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -38,244 +38,25 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "f2cfc5ae69dd",
-   "title": "Korea Day: Korean Music Meets the World",
-   "start": "2026-12-03T10:30",
-   "end": "2026-12-03T14:45",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "University Union, Hinde Auditorium",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214418033",
-   "image": "https://www.trumba.com/i/DgDiExPOBRtJJLWPTN2spHkd.jpg",
-   "cost": "Free",
-   "description": "",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "free",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "eb840ab4924b",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-03T11:00",
-   "end": "2026-12-03T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-5/2026-12-03/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "id": "42d20ed32961",
+   "title": "Pence Gallery Holiday Market",
+   "start": "2026-12-04T00:00",
+   "end": "2026-12-24T23:59",
+   "all_day": true,
+   "venue": "Pence Gallery",
+   "address": "212 D St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/pence-gallery-holiday-market/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/pence-holiday-market.webp",
    "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "94a01b28fd6c",
-   "title": "Craft Time in the Story Center",
-   "start": "2026-12-03T14:30",
-   "end": "2026-12-03T15:00",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-6/2026-12-03/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thursday at 2:30pm in December for Craft Time! Craft time is free with park admission.",
-   "source": "Fairytale Town",
+   "description": "A treasure trove of handcrafted items created by 50+ regional artists and artisans, perfect for holiday gift giving: unique ceramics, cozy knit scarves…",
+   "source": "Downtown Davis",
    "tags": [
     "arts",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "0fbb46a02858",
-   "title": "Ice Skating Classes",
-   "start": "2026-12-03T16:00",
-   "end": "2026-12-03T17:30",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/ice-skating-classes/2026-12-03/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Blue-and-White-Modern-Winter-Ice-Skating-Instagram-Post-1080-x-1350-px-2-1.jpeg",
-   "cost": "",
-   "description": "⛸️ Learn to Skate at the Folsom Historic District Ice Rink!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "b77b5498178d",
-   "title": "Wine & Chocolate Paired Tasting",
-   "start": "2026-12-03T17:00",
-   "end": "2026-12-03T20:00",
-   "all_day": false,
-   "venue": "Great Bear Vineyards",
-   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/wine-chocolate-paired-tasting/",
-   "image": "https://visitdavis.org/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled-OoIRnT.jpg",
-   "cost": "$30.00",
-   "description": "Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis Thursday, December 3 | 5–8pm Friday, December 4 | 12–5pm Saturday, December 5 |…",
-   "source": "Visit Davis",
-   "tags": [
-    "date-night",
-    "food-drink"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "269b286afa48",
-   "title": "Thursday Night Market",
-   "start": "2026-12-03T17:30",
-   "end": "2026-12-03T20:30",
-   "all_day": false,
-   "venue": "Folsom Station Plaza",
-   "address": "915 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/thursday-night-market/2026-12-03/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
-   "cost": "",
-   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
+    "holiday",
     "markets"
    ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "19b197a5215b",
-   "title": "Davis Candlelight Parade, Tree Lighting and Winter Wonderland",
-   "start": "2026-12-03T18:00",
-   "end": "2026-12-03T20:00",
-   "all_day": false,
-   "venue": "Davis Food Co-op",
-   "address": "620 G Street",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-candlelight-parade-tree-lighting-and-winter-wonderland/",
-   "image": "https://visitdavis.org/wp-content/uploads/639294048196400000-oTsnHQ.png",
-   "cost": "",
-   "description": "The City of Davis invites the community to attend the 45 th annual Candlelight Parade, Community Tree Lighting and Winter Wonderland celebration on Thursday…",
-   "source": "Visit Davis",
-   "tags": [
-    "date-night",
-    "family",
-    "festivals",
-    "food-drink",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "67e72b2af3a0",
-   "title": "Women's Basketball vs Cal State Fullerton",
-   "start": "2026-12-03T18:30",
-   "end": "2026-12-03T21:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757013",
-   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
-   "cost": "$17 adults, $12 youth (3-12)/staff",
-   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "0bf06ed2b20c",
-   "title": "Jazz Ensembles",
-   "start": "2026-12-03T19:00",
-   "end": "2026-12-03T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956101",
-   "image": "https://www.trumba.com/i/DgDkj8ElmsdvHoI4Sy9ckcHC.jpg",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Our award-winning jazz ensembles perform, featuring our big bands and Latin Jazz Band under the direction of Dr. Greg Johnson and Mike Rocha.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "61ddc7ca097a",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-03T19:00",
-   "end": "2026-12-03T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-03/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "8ae848ce8910",
-   "title": "University Dance Company 2026",
-   "start": "2026-12-03T19:00",
-   "end": "2026-12-03T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "University Theatre, Shasta Hall 113",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802808",
-   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
-   "cost": "$12-$22",
-   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
-   "source": "Sac State",
-   "tags": [
-    "arts"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "2886b4605588",
-   "title": "CapChat",
-   "start": "2026-12-03T21:00",
-   "end": "2026-12-03T21:30",
-   "all_day": false,
-   "venue": "Capital Stage",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/capchat-32/2026-12-03/",
-   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
-   "cost": "",
-   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "069de2e5d65b",
@@ -297,6 +78,28 @@
     "festivals"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "d1cfdb0aa717",
+   "title": "The Artery Winter Market",
+   "start": "2026-12-04T00:00",
+   "end": "2027-01-03T23:59",
+   "all_day": true,
+   "venue": "The Artery",
+   "address": "207 G St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/the-artery-winter-market/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/artery-winter-market.webp",
+   "cost": "",
+   "description": "Discover a wonderful selection of handmade ornaments, jewelry, unique gifts and one-of-a-kind art and crafts, all created by The Artery’s 60 talented local…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "free",
+    "holiday",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "c91653ea6bf9",
@@ -521,7 +324,26 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "29e2dc19c4ae",
+   "id": "21976fda83e7",
+   "title": "Tiny Show",
+   "start": "2026-12-05T00:00",
+   "end": "2026-12-30T23:59",
+   "all_day": true,
+   "venue": "Pence Gallery",
+   "address": "212 D St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/tiny-show/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/tiny-show.webp",
+   "cost": "",
+   "description": "This exhibit highlights the enormous talent behind tiny works of art.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "a8e32517554d",
    "title": "Davis Farmers Market",
    "start": "2026-12-05T08:00",
    "end": "2026-12-05T13:00",
@@ -538,7 +360,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "78dc55538c3c",
@@ -721,6 +543,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "7fdc8e3a8cad",
+   "title": "Death or Glory Tattoo Presents: Toys for Tats ’26 & Holiday Maker’s Market",
+   "start": "2026-12-05T12:00",
+   "end": "2026-12-05T20:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/death-or-glory-tattoo-presents-toys-for-tats-26-holiday-makers-market/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/death-or-glory-tattoo-storefront.webp",
+   "cost": "",
+   "description": "What is it? ​ This event is our annual toy drive event held at the shop.",
+   "source": "Downtown Davis",
+   "tags": [
+    "holiday",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "7eb7d9b4a06c",
    "title": "Paint n’ Sip",
    "start": "2026-12-05T12:00",
@@ -757,6 +599,26 @@
     "sports"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "91591c7511b6",
+   "title": "Pictures in the Plaza",
+   "start": "2026-12-05T13:00",
+   "end": "2026-12-05T15:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/pictures-in-the-plaza-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/11/pictures-in-the-plaza-photos-v2.png",
+   "cost": "",
+   "description": "Free photos with Santa, Mrs. Claus and friends in E Street Plaza, with printed photos to take home. Plus, live music at 2 p.m.",
+   "source": "Downtown Davis",
+   "tags": [
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "dd57ba58d478",
@@ -899,6 +761,29 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "06eb26e51870",
+   "title": "Davis Craft and Vintage Fair",
+   "start": "2026-12-06T10:00",
+   "end": "2026-12-06T16:00",
+   "all_day": false,
+   "venue": "Central Park",
+   "address": "301 C St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
+   "cost": "",
+   "description": "Shop from friendly vendors with local handmade and original art, crafts, quality vintage items, upcycled treasures, earth-friendly creations, good food and…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "festivals",
+    "food-drink",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "419ea9cfb022",
    "title": "Sacramento Holiday Cruise",
    "start": "2026-12-06T11:00",
@@ -920,24 +805,24 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "b3973049b36a",
+   "id": "9e2b4b33f343",
    "title": "Art in Action: Terrific Tiny Treasures",
    "start": "2026-12-06T13:00",
    "end": "2026-12-06T15:00",
    "all_day": false,
    "venue": "Pence Gallery",
-   "address": "212 D Street, Davis, CA 95616",
+   "address": "212 D St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/art-in-action-terrific-tiny-treasures/",
-   "image": "https://visitdavis.org/wp-content/uploads/Art-in-Action-logo-20-3pUzPU.jpg",
-   "cost": "$5 – $10",
+   "url": "https://davisdowntown.com/event/art-in-action-terrific-tiny-treasures/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/art-in-action.webp",
+   "cost": "",
    "description": "Art in Action: Terrific Tiny Treasures in Davis Sunday, December 6, 1-3 PM $5 Members, $10 Non-Members (per person, all materials included) Sculpt your…",
-   "source": "Visit Davis",
+   "source": "Downtown Davis",
    "tags": [
     "arts",
     "family"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "f45d1fc1d887",
@@ -1101,6 +986,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "7ff420ef13e5",
+   "title": "Wrapped with Care – Free Community Gift Wrapping",
+   "start": "2026-12-08T16:00",
+   "end": "2026-12-08T19:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
+   "cost": "",
+   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
+   "source": "Downtown Davis",
+   "tags": [
+    "free"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "d026dcdbdc5d",
    "title": "Women's Basketball vs San Francisco",
    "start": "2026-12-08T18:30",
@@ -1155,6 +1059,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "41c75215d0da",
+   "title": "Science Cafe",
+   "start": "2026-12-09T17:30",
+   "end": "2026-12-09T19:30",
+   "all_day": false,
+   "venue": "The G Street Wunderbar",
+   "address": "228 G St",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/science-cafe/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/science-cafe.webp",
+   "cost": "",
+   "description": "Hosted by Prof. Jared Shaw, featuring expert speakers on a variety of topics. Brought to you by the UC Davis College of Letters and Science. Free.",
+   "source": "Downtown Davis",
+   "tags": [
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "917fcda9e732",
@@ -1475,6 +1399,23 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "fb98aff238f0",
+   "title": "Dayton Claudio: Abstraction Meets Tactile Reality",
+   "start": "2026-12-11T00:00",
+   "end": "2027-02-03T23:59",
+   "all_day": true,
+   "venue": "Pence Gallery",
+   "address": "212 D St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/dayton-claudio-abstraction-meets-tactile-reality/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/dayton-claudio-abstraction.webp",
+   "cost": "",
+   "description": "Dayton Claudio creates three-dimensional, clay-formed canvases that bridge the space between nature and abstraction, translating the brushwork of the historic…",
+   "source": "Downtown Davis",
+   "tags": [],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "ced5aa1ee9a0",
    "title": "Story Time in the Story Center",
    "start": "2026-12-11T11:00",
@@ -1494,7 +1435,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "740398c94e8b",
+   "id": "075f3aaacff0",
    "title": "2nd Friday ArtAbout – Monthly Downtown Davis Art Walk (Free!)",
    "start": "2026-12-11T17:00",
    "end": "2026-12-11T21:00",
@@ -1513,7 +1454,29 @@
     "free",
     "outdoors"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "59478b3c78ab",
+   "title": "Davis Craft and Vintage Fair: ArtAbout Night Market",
+   "start": "2026-12-11T17:00",
+   "end": "2026-12-11T21:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair-artabout-night-market/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
+   "cost": "",
+   "description": "During 2nd Friday ArtAbout, shop arts, crafts and vintage micro-businesses’ booths in E Street Plaza, plus free live music. Weather permitting.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "festivals",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "75af2901627c",
@@ -1557,6 +1520,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "1c1ac82860ec",
+   "title": "Book Signing and Demonstration: Christopher Dewees",
+   "start": "2026-12-11T18:00",
+   "end": "2026-12-11T20:00",
+   "all_day": false,
+   "venue": "The Artery",
+   "address": "207 G St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/book-signing-and-demonstration-christopher-dewees/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/dewees-gyotaku-fish-print.webp",
+   "cost": "",
+   "description": "Christopher Dewees will sign his book, A Life Among Fishes: The Art of Gyotaku, and demonstrate his fish printing technique throughout the evening during 2nd…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "free"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "59897df07de0",
@@ -1639,7 +1622,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "a9789b431848",
+   "id": "b6221db742aa",
    "title": "Davis Farmers Market",
    "start": "2026-12-12T08:00",
    "end": "2026-12-12T13:00",
@@ -1656,7 +1639,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "b030126a83e9",
@@ -1902,6 +1885,48 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "e668a38e2585",
+   "title": "Davis Craft and Vintage Fair",
+   "start": "2026-12-13T10:00",
+   "end": "2026-12-13T16:00",
+   "all_day": false,
+   "venue": "Central Park",
+   "address": "301 C St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
+   "cost": "",
+   "description": "Shop from friendly vendors with local handmade and original art, crafts, quality vintage items, upcycled treasures, earth-friendly creations, good food and…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "festivals",
+    "food-drink",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "b02fe925a2bd",
+   "title": "Sublimation Collage Workshop with Heather Hogan",
+   "start": "2026-12-13T10:00",
+   "end": "2026-12-13T13:30",
+   "all_day": false,
+   "venue": "Pence Gallery",
+   "address": "212 D St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/sublimation-collage-workshop-with-heather-hogan/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/sublimation-collage.webp",
+   "cost": "",
+   "description": "Learn how to transform paper collage into vibrant, permanent fabric prints and functional art.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "8d961d6be64d",
    "title": "Breakfast with Santa",
    "start": "2026-12-13T11:00",
@@ -2081,6 +2106,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "9a02a975ee15",
+   "title": "Wrapped with Care – Free Community Gift Wrapping",
+   "start": "2026-12-15T16:00",
+   "end": "2026-12-15T19:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
+   "cost": "",
+   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
+   "source": "Downtown Davis",
+   "tags": [
+    "free"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "6dc4fb85fe98",
    "title": "Movies on Ice – Elf",
    "start": "2026-12-15T18:00",
@@ -2099,6 +2143,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "61481d961ddf",
+   "title": "Live Jazz: Jim Frink Trio",
+   "start": "2026-12-15T19:30",
+   "end": "2026-12-15T22:30",
+   "all_day": false,
+   "venue": "Root of Happiness Kava Bar",
+   "address": "211 F St",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/live-jazz-jim-frink-trio/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/jim-frink-trio-root-of-happiness.webp",
+   "cost": "",
+   "description": "Jim Frink is a drummer and educator based in Davis. The jazz trio plays improvisational music ranging from standards to modern jazz to Balkan folk and beyond.",
+   "source": "Downtown Davis",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "2b7bf15f67c5",
@@ -2237,6 +2301,25 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "52392ef3d4fd",
+   "title": "Adult Art Night",
+   "start": "2026-12-17T19:30",
+   "end": "2026-12-17T21:00",
+   "all_day": false,
+   "venue": "Bubblegum Art Studio",
+   "address": "305 D St",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/adult-art-night/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/bubblegum-adult-art-night.webp",
+   "cost": "",
+   "description": "A fun, social night out centered around making art together. Each session is instructor-led with an easy, approachable art project that anyone can do.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "3ec7bce603d0",
@@ -2456,7 +2539,7 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "3a25ce272944",
+   "id": "ce9234d329f9",
    "title": "Davis Farmers Market",
    "start": "2026-12-19T08:00",
    "end": "2026-12-19T13:00",
@@ -2473,7 +2556,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "11a8b4258ff6",
@@ -2678,6 +2761,29 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "e1ff0106d94a",
+   "title": "Davis Craft and Vintage Fair",
+   "start": "2026-12-20T10:00",
+   "end": "2026-12-20T16:00",
+   "all_day": false,
+   "venue": "Central Park",
+   "address": "301 C St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair-3/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
+   "cost": "",
+   "description": "Shop from friendly vendors with local handmade and original art, crafts, quality vintage items, upcycled treasures, earth-friendly creations, good food and…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "festivals",
+    "food-drink",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "764e10f0c010",
    "title": "Sacramento Holiday Cruise",
    "start": "2026-12-20T11:00",
@@ -2757,6 +2863,23 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "89a3b1284814",
+   "title": "Solstice Fundraiser for HEART of Davis",
+   "start": "2026-12-21T00:00",
+   "end": "2026-12-21T23:59",
+   "all_day": false,
+   "venue": "Tim’s Hawaiian BBQ",
+   "address": "516 2nd St",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/solstice-fundraiser-for-heart-of-davis/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/heart-of-davis-dine-out.webp",
+   "cost": "",
+   "description": "HEART of Davis is a small, volunteer-led nonprofit working to make a difference in the lives of homeless neighbors.",
+   "source": "Downtown Davis",
+   "tags": [],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "77f8fd81ccee",
    "title": "Winter Workshop l – Handmade Holiday Frames & Cards",
    "start": "2026-12-21T09:00",
@@ -2815,6 +2938,25 @@
     "holiday"
    ],
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "d25d1cb0ddb8",
+   "title": "Wrapped with Care – Free Community Gift Wrapping",
+   "start": "2026-12-22T16:00",
+   "end": "2026-12-22T19:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping-3/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
+   "cost": "",
+   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
+   "source": "Downtown Davis",
+   "tags": [
+    "free"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "a10ba8f4d656",
@@ -2975,7 +3117,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "988fc97b24bc",
+   "id": "422eb8d98c2e",
    "title": "Davis Farmers Market",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
@@ -2992,7 +3134,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "205acac3f184",
@@ -3133,6 +3275,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "133bc36fb454",
+   "title": "KDRT Suds & Sounds Mixer",
+   "start": "2026-12-30T16:00",
+   "end": "2026-12-30T18:00",
+   "all_day": false,
+   "venue": "Armadillo Music",
+   "address": "207 F St",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/kdrt-suds-sounds-mixer/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/kdrt-suds-and-sounds.webp",
+   "cost": "",
+   "description": "Meet and greet KDRT DJs, volunteers, friends and fans. Pick some vinyl to spin and enjoy a beverage at the Bootleg Bar.",
+   "source": "Downtown Davis",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "070f91c492be",
    "title": "Rockin’ New Year’s Eve at the Historic Folsom Ice Rink!",
    "start": "2026-12-31T10:00",
@@ -3233,6 +3394,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "f0f4eea097ff",
+   "title": "Mumbo Gumbo New Year’s Eve",
+   "start": "2026-12-31T20:30",
+   "end": "2026-12-31T23:59",
+   "all_day": false,
+   "venue": "Davis Odd Fellows",
+   "address": "415 2nd St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/mumbo-gumbo-new-years-eve/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/mumbo-gumbo-nye-dance-party.webp",
+   "cost": "",
+   "description": "Ring in the new year with a dance party in the Upper Hall with the popular Mumbo Gumbo, playing soul, zydeco, blues, Cajun and country.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "holiday"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "840cdeeae19f",
    "title": "Sacramento New Year’s Eve Rock the Yacht Cruise",
    "start": "2026-12-31T22:30",
@@ -3253,7 +3434,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "63759e9407cf",
+   "id": "00cde9ba13ee",
    "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
@@ -3270,7 +3451,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "8e8d295d5a71",
@@ -3311,6 +3492,25 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "7a879a8c2eb3",
+   "title": "Men's Basketball vs CSU Bakersfield",
+   "start": "2027-01-02T19:00",
+   "end": "2027-01-02T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746904",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "2b14f3555b26",
@@ -3391,6 +3591,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "8ae456187181",
+   "title": "Women's Basketball vs UC Irvine",
+   "start": "2027-01-07T18:30",
+   "end": "2027-01-07T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757036",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "8eda21ddf221",
    "title": "Homeschool Clubhouse: Art History",
    "start": "2027-01-08T11:00",
@@ -3411,7 +3630,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "3fc97330e652",
+   "id": "d51d16ff8d26",
    "title": "2nd Friday ArtAbout – Monthly Downtown Davis Art Walk (Free!)",
    "start": "2027-01-08T17:00",
    "end": "2027-01-08T21:00",
@@ -3430,7 +3649,7 @@
     "free",
     "outdoors"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "b7d2173f0e71",
@@ -3453,7 +3672,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "5d9f80ccbf7d",
+   "id": "7fe499a54dc3",
    "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
@@ -3470,7 +3689,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "7858b809c3dd",
@@ -3709,7 +3928,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "0aee7d6f5b83",
+   "id": "8d9ef82187b0",
    "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
@@ -3726,7 +3945,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "49d00ebf3af8",
@@ -4011,7 +4230,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "5d8646f2ff58",
+   "id": "1bdeff36efa1",
    "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
@@ -4028,7 +4247,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "9042c6aa6d6e",
@@ -4150,6 +4369,25 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "52dbc4bd049f",
+   "title": "Django Masters Presents the Olli Soikkeli Trio & Voyage Hot Club",
+   "start": "2027-01-25T19:00",
+   "end": "2027-01-25T21:00",
+   "all_day": false,
+   "venue": "Veterans Memorial Theatre",
+   "address": "277 E. 14th St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/django-masters-presents-the-olli-soikkeli-trio-voyage-hot-club/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/django-masters-davis-2027.jpg",
+   "cost": "",
+   "description": "Get ready for a night of Django Reinhardt-inspired gypsy jazz in Davis.",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts"
+   ],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "409af7455799",
@@ -4353,7 +4591,7 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "c5c7f9484e9a",
+   "id": "e5e6d152ebc8",
    "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
@@ -4370,7 +4608,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "648c8b8fb2e4",
@@ -4674,7 +4912,7 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "4db48ad0f7ac",
+   "id": "31be6d36db8d",
    "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
@@ -4691,7 +4929,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "7f3cca6fc05a",
@@ -4895,7 +5133,7 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "cf6a4d837d35",
+   "id": "47829ef5e749",
    "title": "2nd Friday ArtAbout – Monthly Downtown Davis Art Walk (Free!)",
    "start": "2027-02-12T17:00",
    "end": "2027-02-12T21:00",
@@ -4914,7 +5152,7 @@
     "free",
     "outdoors"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "eed9796a0d27",
@@ -4979,7 +5217,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "7cf1433574d1",
+   "id": "07c9d7a37f87",
    "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
@@ -4996,7 +5234,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "0ce451612bfb",
@@ -5365,7 +5603,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "995e1474bb4e",
+   "id": "a3bb42a84438",
    "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
@@ -5382,7 +5620,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-27"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "9ad1db4964b2",
@@ -5548,7 +5786,7 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "7f6d739a7673",
+   "id": "1c32bf2e5adb",
    "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
@@ -5565,7 +5803,7 @@
     "food-drink",
     "markets"
    ],
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-12-04"
   },
   {
    "id": "62ed6a2a30ee",
@@ -5587,6 +5825,26 @@
     "markets"
    ],
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "876defbf571b",
+   "title": "Thursday Night Market",
+   "start": "2027-03-04T17:30",
+   "end": "2027-03-04T20:30",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/thursday-night-market/2027-03-04/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
+   "cost": "",
+   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2026-12-04"
   }
  ]
 }
