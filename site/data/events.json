@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:28-08:00",
+ "updated": "2026-12-04T13:59-08:00",
  "baseline": "2026-11-27",
  "count": 291,
  "source_counts": {
@@ -7,15 +7,17 @@
   "Old Sacramento": 60,
   "Historic Folsom": 52,
   "Downtown Davis": 55,
-  "Visit Davis": 30,
   "Sacramento History Museum": 7,
   "Capital Stage": 56,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 21,
-  "Ticketmaster": 0
+  "Ticketmaster": 0,
+  "Visit Davis": 16
  },
- "failed_sources": [],
+ "failed_sources": [
+  "Visit Davis"
+ ],
  "events": [
   {
    "id": "d5f24772c800",
@@ -274,7 +276,7 @@
    "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956107",
    "image": "",
    "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Our award-winning Vocal Jazz Ensembles perform, under the direction of Gaw Vang Williams. PARKING INFO: Sac State uses virtual parking permits.",
+   "description": "BUY TICKETS >> Our award-winning Vocal Jazz Ensembles perform, under the direction of Gaw Vang Williams.",
    "source": "Sac State",
    "tags": [
     "date-night",
@@ -344,7 +346,7 @@
   },
   {
    "id": "a8e32517554d",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-05T08:00",
    "end": "2026-12-05T13:00",
    "all_day": false,
@@ -816,7 +818,7 @@
    "url": "https://davisdowntown.com/event/art-in-action-terrific-tiny-treasures/",
    "image": "https://davisdowntown.com/wp-content/uploads/2026/12/art-in-action.webp",
    "cost": "",
-   "description": "Art in Action: Terrific Tiny Treasures in Davis Sunday, December 6, 1-3 PM $5 Members, $10 Non-Members (per person, all materials included) Sculpt your…",
+   "description": "A drop-in art program for ages 5 to 12 and their families.",
    "source": "Downtown Davis",
    "tags": [
     "arts",
@@ -937,7 +939,7 @@
    "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956133",
    "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
    "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale present their annual holiday-inspired concert, under the direction of Dr. Brett Judson.",
+   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale, under the direction of Dr. Brett Judson, present their popular annual holiday-inspired concert.",
    "source": "Sac State",
    "tags": [
     "date-night",
@@ -1623,7 +1625,7 @@
   },
   {
    "id": "b6221db742aa",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-12T08:00",
    "end": "2026-12-12T13:00",
    "all_day": false,
@@ -2097,7 +2099,7 @@
    "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956136",
    "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
    "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale present their annual holiday-inspired concert, under the direction of Dr. Brett Judson.",
+   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale, under the direction of Dr. Brett Judson, present their popular annual holiday-inspired concert.",
    "source": "Sac State",
    "tags": [
     "date-night",
@@ -2540,7 +2542,7 @@
   },
   {
    "id": "ce9234d329f9",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-19T08:00",
    "end": "2026-12-19T13:00",
    "all_day": false,
@@ -3118,7 +3120,7 @@
   },
   {
    "id": "422eb8d98c2e",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
@@ -3435,7 +3437,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -3673,7 +3675,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -3929,7 +3931,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -4231,7 +4233,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -4592,7 +4594,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -4913,7 +4915,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -5218,7 +5220,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -5604,7 +5606,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -5787,7 +5789,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
