@@ -136,7 +136,8 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 .media { display: block; position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--placeholder); }
 .media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
 .card:hover .media img { transform: scale(1.03); }
-.media .ph { position: absolute; inset: 0; display: grid; place-items: center; font-size: 44px; }
+.media .ph { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); }
+.media .ph svg { width: 48px; height: 48px; stroke-width: 1.5; }
 .media img + .ph { display: none; }
 .media::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--line); border-radius: inherit; pointer-events: none; }
 .badges { position: absolute; top: 10px; left: 10px; display: flex; gap: 6px; }
@@ -235,7 +236,7 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
   .grid .card { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; align-items: start;
     padding: 12px 0; border-bottom: 1px solid var(--line); }
   .grid .media { aspect-ratio: 1; border-radius: 10px; }
-  .grid .media .ph { font-size: 32px; }
+  .grid .media .ph svg { width: 32px; height: 32px; }
   .grid .badges { top: 6px; left: 6px; }
   .grid .badge { font-size: .65rem; padding: 2px 7px; }
   .grid .info { padding: 0; }

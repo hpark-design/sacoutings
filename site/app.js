@@ -16,6 +16,7 @@
   const TOPIC = Object.fromEntries(TOPICS.map(([k, label, emoji]) => [k, { label, emoji }]));
   // Line icons for the category rail (from the Figma components board).
   const svg = (d) => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.split("|").map((x) => `<path d="${x}"/>`).join("")}</svg>`;
+  const PIN_ICON = svg("M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z|M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z");
   const CAT_ICON = {
     "": svg("M9.25 4C10 8.5 11 9.5 15.25 10.25C11 11 10 12 9.25 16.5C8.5 12 7.5 11 3.25 10.25C7.5 9.5 8.5 8.5 9.25 4Z|M17.25 13C17.75 15.25 18.5 16 20.75 16.5C18.5 17 17.75 17.75 17.25 20C16.75 17.75 16 17 13.75 16.5C16 16 16.75 15.25 17.25 13Z"),
     "date-night": svg("M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"),
@@ -159,7 +160,8 @@
     const e = item.e;
     const url = safeUrl(e.url);
     const img = safeUrl(e.image);
-    const emoji = TOPIC[EMOJI_ORDER.find((t) => e.tags.includes(t))]?.emoji || "📍";
+    // Placeholder when there's no photo (or it fails to load): the event's category line icon, or a map pin.
+    const phIcon = CAT_ICON[EMOJI_ORDER.find((t) => e.tags.includes(t))] || PIN_ICON;
     const where = [e.venue, e.city].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
     const free = e.tags.includes("free");
     const price = free ? "Free" : e.cost;
@@ -167,7 +169,7 @@
     const link = (inner, cls) => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
     const badges = [isNewSince(e, addDays(today, -3)) ? '<span class="badge new">New</span>' : "", free ? '<span class="badge free">Free</span>' : ""].join("");
     return `<article class="card" data-id="${esc(e.id)}">
-      ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="ph" aria-hidden="true">${emoji}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
+      ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="ph" aria-hidden="true">${phIcon}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
       <div class="info">
         <div class="title-row">
           <h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>
