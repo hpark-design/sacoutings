@@ -1,23 +1,21 @@
 {
- "updated": "2026-12-04T16:06-08:00",
+ "updated": "2026-12-05T06:17-08:00",
  "baseline": "2026-11-27",
- "count": 294,
+ "count": 282,
  "source_counts": {
-  "Fairytale Town": 39,
-  "Old Sacramento": 60,
-  "Historic Folsom": 52,
-  "Downtown Davis": 55,
+  "Fairytale Town": 38,
+  "Old Sacramento": 58,
+  "Historic Folsom": 51,
+  "Downtown Davis": 53,
+  "Visit Davis": 31,
   "Sacramento History Museum": 7,
-  "Capital Stage": 56,
+  "Capital Stage": 54,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 21,
-  "Ticketmaster": 0,
-  "Visit Davis": 19
+  "Sac State": 19,
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Visit Davis"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "d5f24772c800",
@@ -40,292 +38,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "42d20ed32961",
-   "title": "Pence Gallery Holiday Market",
-   "start": "2026-12-04T00:00",
-   "end": "2026-12-24T23:59",
-   "all_day": true,
-   "venue": "Pence Gallery",
-   "address": "212 D St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/pence-gallery-holiday-market/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/pence-holiday-market.webp",
-   "cost": "",
-   "description": "A treasure trove of handcrafted items created by 50+ regional artists and artisans, perfect for holiday gift giving: unique ceramics, cozy knit scarves…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "holiday",
-    "markets"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "069de2e5d65b",
-   "title": "Scholastic Book Fair!",
-   "start": "2026-12-04T00:00",
-   "end": "2026-12-13T23:59",
-   "all_day": true,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/scholastic-book-fair-2/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2023/11/Website-Calendar-Images-623-x-265-px-22.png",
-   "cost": "",
-   "description": "The Scholastic Book Fair is happening inside the Story Center ! There will be pens, bookmarks, erasers, fun gadgets, and books for all ages!",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family",
-    "festivals"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "d1cfdb0aa717",
-   "title": "The Artery Winter Market",
-   "start": "2026-12-04T00:00",
-   "end": "2027-01-03T23:59",
-   "all_day": true,
-   "venue": "The Artery",
-   "address": "207 G St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/the-artery-winter-market/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/artery-winter-market.webp",
-   "cost": "",
-   "description": "Discover a wonderful selection of handmade ornaments, jewelry, unique gifts and one-of-a-kind art and crafts, all created by The Artery’s 60 talented local…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "free",
-    "holiday",
-    "markets"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "c91653ea6bf9",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-04T11:00",
-   "end": "2026-12-04T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-5/2026-12-04/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "a4ca404c183b",
-   "title": "Clarinet Studio",
-   "start": "2026-12-04T16:00",
-   "end": "2026-12-04T17:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Hall 151",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956103",
-   "image": "https://www.trumba.com/i/DgBYyahh1-SoUNGs-RFgwLPe.jpg",
-   "cost": "FREE",
-   "description": "Clarinet students of Sandra McPherson perform. With John Cozza, piano.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "free",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "0e3fdc26a8ac",
-   "title": "Pop-Up Live Music & Food Truck Friday!",
-   "start": "2026-12-04T17:00",
-   "end": "2026-12-04T20:00",
-   "all_day": false,
-   "venue": "Great Bear Vineyards",
-   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/pop-up-live-music-food-truck-friday/",
-   "image": "https://visitdavis.org/wp-content/uploads/VD-Great-Bear-Vineyards-155-scaled-e1747859960495-iu0vKY.jpg",
-   "cost": "$15.00",
-   "description": "Pop-Up Live Music & Food Truck Friday in Davis Friday, December 4 | 5–8 PM Surprise! We’re adding a little extra magic to your Friday night!",
-   "source": "Visit Davis",
-   "tags": [
-    "date-night",
-    "food-drink",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "b66e0687db77",
-   "title": "Christmas Tree Lighting",
-   "start": "2026-12-04T18:00",
-   "end": "2026-12-04T21:00",
-   "all_day": false,
-   "venue": "Folsom Historic District",
-   "address": "200 Wool Street, Ste 103",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/christmas-tree-lighting-2/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/07/TreeFlyer.png",
-   "cost": "",
-   "description": "🎄 Community Christmas Tree Lighting Presented by: Friday, December 4, 2026 | 6:00–9:00 PM Before You Head to Whoville… There’s a Who-Lot to Know!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3cfbbbf23f45",
-   "title": "Community Night (Pay-What-You-Will)",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T20:30",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/community-night-pay-what-you-will/2026-12-04/",
-   "image": "https://capstage.org/wp-content/uploads/Community-Nights-logo-colorblack.png",
-   "cost": "",
-   "description": "@ Community Nights (Pay-What-You-Will) Capital Stage welcomes local community groups and organizations into our theatre, patron lounge, and patio to connect…",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "99ccba885fd1",
-   "title": "Key Lewis – Live Comedy",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/key-lewis-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-14.jpg",
-   "cost": "",
-   "description": "His comedic stories about his interracial childhood, family, and unusual views on relationships, make Key simply a joy to watch.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "42a9b333cae1",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-04/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "8ea78b1cf4db",
-   "title": "University Dance Company 2026",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "University Theatre, Shasta Hall 113",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802809",
-   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
-   "cost": "$12-$22",
-   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
-   "source": "Sac State",
-   "tags": [
-    "arts"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "6fce11e72a14",
-   "title": "Vocal Jazz Ensembles",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-04T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956107",
-   "image": "",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Our award-winning Vocal Jazz Ensembles perform, under the direction of Gaw Vang Williams.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "814a79985382",
-   "title": "Live Music @ The Melon Ball",
-   "start": "2026-12-04T19:30",
-   "end": "2026-12-04T21:30",
-   "all_day": false,
-   "venue": "The Melon Ball – Watermelon Music",
-   "address": "1970 Lake Blvd.",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/live-music-the-melon-ball-2/",
-   "image": "https://visitdavis.org/wp-content/uploads/reptile_web_new-1-IM5cZS.jpg",
-   "cost": "$10 – $15",
-   "description": "Live music at The Melon Ball in Davis!",
-   "source": "Visit Davis",
-   "tags": [
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "d39e42c425e8",
-   "title": "Key Lewis – Live Comedy",
-   "start": "2026-12-04T21:30",
-   "end": "2026-12-04T23:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/key-lewis-live-comedy-2/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-141.jpg",
-   "cost": "",
-   "description": "His comedic stories about his interracial childhood, family, and unusual views on relationships, make Key simply a joy to watch.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "21976fda83e7",
    "title": "Tiny Show",
    "start": "2026-12-05T00:00",
@@ -346,7 +58,7 @@
   },
   {
    "id": "a8e32517554d",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2026-12-05T08:00",
    "end": "2026-12-05T13:00",
    "all_day": false,
@@ -838,7 +550,7 @@
    "url": "https://davisdowntown.com/event/art-in-action-terrific-tiny-treasures/",
    "image": "https://davisdowntown.com/wp-content/uploads/2026/12/art-in-action.webp",
    "cost": "",
-   "description": "A drop-in art program for ages 5 to 12 and their families.",
+   "description": "Art in Action: Terrific Tiny Treasures in Davis Sunday, December 6, 1-3 PM $5 Members, $10 Non-Members (per person, all materials included) Sculpt your…",
    "source": "Downtown Davis",
    "tags": [
     "arts",
@@ -1645,7 +1357,7 @@
   },
   {
    "id": "b6221db742aa",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2026-12-12T08:00",
    "end": "2026-12-12T13:00",
    "all_day": false,
@@ -2562,7 +2274,7 @@
   },
   {
    "id": "ce9234d329f9",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2026-12-19T08:00",
    "end": "2026-12-19T13:00",
    "all_day": false,
@@ -3140,7 +2852,7 @@
   },
   {
    "id": "422eb8d98c2e",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
@@ -3457,7 +3169,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -3714,7 +3426,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -3790,6 +3502,25 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "b6348433dfd4",
+   "title": "Women's Basketball vs UC San Diego",
+   "start": "2027-01-09T13:00",
+   "end": "2027-01-09T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757049",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-05"
   },
   {
    "id": "6b2660fd1244",
@@ -3970,7 +3701,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -4292,7 +4023,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -4653,7 +4384,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -4974,7 +4705,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -5279,7 +5010,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -5665,7 +5396,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -5848,7 +5579,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
@@ -5906,6 +5637,25 @@
     "markets"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "467a2951e660",
+   "title": "Homeschool Clubhouse: Fairytales of the World",
+   "start": "2027-03-05T11:00",
+   "end": "2027-03-05T11:45",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/homeschool-clubhouse-fairytales-of-the-world/2027-03-05/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-6.png",
+   "cost": "",
+   "description": "Register Now! Looking for engaging learning experiences to add to your homeschool routine?",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-05"
   }
  ]
 }
