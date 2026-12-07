@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06T13:56-08:00",
+ "updated": "2026-12-07T06:32-08:00",
  "baseline": "2026-11-27",
- "count": 265,
+ "count": 256,
  "source_counts": {
-  "Fairytale Town": 37,
-  "Old Sacramento": 55,
-  "Historic Folsom": 50,
-  "Downtown Davis": 50,
-  "Visit Davis": 26,
+  "Fairytale Town": 36,
+  "Old Sacramento": 53,
+  "Historic Folsom": 49,
+  "Downtown Davis": 48,
+  "Visit Davis": 24,
   "Sacramento History Museum": 5,
-  "Capital Stage": 52,
+  "Capital Stage": 50,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 18,
@@ -34,233 +34,6 @@
    "tags": [
     "arts",
     "free"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "d2fabe49adfd",
-   "title": "Christmas Arts and Craft Fair",
-   "start": "2026-12-06T09:00",
-   "end": "2026-12-06T16:00",
-   "all_day": false,
-   "venue": "600-900 Blocks of Sutter Street",
-   "address": "Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/christmas-arts-and-craft-fair/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2025/02/xmas-craft.png",
-   "cost": "",
-   "description": "🎄 Christmas Arts & Crafts Fair in Historic Folsom 🎄 Date: Sunday, December 6 Location: Sutter Street, Historic Folsom ⚠️ Important Scam Alert – Vendors &…",
-   "source": "Historic Folsom",
-   "tags": [
-    "arts",
-    "festivals",
-    "holiday",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "06eb26e51870",
-   "title": "Davis Craft and Vintage Fair",
-   "start": "2026-12-06T10:00",
-   "end": "2026-12-06T16:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
-   "cost": "",
-   "description": "Shop from friendly vendors with local handmade and original art, crafts, quality vintage items, upcycled treasures, earth-friendly creations, good food and…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "festivals",
-    "food-drink",
-    "free",
-    "markets"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "e150d3bfce64",
-   "title": "Native Walk and Talk with Grayson Coney and Happy Lawrence Laughing",
-   "start": "2026-12-06T11:00",
-   "end": "2026-12-06T14:00",
-   "all_day": false,
-   "venue": "Putah Creek South Fork Preserve",
-   "address": "",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/native-walk-and-talk-with-grayson-coney-and-happy-lawrence-laughing/",
-   "image": "https://visitdavis.org/wp-content/uploads/Walk_and_Talk_Visit_Yolo-SQKfVd.jpg",
-   "cost": "",
-   "description": "Join Tea of the Day for a family-friendly Native Walk and Talk with Grayson Coney, Hunchup medicine man and native savant, and Happy Lawrence Laughing…",
-   "source": "Visit Davis",
-   "tags": [
-    "family",
-    "outdoors"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "419ea9cfb022",
-   "title": "Sacramento Holiday Cruise",
-   "start": "2026-12-06T11:00",
-   "end": "2026-12-06T17:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/sacramento-holiday-cruise/2026-12-06/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-4.35.03-PM.jpg",
-   "cost": "",
-   "description": "Spend your December afternoon cruising along the Sacramento River for a Sacramento Holiday Cruise!",
-   "source": "Old Sacramento",
-   "tags": [
-    "family",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "9e2b4b33f343",
-   "title": "Art in Action: Terrific Tiny Treasures",
-   "start": "2026-12-06T13:00",
-   "end": "2026-12-06T15:00",
-   "all_day": false,
-   "venue": "Pence Gallery",
-   "address": "212 D St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/art-in-action-terrific-tiny-treasures/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/art-in-action.webp",
-   "cost": "",
-   "description": "Art in Action: Terrific Tiny Treasures in Davis Sunday, December 6, 1-3 PM $5 Members, $10 Non-Members (per person, all materials included) Sculpt your…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "family"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "f45d1fc1d887",
-   "title": "Winter Wonderland",
-   "start": "2026-12-06T13:00",
-   "end": "2026-12-06T19:00",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/winter-wonderland-4/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/01/33.png",
-   "cost": "",
-   "description": "Saturday & Sunday, December 5-6 & 12-13 Special Park & Event Hours: 1 PM – 7 PM (last admission at 6 PM) Weather permitting Click Here for Tickets!",
-   "source": "Fairytale Town",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "94345f314c2e",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-06T14:00",
-   "end": "2026-12-06T16:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-06/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "fc54d1779a5a",
-   "title": "University Dance Company 2026",
-   "start": "2026-12-06T14:00",
-   "end": "2026-12-06T16:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "University Theatre, Shasta Hall 113",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206802811",
-   "image": "https://www.trumba.com/i/DgCh6lOEu5OhxUZTpoWeCWpK.jpg",
-   "cost": "$12-$22",
-   "description": "The University Dance Company (UDC), at Sacramento State, is an annual dance concert comprised of a diverse and exciting group of dance artists who work…",
-   "source": "Sac State",
-   "tags": [
-    "arts"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "77c1ce25e134",
-   "title": "CapChat",
-   "start": "2026-12-06T16:00",
-   "end": "2026-12-06T17:00",
-   "all_day": false,
-   "venue": "Capital Stage",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/capchat-31/2026-12-06/",
-   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
-   "cost": "",
-   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "bae34f7e1663",
-   "title": "Holiday Paint & Sip",
-   "start": "2026-12-06T16:00",
-   "end": "2026-12-06T18:00",
-   "all_day": false,
-   "venue": "Ecojoyous",
-   "address": "110 L Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/holiday-paint-sip/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/11/judieecojoyousevent.jpg",
-   "cost": "$45",
-   "description": "Hosted by Artist Judie Martinez of The Artists’ Collaborative Gallery & Hope Suson of Ecojoyous, this is a fun holiday workshop you won’t want to miss!",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "date-night",
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "33e097f58cec",
-   "title": "Carol Concert",
-   "start": "2026-12-06T19:00",
-   "end": "2026-12-06T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956133",
-   "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale, under the direction of Dr. Brett Judson, present their popular annual holiday-inspired concert.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "music"
    ],
    "first_seen": "2026-12-01"
   },
@@ -3425,6 +3198,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "2a51e6ba1bf0",
+   "title": "Men's Basketball vs UCSB",
+   "start": "2027-01-16T19:00",
+   "end": "2027-01-16T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746910",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "e6bafef729fc",
    "title": "Mario Hodge – Live Comedy",
    "start": "2027-01-16T21:30",
@@ -3444,6 +3236,27 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "435ce38cb5da",
+   "title": "Sac State Alumni Night @ Sacramento Kings",
+   "start": "2027-01-19T19:00",
+   "end": "2027-01-19T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Golden 1 Center",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D213779373",
+   "image": "https://www.trumba.com/i/DgA%2AEJaJnAflrJAXbyYtjdhX.jpg",
+   "cost": "Ticket prices vary",
+   "description": "Enjoy an exciting night of NBA basketball with fellow Hornets.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "festivals",
+    "sports"
+   ],
+   "first_seen": "2026-12-07"
   },
   {
    "id": "c05406be89b6",
