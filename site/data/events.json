@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T06:28-08:00",
+ "updated": "2026-12-08T14:04-08:00",
  "baseline": "2026-11-27",
- "count": 256,
+ "count": 267,
  "source_counts": {
   "Fairytale Town": 35,
-  "Old Sacramento": 53,
+  "Old Sacramento": 61,
   "Historic Folsom": 48,
   "Downtown Davis": 48,
   "Visit Davis": 24,
@@ -12,7 +12,7 @@
   "Capital Stage": 50,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 19,
+  "Sac State": 23,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -193,6 +193,26 @@
     "food-drink"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "7f47dd09a06b",
+   "title": "Broken Home Showcase – Live Comedy",
+   "start": "2026-12-09T19:00",
+   "end": "2026-12-09T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/broken-home-showcase-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-27.png",
+   "cost": "",
+   "description": "Hosted by: Gabriel Alexander Also Performing: John Ross, Connor Martin, Shaheen Khal, Jonathan Lyte, and Ty Gamble",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "34ab63a63e1c",
@@ -1158,6 +1178,28 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "d2f67f8d9ad1",
+   "title": "String Project Recital",
+   "start": "2026-12-14T19:00",
+   "end": "2026-12-14T20:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215215917",
+   "image": "https://www.trumba.com/i/DgB9pqVeu9WTCaYfg0xXNIXU.jpg",
+   "cost": "FREE",
+   "description": "Elementary school children taught by our Music Education majors perform en masse.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "9a02a975ee15",
    "title": "Wrapped with Care – Free Community Gift Wrapping",
    "start": "2026-12-15T16:00",
@@ -1915,6 +1957,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "f6414f1093bc",
+   "title": "Mystery of the Christmas Star Planetarium Shows - 11:30am, 1pm & 2:30pm",
+   "start": "2026-12-21T00:00",
+   "end": "2026-12-22T00:00",
+   "all_day": true,
+   "venue": "Sacramento State",
+   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175525",
+   "image": "https://www.trumba.com/i/DgDmrxsG1ApdXm6D4ipsYcpc.jpeg",
+   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
+   "description": "Come join us as we explore the fascinating field of astronomical transients.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "free",
+    "holiday"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "89a3b1284814",
    "title": "Solstice Fundraiser for HEART of Davis",
    "start": "2026-12-21T00:00",
@@ -1952,6 +2015,27 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "e84fb6e8a61d",
+   "title": "Kid's Day at the Planetarium: Choose Your Own Astronomy Show",
+   "start": "2026-12-21T10:00",
+   "end": "2026-12-21T11:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175652",
+   "image": "https://www.trumba.com/i/DgB5Yg9-V1ge-NERp3pTulGS.jpg",
+   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
+   "description": "Have a budding astronomer in your house? Looking for something to do while school is out for winter break? How about a trip to the Sac State Planetarium?!",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "1fec1c193d53",
    "title": "The Ghost Writers of Christmas Past",
    "start": "2026-12-21T18:00",
@@ -1972,6 +2056,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "43ae94cd6d15",
+   "title": "Mystery of the Christmas Star Planetarium Shows - 10am, 11:30am & 2:30pm",
+   "start": "2026-12-22T00:00",
+   "end": "2026-12-23T00:00",
+   "all_day": true,
+   "venue": "Sacramento State",
+   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175527",
+   "image": "https://www.trumba.com/i/DgDmrxsG1ApdXm6D4ipsYcpc.jpeg",
+   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
+   "description": "Come join us as we explore the fascinating field of astronomical transients.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "free",
+    "holiday"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "a6d338080279",
    "title": "Winter Workshop ll – Tote Bags & Handmade Cards",
    "start": "2026-12-22T09:00",
@@ -1990,6 +2095,27 @@
     "holiday"
    ],
    "first_seen": "2026-11-30"
+  },
+  {
+   "id": "51aec5b41c50",
+   "title": "Kid's Day at the Planetarium: Choose Your Own Astronomy Show",
+   "start": "2026-12-22T13:00",
+   "end": "2026-12-22T14:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175587",
+   "image": "https://www.trumba.com/i/DgB5Yg9-V1ge-NERp3pTulGS.jpg",
+   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
+   "description": "Have a budding astronomer in your house? Looking for something to do while school is out for winter break? How about a trip to the Sac State Planetarium?!",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "d25d1cb0ddb8",
@@ -2346,6 +2472,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "397d6f65f66b",
+   "title": "The H8ted Eight – Live Comedy",
+   "start": "2026-12-30T19:00",
+   "end": "2026-12-30T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/the-h8ted-eight-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-10.jpg",
+   "cost": "",
+   "description": "Four comedy outlaws. Eight untested minutes. No safety net. Ever wonder where your favorite jokes begin?",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "070f91c492be",
    "title": "Rockin’ New Year’s Eve at the Historic Folsom Ice Rink!",
    "start": "2026-12-31T10:00",
@@ -2565,6 +2711,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "a99c4895a2cb",
+   "title": "Ron Josol – Live Comedy",
+   "start": "2027-01-03T19:00",
+   "end": "2027-01-03T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/ron-josol-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-28.jpg",
+   "cost": "",
+   "description": "Ron Josol, is a Canadian-Filipino comedian who is well received from every corner of the world.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "2b14f3555b26",
    "title": "Ice Skating Classes",
    "start": "2027-01-05T10:00",
@@ -2582,6 +2748,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "946604e5c106",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-01-05T19:00",
+   "end": "2027-01-05T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-9.jpg",
+   "cost": "",
+   "description": "Tuesday Night Out — Hosted by Ellis Rodriguez Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "79f82f9b5cdf",
@@ -2660,6 +2846,27 @@
     "sports"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "9f55d34d22cc",
+   "title": "Jay Phillips – Live Comedy",
+   "start": "2027-01-07T19:00",
+   "end": "2027-01-07T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/jay-phillips-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-14.png",
+   "cost": "",
+   "description": "Not only an accomplished comedian, he has had box office success as an actor co-starring in Semi Pro, Baby Mama and Prom Night along with many other projects…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night",
+    "family"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "d77f45212a49",
@@ -3219,6 +3426,26 @@
    "first_seen": "2026-12-07"
   },
   {
+   "id": "eeeee4250970",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-01-19T19:00",
+   "end": "2027-01-19T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-91.jpg",
+   "cost": "",
+   "description": "Tuesday Night Out — Hosted by Ellis Rodriguez Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "c05406be89b6",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
    "start": "2027-01-20T15:00",
@@ -3499,25 +3726,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "a7ebd5ce4efb",
-   "title": "Men's Basketball vs Cal Baptist",
-   "start": "2027-01-23T19:00",
-   "end": "2027-01-23T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746924",
-   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
-   "cost": "$32-$47",
-   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "b63fb036f2ed",
    "title": "Cash Levy – Live Comedy",
    "start": "2027-01-23T21:30",
@@ -3595,6 +3803,26 @@
     "arts"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "e3891600fe83",
+   "title": "Anthony Mrocka – Live Comedy",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/anthony-mrocka-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-15.jpg",
+   "cost": "",
+   "description": "After years of battling addiction, Anthony found himself questioning his purpose in life.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-08"
   },
   {
    "id": "409af7455799",
