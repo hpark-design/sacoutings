@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-08T14:04-08:00",
+ "updated": "2026-12-09T07:02-08:00",
  "baseline": "2026-11-27",
- "count": 267,
+ "count": 269,
  "source_counts": {
   "Fairytale Town": 35,
   "Old Sacramento": 61,
-  "Historic Folsom": 48,
-  "Downtown Davis": 48,
+  "Historic Folsom": 49,
+  "Downtown Davis": 47,
   "Visit Davis": 24,
   "Sacramento History Museum": 5,
   "Capital Stage": 50,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 23,
+  "Sac State": 25,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -34,44 +34,6 @@
    "tags": [
     "arts",
     "free"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "7ff420ef13e5",
-   "title": "Wrapped with Care – Free Community Gift Wrapping",
-   "start": "2026-12-08T16:00",
-   "end": "2026-12-08T19:00",
-   "all_day": false,
-   "venue": "E Street Plaza",
-   "address": "",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
-   "cost": "",
-   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
-   "source": "Downtown Davis",
-   "tags": [
-    "free"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "d026dcdbdc5d",
-   "title": "Women's Basketball vs San Francisco",
-   "start": "2026-12-08T18:30",
-   "end": "2026-12-08T21:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757032",
-   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
-   "cost": "$17 adults, $12 youth (3-12)/staff",
-   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
    ],
    "first_seen": "2026-12-01"
   },
@@ -3164,6 +3126,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "20a249549cc1",
+   "title": "Donate & Skate – Sandra Gallardo Elementary School",
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T19:30",
+   "all_day": false,
+   "venue": "Historic Folsom Ice Rink",
+   "address": "905 Leidesdorff St #100",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/donate-skate-sandra-gallardo-elementary-school/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/12/Sandra-Gallardo-Elementary-Donate-Skate.png",
+   "cost": "",
+   "description": "Thursday, January 14 | 6:00 PM Session Historic Folsom Ice Rink Skate for a great cause!",
+   "source": "Historic Folsom",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "cb66421826c8",
    "title": "Men's Basketball vs Cal Poly",
    "start": "2027-01-14T19:00",
@@ -3726,6 +3707,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "a7ebd5ce4efb",
+   "title": "Men's Basketball vs Cal Baptist",
+   "start": "2027-01-23T19:00",
+   "end": "2027-01-23T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746924",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "b63fb036f2ed",
    "title": "Cash Levy – Live Comedy",
    "start": "2027-01-23T21:30",
@@ -3805,6 +3805,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "397b3473bc58",
+   "title": "Recent Work by Naomi Jones",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-29T16:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D205463766",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: Recent Work by Naomi Jones Reception: TBA The R.W. & Joyce Witt Gallery is located in Kadema Hall.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "free"
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "e3891600fe83",
    "title": "Anthony Mrocka – Live Comedy",
    "start": "2027-01-26T19:00",
@@ -3823,6 +3843,28 @@
     "date-night"
    ],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "632dc98937e2",
+   "title": "Noon Live Concert: Red Voodoo",
+   "start": "2027-01-27T12:00",
+   "end": "2027-01-27T13:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "The University Union at Sacramento State Redwood Room 6000 J Street Sacramento, CA 95819-6017",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827303",
+   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
+   "cost": "Free",
+   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 12 pm EVENT LOCATION The University Union Redwood Room ADMISSION Free!!! All ages permitted.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-09"
   },
   {
    "id": "409af7455799",
