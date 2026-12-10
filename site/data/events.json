@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T06:59-08:00",
+ "updated": "2026-12-10T14:25-08:00",
  "baseline": "2026-11-27",
- "count": 264,
+ "count": 263,
  "source_counts": {
   "Fairytale Town": 35,
   "Old Sacramento": 59,
@@ -12,7 +12,7 @@
   "Capital Stage": 48,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 28,
+  "Sac State": 27,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -107,7 +107,7 @@
    "url": "https://visitdavis.org/event/wine-chocolate-paired-tasting-2/",
    "image": "https://visitdavis.org/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled-OoIRnT.jpg",
    "cost": "$30.00",
-   "description": "Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis!",
+   "description": "",
    "source": "Visit Davis",
    "tags": [
     "date-night",
@@ -166,11 +166,9 @@
    "url": "https://visitdavis.org/event/the-great-bear-nose-off/",
    "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
    "cost": "$5.00",
-   "description": "The Great Bear Nose-Off in Davis Thursday, December 10 | Challenge starts at 6pm Think you’ve got a good nose? It’s time to put it to the test!",
+   "description": "",
    "source": "Visit Davis",
-   "tags": [
-    "food-drink"
-   ],
+   "tags": [],
    "first_seen": "2026-12-01"
   },
   {
@@ -4109,26 +4107,6 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "1bbdf053e608",
-   "title": "Group Exhibition Curated by Tiffany Adams",
-   "start": "2027-02-02T12:00",
-   "end": "2027-02-05T16:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206230997",
-   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
-   "cost": "Free",
-   "description": "The Art Department and University Galleries presents: Group Exhibition Curated by Tiffany Adams Reception: TBA The R.W.",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "free"
-   ],
-   "first_seen": "2026-12-10"
   },
   {
    "id": "e1f24c2a2299",
