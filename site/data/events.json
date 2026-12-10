@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-09T14:22-08:00",
+ "updated": "2026-12-10T06:59-08:00",
  "baseline": "2026-11-27",
- "count": 269,
+ "count": 264,
  "source_counts": {
   "Fairytale Town": 35,
-  "Old Sacramento": 61,
+  "Old Sacramento": 59,
   "Historic Folsom": 49,
-  "Downtown Davis": 47,
-  "Visit Davis": 24,
-  "Sacramento History Museum": 5,
-  "Capital Stage": 50,
+  "Downtown Davis": 45,
+  "Visit Davis": 23,
+  "Sacramento History Museum": 4,
+  "Capital Stage": 48,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 25,
+  "Sac State": 28,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -34,204 +34,6 @@
    "tags": [
     "arts",
     "free"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "702898748f76",
-   "title": "Beginner Yoga at the Vineyard",
-   "start": "2026-12-09T12:00",
-   "end": "2026-12-09T13:00",
-   "all_day": false,
-   "venue": "Great Bear Vineyards",
-   "address": "Great Bear Vineyards 24800 Co Rd 101A, Davis, CA 95616",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/beginner-yoga-at-the-vineyard-13/",
-   "image": "https://visitdavis.org/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled-zK0eUQ.jpg",
-   "cost": "$10.00",
-   "description": "Beginner Yoga at the Vineyard in Davis Wednesday, December 9 | 12-1 PM Ticket Includes: Yoga Class Enjoy fresh air, gentle movement, and beautiful vineyard…",
-   "source": "Visit Davis",
-   "tags": [],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "ff9f1f73796b",
-   "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
-   "start": "2026-12-09T15:00",
-   "end": "2026-12-09T18:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-year-round-fresh-local-in-central-park-50th-anniversary-year-2-3-2/2026-12-09/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "The Davis Farmers Market continues every Wednesday in Central Park with new fall hours!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "41c75215d0da",
-   "title": "Science Cafe",
-   "start": "2026-12-09T17:30",
-   "end": "2026-12-09T19:30",
-   "all_day": false,
-   "venue": "The G Street Wunderbar",
-   "address": "228 G St",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/science-cafe/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/science-cafe.webp",
-   "cost": "",
-   "description": "Hosted by Prof. Jared Shaw, featuring expert speakers on a variety of topics. Brought to you by the UC Davis College of Letters and Science. Free.",
-   "source": "Downtown Davis",
-   "tags": [
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "917fcda9e732",
-   "title": "West End Blues Concert",
-   "start": "2026-12-09T18:00",
-   "end": "2026-12-09T20:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/west-end-blues-concert/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/WEB-129-Website-bug-1102026.jpg",
-   "cost": "",
-   "description": "Celebrate the holiday season with the Sacramento History Museum at a special edition of West End Blues, honoring the remarkable women who helped shape…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "fc61e1b993ba",
-   "title": "West End Blues: G.I.R.L.S. Rock Sacramento",
-   "start": "2026-12-09T18:00",
-   "end": "2026-12-09T18:00",
-   "all_day": false,
-   "venue": "Sacramento History Museum",
-   "address": "101 I Street",
-   "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/west-end-blues-g-i-r-l-s-rock-sacramento/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/10/WEB-129-Website-bug-1102026.jpg",
-   "cost": "",
-   "description": "G.I.R.L.S. Rock Sacramento promotes an environment that fosters self-confidence, creativity and teamwork.",
-   "source": "Sacramento History Museum",
-   "tags": [
-    "family",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "8ea13a9c1a77",
-   "title": "Wine Wednesday",
-   "start": "2026-12-09T18:00",
-   "end": "2026-12-09T19:00",
-   "all_day": false,
-   "venue": "Capital Stage",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/wine-wednesday-13/2026-12-09/",
-   "image": "https://capstage.org/wp-content/uploads/2324-Wine-Wed-1080x1080-generic.png",
-   "cost": "",
-   "description": "@ Wine Wednesdays Join us on our patio from 6:00-7:00 pm for select Wednesday performances throughout the season for wine tasting from our season wine sponsor…",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night",
-    "food-drink"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "7f47dd09a06b",
-   "title": "Broken Home Showcase – Live Comedy",
-   "start": "2026-12-09T19:00",
-   "end": "2026-12-09T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/broken-home-showcase-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-27.png",
-   "cost": "",
-   "description": "Hosted by: Gabriel Alexander Also Performing: John Ross, Connor Martin, Shaheen Khal, Jonathan Lyte, and Ty Gamble",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "34ab63a63e1c",
-   "title": "Men's Basketball vs Bethesda",
-   "start": "2026-12-09T19:00",
-   "end": "2026-12-09T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746800",
-   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
-   "cost": "$32-$47",
-   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "c31045c5307d",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-09T19:00",
-   "end": "2026-12-09T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-09/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "97972b5b4865",
-   "title": "Symphonic Wind Ensemble",
-   "start": "2026-12-09T19:00",
-   "end": "2026-12-09T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956145",
-   "image": "https://www.trumba.com/i/DgCG%2AS0czv0CAvPFmVBhBfDg.jpg",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Our auditioned Symphonic Wind Ensemble performs, under the direction of Dr. Matthew Morse.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "music"
    ],
    "first_seen": "2026-12-01"
   },
@@ -3928,6 +3730,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "d392ba249efd",
+   "title": "Reception for Recent Work by Naomi Jones",
+   "start": "2027-01-28T17:00",
+   "end": "2027-01-28T19:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207083696",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: Reception for Recent Work by Naomi Jones The R.W. & Joyce Witt Gallery is located in Kadema Hall.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "festivals",
+    "free"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "c21dbac739fa",
    "title": "Thursday Night Market",
    "start": "2027-01-28T17:30",
@@ -3968,6 +3791,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5a2886e2ffa8",
+   "title": "Women's Basketball vs Cal State Bakersfield",
+   "start": "2027-01-28T18:30",
+   "end": "2027-01-28T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757052",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "ff295cfc86e2",
    "title": "Things That Are Round",
    "start": "2027-01-28T19:00",
@@ -3986,6 +3828,27 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "c0baf4ae9c4b",
+   "title": "Spider-Man Brand New Day",
+   "start": "2027-01-28T19:30",
+   "end": "2027-01-28T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "The University Union at Sacramento State Ballroom 6000 J Street Sacramento, CA 95819-6017",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827323",
+   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
+   "cost": "Free",
+   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 7:30 pm EVENT LOCATION The University Union Ballroom ADMISSION Free!!! All ages permitted.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "30d025ebc2c0",
@@ -4109,6 +3972,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "c03c805dbbc4",
+   "title": "Women's Basketball vs CSUN",
+   "start": "2027-01-30T13:00",
+   "end": "2027-01-30T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757054",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "0a24725b49bf",
    "title": "Things That Are Round",
    "start": "2027-01-30T14:00",
@@ -4227,6 +4109,26 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "1bbdf053e608",
+   "title": "Group Exhibition Curated by Tiffany Adams",
+   "start": "2027-02-02T12:00",
+   "end": "2027-02-05T16:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D206230997",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: Group Exhibition Curated by Tiffany Adams Reception: TBA The R.W.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "free"
+   ],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "e1f24c2a2299",
