@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T06:55-08:00",
+ "updated": "2026-12-11T14:16-08:00",
  "baseline": "2026-11-27",
- "count": 256,
+ "count": 284,
  "source_counts": {
   "Fairytale Town": 33,
-  "Old Sacramento": 58,
-  "Historic Folsom": 48,
+  "Old Sacramento": 88,
+  "Historic Folsom": 49,
   "Downtown Davis": 45,
   "Visit Davis": 21,
   "Sacramento History Museum": 4,
   "Capital Stage": 47,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 27,
+  "Sac State": 26,
   "Ticketmaster": 0
  },
  "failed_sources": [],
@@ -425,23 +425,25 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "b16a8afb2125",
+   "id": "9c045640a896",
    "title": "Holiday Cheer",
    "start": "2026-12-12T15:00",
    "end": "2026-12-12T18:00",
    "all_day": false,
-   "venue": "The Hasting Annex",
-   "address": "1002 2nd Street",
+   "venue": "",
+   "address": "",
    "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/holiday-cheer-1212/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
+   "url": "https://www.oldsacramento.com/event/holiday-cheer/2026-12-12/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Holiday-cheer-Website-bug-26-1111926.jpg",
    "cost": "",
-   "description": "",
-   "source": "Sacramento History Museum",
+   "description": "Thousands of Sacramentans come down to Old Sacramento during the Holidays to see the K Street Christmas Tree, attend Theatre of Lights, get in some holiday…",
+   "source": "Old Sacramento",
    "tags": [
+    "arts",
+    "family",
     "holiday"
    ],
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-11"
   },
   {
    "id": "a399a7b57af9",
@@ -1362,6 +1364,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "3689b0a94647",
+   "title": "Holiday Cheer!",
+   "start": "2026-12-19T15:00",
+   "end": "2026-12-19T18:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/holiday-cheer/2026-12-19/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Holiday-cheer-Website-bug-26-1111926.jpg",
+   "cost": "",
+   "description": "Thousands of Sacramentans come down to Old Sacramento during the Holidays to see the K Street Christmas Tree, attend Theatre of Lights, get in some holiday…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "family",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "a4dc04c14bb7",
    "title": "Justin Rivera – Live Comedy",
    "start": "2026-12-19T19:00",
@@ -1583,24 +1606,24 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "1fec1c193d53",
+   "id": "6d95f6a15125",
    "title": "The Ghost Writers of Christmas Past",
    "start": "2026-12-21T18:00",
-   "end": "2026-12-23T20:30",
+   "end": "2026-12-21T20:30",
    "all_day": false,
    "venue": "",
    "address": "",
    "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/",
+   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-21/",
    "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
    "cost": "",
-   "description": "Step inside \"A Christmas Carol\" as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
+   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
    "source": "Old Sacramento",
    "tags": [
     "arts",
     "holiday"
    ],
-   "first_seen": "2026-12-01"
+   "first_seen": "2026-12-11"
   },
   {
    "id": "43ae94cd6d15",
@@ -1684,6 +1707,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "e089327012f3",
+   "title": "The Ghost Writers of Christmas Past",
+   "start": "2026-12-22T18:00",
+   "end": "2026-12-22T20:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-22/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
+   "cost": "",
+   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "a10ba8f4d656",
    "title": "Men's Basketball vs Pacific",
    "start": "2026-12-22T19:00",
@@ -1741,6 +1784,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "9503ed127cf2",
+   "title": "The Ghost Writers of Christmas Past",
+   "start": "2026-12-23T18:00",
+   "end": "2026-12-23T20:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-23/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
+   "cost": "",
+   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "dcac1dff4bdd",
@@ -1978,6 +2041,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "32a9059fe82c",
+   "title": "A Victorian Holiday in Historic Folsom – Photos at Santa’s Cottage",
+   "start": "2026-12-30T12:00",
+   "end": "2026-12-30T14:00",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/a-victorian-holiday-in-historic-folsom-photos-at-santas-cottage/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/12/1000028825.jpg",
+   "cost": "",
+   "description": "A Victorian Holiday in Historic Folsom Proudly sponsored by the Rotary Club of Historic Folsom.",
+   "source": "Historic Folsom",
+   "tags": [
+    "family",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "23464c3ff45e",
@@ -2239,6 +2322,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "bce66792ad54",
+   "title": "Kalea McNeill – Live Comedy",
+   "start": "2027-01-02T19:00",
+   "end": "2027-01-02T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/kalea-mcneill-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-17.jpg",
+   "cost": "",
+   "description": "Kalea McNeill is an actor and stand-up comedian from the Bay Area.",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "7a879a8c2eb3",
    "title": "Men's Basketball vs CSU Bakersfield",
    "start": "2027-01-02T19:00",
@@ -2477,6 +2581,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "93c241474228",
+   "title": "Mike Eshaq – Live Comedy",
+   "start": "2027-01-08T19:00",
+   "end": "2027-01-08T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/mike-eshaq-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-18.png",
+   "cost": "",
+   "description": "After a tour in the Marines, Mike Eshaq traded his rifle in for a microphone!",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "b7d2173f0e71",
    "title": "Davis Musical Theatre Presents West Side Story",
    "start": "2027-01-08T19:30",
@@ -2495,6 +2619,26 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "719b4787b057",
+   "title": "Mike Eshaq – Live Comedy",
+   "start": "2027-01-08T21:30",
+   "end": "2027-01-08T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/mike-eshaq-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-181.png",
+   "cost": "",
+   "description": "After a tour in the Marines, Mike Eshaq traded his rifle in for a microphone!",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "7fe499a54dc3",
@@ -2593,6 +2737,46 @@
     "sports"
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "1ffeb6bed00b",
+   "title": "Mike Eshaq – Live Comedy",
+   "start": "2027-01-09T19:00",
+   "end": "2027-01-09T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/mike-eshaq-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-182.png",
+   "cost": "",
+   "description": "After a tour in the Marines, Mike Eshaq traded his rifle in for a microphone!",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ca2c485853f0",
+   "title": "Mike Eshaq – Live Comedy",
+   "start": "2027-01-09T21:30",
+   "end": "2027-01-09T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/mike-eshaq-live-comedy-4/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-183.png",
+   "cost": "",
+   "description": "After a tour in the Marines, Mike Eshaq traded his rifle in for a microphone!",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "6b2660fd1244",
@@ -3593,6 +3777,26 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "3a5d2bf9ad45",
+   "title": "Hilarious Gente – Live Comedy",
+   "start": "2027-01-28T19:00",
+   "end": "2027-01-28T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/hilarious-gente-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-29.jpg",
+   "cost": "",
+   "description": "Headliner: Robert Omoto Featuring: Cookie Williams and Angel Castro Hosted by: Adam Keys",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "ff295cfc86e2",
    "title": "Things That Are Round",
    "start": "2027-01-28T19:00",
@@ -3914,24 +4118,22 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "b88a67cbd212",
-   "title": "Noon Live Concert- TBA",
-   "start": "2027-02-03T12:00",
-   "end": "2027-02-03T13:00",
+   "id": "cb7beb826d58",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-02-02T19:00",
+   "end": "2027-02-02T20:30",
    "all_day": false,
-   "venue": "Sacramento State",
-   "address": "The University Union at Sacramento State 6000 J Street Sacramento, CA 95819-6017",
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
    "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827304",
-   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
-   "cost": "Free",
-   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 12 pm EVENT LOCATION The University Union ADMISSION Free!!! All ages permitted.",
-   "source": "Sac State",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-92.jpg",
+   "cost": "",
+   "description": "Tuesday Night Out — Hosted by Ellis Rodriguez Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
    "tags": [
-    "date-night",
-    "family",
-    "free",
-    "music"
+    "comedy",
+    "date-night"
    ],
    "first_seen": "2026-12-11"
   },
@@ -3996,6 +4198,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "1e2ac185985e",
+   "title": "Laughs University – Intro To Stand-Up Comedy",
+   "start": "2027-02-04T19:00",
+   "end": "2027-02-04T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/laughs-university-intro-to-stand-up-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-30.jpg",
+   "cost": "",
+   "description": "This eight-week stand-up comedy workshop is designed to help comics write, refine, and perform a polished five-minute set ready for open mics, showcases, and…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "428ce435c62d",
    "title": "Things That Are Round",
    "start": "2027-02-04T19:00",
@@ -4056,6 +4278,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "86e079a92c8e",
+   "title": "Coey Rodrigues – Live Comedy",
+   "start": "2027-02-05T19:00",
+   "end": "2027-02-05T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/coey-rodrigues-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-2.jpg",
+   "cost": "",
+   "description": "Corey is a highly sought after national touring college, club and corporate performer.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "404330766588",
    "title": "Community Night (Pay-What-You-Will)",
    "start": "2027-02-05T19:00",
@@ -4094,6 +4336,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "a13db3291d64",
+   "title": "Corey Rodrigues – Live Comedy",
+   "start": "2027-02-05T21:30",
+   "end": "2027-02-05T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/corey-rodrigues-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-21.jpg",
+   "cost": "",
+   "description": "Corey is a highly sought after national touring college, club and corporate performer.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "31be6d36db8d",
@@ -4155,6 +4417,46 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "44c822cb2565",
+   "title": "Corey Rodrigues – Live Comedy",
+   "start": "2027-02-06T19:00",
+   "end": "2027-02-06T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/corey-rodrigues-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-22.jpg",
+   "cost": "",
+   "description": "Corey is a highly sought after national touring college, club and corporate performer.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "22bacb0bf411",
+   "title": "Corey Rodrigues – Live Comedy",
+   "start": "2027-02-06T21:30",
+   "end": "2027-02-06T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/corey-rodrigues-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-24.jpg",
+   "cost": "",
+   "description": "Corey is a highly sought after national touring college, club and corporate performer.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "fec97023b13a",
@@ -4339,6 +4641,28 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "1c51f77ab287",
+   "title": "Sacramento Valentine’s Alive After Five Cruise",
+   "start": "2027-02-12T18:00",
+   "end": "2027-02-12T19:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sacramento-valentines-alive-after-five-cruise/2027-02-12/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.04.35-PM.jpg",
+   "cost": "",
+   "description": "Toast to the most romantic day of the year aboard Sacramento’s Alive After Five Cruise.",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "eed9796a0d27",
    "title": "Saul Trujillo – Live Comedy",
    "start": "2027-02-12T19:00",
@@ -4460,6 +4784,28 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "183576d6f47d",
+   "title": "Sacramento Valentine’s Alive After Five Cruise",
+   "start": "2027-02-13T18:00",
+   "end": "2027-02-13T19:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sacramento-valentines-alive-after-five-cruise/2027-02-13/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.04.35-PM.jpg",
+   "cost": "",
+   "description": "Toast to the most romantic day of the year aboard Sacramento’s Alive After Five Cruise.",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink",
+    "holiday"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "a157748eb90b",
@@ -4584,6 +4930,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "5be13645168f",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-02-16T19:00",
+   "end": "2027-02-16T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy-4/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-93.jpg",
+   "cost": "",
+   "description": "Tuesday Night Out — Hosted by Ellis Rodriguez Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "4fd1378536a0",
@@ -4970,6 +5336,46 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "339ce99c72a7",
+   "title": "Phillip Lindsay – Special Comedy Event",
+   "start": "2027-02-26T19:00",
+   "end": "2027-02-26T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/phillip-lindsay-special-comedy-event/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-3.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "6d9598d67071",
+   "title": "Phillip Lindsay – Special Comedy Event",
+   "start": "2027-02-26T21:30",
+   "end": "2027-02-26T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/phillip-lindsay-special-comedy-event-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-32.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "1c32bf2e5adb",
    "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
@@ -5011,6 +5417,106 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "e0b214091822",
+   "title": "Phillip Lindsay – Special Comedy Event",
+   "start": "2027-02-27T19:00",
+   "end": "2027-02-27T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/phillip-lindsay-special-comedy-event-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-33.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "2b2aa2f9c54d",
+   "title": "Phillip Lindsay – Special Comedy Event",
+   "start": "2027-02-27T21:30",
+   "end": "2027-02-27T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/phillip-lindsay-special-comedy-event-4/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-34.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8476f46712e9",
+   "title": "Hilariously Discharged – Live Comedy",
+   "start": "2027-02-28T19:00",
+   "end": "2027-02-28T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/hilariously-discharged-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-23.jpg",
+   "cost": "",
+   "description": "Hilariously Discharged is a stand-up comedy show founded by Joshua Higuera, an Army veteran who’s been performing comedy for over a decade.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "ecc98cb36c80",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-03-02T19:00",
+   "end": "2027-03-02T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy-5/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-94.jpg",
+   "cost": "",
+   "description": "Tuesday Night Out — Hosted by Ellis Rodriguez Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "93368e18a76a",
+   "title": "World Series of Comedy – Live Comedy",
+   "start": "2027-03-03T19:00",
+   "end": "2027-03-03T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/world-series-of-comedy-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-4.jpg",
+   "cost": "",
+   "description": "The World Series of Comedy (WSOC) is North America’s largest touring comedy festival and contest, featuring over 500 comics each season.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "876defbf571b",
    "title": "Thursday Night Market",
    "start": "2027-03-04T17:30",
@@ -5048,6 +5554,26 @@
     "family"
    ],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "878d295ca457",
+   "title": "World Series of Comedy – Live Comedy",
+   "start": "2027-03-05T19:00",
+   "end": "2027-03-05T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/world-series-of-comedy-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-42.jpg",
+   "cost": "",
+   "description": "The World Series of Comedy (WSOC) is North America’s largest touring comedy festival and contest, featuring over 500 comics each season.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "3b89c902ada0",
@@ -5109,6 +5635,46 @@
     "family"
    ],
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "58aaffa2ab28",
+   "title": "World Series of Comedy – Live Comey",
+   "start": "2027-03-06T19:00",
+   "end": "2027-03-06T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/world-series-of-comedy-live-comey/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-44.jpg",
+   "cost": "",
+   "description": "The World Series of Comedy (WSOC) is North America’s largest touring comedy festival and contest, featuring over 500 comics each season.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "bb1883a24bad",
+   "title": "World Series of Comedy – Live Comedy",
+   "start": "2027-03-06T21:30",
+   "end": "2027-03-06T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/world-series-of-comedy-live-comedy-5/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-45.jpg",
+   "cost": "",
+   "description": "The World Series of Comedy (WSOC) is North America’s largest touring comedy festival and contest, featuring over 500 comics each season.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-11"
   },
   {
    "id": "659c4aa16294",
