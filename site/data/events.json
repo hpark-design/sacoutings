@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14T07:04-08:00",
+ "updated": "2026-12-14T14:19-08:00",
  "baseline": "2026-11-27",
- "count": 261,
+ "count": 262,
  "source_counts": {
   "Fairytale Town": 28,
   "Old Sacramento": 84,
   "Historic Folsom": 46,
   "Downtown Davis": 40,
   "Visit Davis": 18,
-  "Sacramento History Museum": 2,
+  "Sacramento History Museum": 4,
   "Capital Stage": 43,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
@@ -1411,6 +1411,23 @@
     "date-night"
    ],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "49c222aedc37",
+   "title": "Noon Year’s Eve!",
+   "start": "2026-12-31T10:00",
+   "end": "2026-12-31T13:00",
+   "all_day": false,
+   "venue": "Sacramento History Museum",
+   "address": "101 I Street",
+   "city": "Sacramento",
+   "url": "https://sachistorymuseum.org/event/noon-years-eve/",
+   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/12/Noon_Years_Eve_1080x1080.png",
+   "cost": "$5",
+   "description": "",
+   "source": "Sacramento History Museum",
+   "tags": [],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "070f91c492be",
