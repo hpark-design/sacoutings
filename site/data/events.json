@@ -1,245 +1,22 @@
 {
- "updated": "2026-12-13T14:19-08:00",
+ "updated": "2026-12-14T07:04-08:00",
  "baseline": "2026-11-27",
- "count": 271,
+ "count": 261,
  "source_counts": {
-  "Fairytale Town": 29,
-  "Old Sacramento": 86,
-  "Historic Folsom": 47,
-  "Downtown Davis": 42,
+  "Fairytale Town": 28,
+  "Old Sacramento": 84,
+  "Historic Folsom": 46,
+  "Downtown Davis": 40,
   "Visit Davis": 18,
-  "Capital Stage": 45,
+  "Sacramento History Museum": 2,
+  "Capital Stage": 43,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 29,
-  "Ticketmaster": 0,
-  "Sacramento History Museum": 2
+  "Sac State": 28,
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Sacramento History Museum"
- ],
+ "failed_sources": [],
  "events": [
-  {
-   "id": "e668a38e2585",
-   "title": "Davis Craft and Vintage Fair",
-   "start": "2026-12-13T10:00",
-   "end": "2026-12-13T16:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-craft-and-vintage-fair-2/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/davis-craft-vintage-logo.webp",
-   "cost": "",
-   "description": "Shop from friendly vendors with local handmade and original art, crafts, quality vintage items, upcycled treasures, earth-friendly creations, good food and…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "festivals",
-    "food-drink",
-    "free",
-    "markets"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "b02fe925a2bd",
-   "title": "Sublimation Collage Workshop with Heather Hogan",
-   "start": "2026-12-13T10:00",
-   "end": "2026-12-13T13:30",
-   "all_day": false,
-   "venue": "Pence Gallery",
-   "address": "212 D St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/sublimation-collage-workshop-with-heather-hogan/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/sublimation-collage.webp",
-   "cost": "",
-   "description": "Learn how to transform paper collage into vibrant, permanent fabric prints and functional art.",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "8d961d6be64d",
-   "title": "Breakfast with Santa",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T14:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/breakfast-with-santa/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/Breakfast-with-Santa-flyer-1.jpg",
-   "cost": "",
-   "description": "Celebrate the holiday season aboard the historic Delta King with Breakfast with Santa!",
-   "source": "Old Sacramento",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "54ff83f630ef",
-   "title": "Extra Innings: Baseball Talk",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T14:00",
-   "all_day": false,
-   "venue": "Sacramento History Museum",
-   "address": "101 I Street",
-   "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/baseball-talk/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/BB-talk-Website-bug-rev-1111826.jpg",
-   "cost": "",
-   "description": "",
-   "source": "Sacramento History Museum",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "0a523a4c61d2",
-   "title": "Holiday Gift Wrapping",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T17:00",
-   "all_day": false,
-   "venue": "726 Sutter Street",
-   "address": "726 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/6302/2026-12-13/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/ShoppingWrap.png",
-   "cost": "",
-   "description": "🎁🎄 HOLIDAY GIFT WRAPPING IN HISTORIC FOLSOM! 🎄🎁 Make your holiday season a little merrier and your gift-giving a whole lot easier!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "1b8a8b270c47",
-   "title": "Sacramento Holiday Cruise",
-   "start": "2026-12-13T11:00",
-   "end": "2026-12-13T17:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/sacramento-holiday-cruise/2026-12-13/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-4.35.03-PM.jpg",
-   "cost": "",
-   "description": "Spend your December afternoon cruising along the Sacramento River for a Sacramento Holiday Cruise!",
-   "source": "Old Sacramento",
-   "tags": [
-    "family",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "598d4bf56a5b",
-   "title": "Winter Wonderland",
-   "start": "2026-12-13T13:00",
-   "end": "2026-12-13T19:00",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/winter-wonderland-2/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/01/33.png",
-   "cost": "",
-   "description": "Saturday & Sunday, December 5-6 & 12-13 Special Park & Event Hours: 1 PM – 7 PM (last admission at 6 PM) Weather permitting Click Here for Tickets!",
-   "source": "Fairytale Town",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "cac90236d68e",
-   "title": "Men's Basketball vs Pepperdine",
-   "start": "2026-12-13T14:00",
-   "end": "2026-12-13T16:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746828",
-   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
-   "cost": "$32-$47",
-   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "61a149643e03",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-13T14:00",
-   "end": "2026-12-13T16:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-13/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "2ebc72593f3f",
-   "title": "CapChat",
-   "start": "2026-12-13T16:00",
-   "end": "2026-12-13T17:00",
-   "all_day": false,
-   "venue": "Capital Stage",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/capchat-31/2026-12-13/",
-   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
-   "cost": "",
-   "description": "@ CapChat Join Capital Stage staff and artists in a CapChat – discussion immediately following select performances of each production!",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "f85aea6898fa",
-   "title": "Carol Concert",
-   "start": "2026-12-13T19:00",
-   "end": "2026-12-13T20:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Capistrano Concert Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D203956136",
-   "image": "https://www.trumba.com/i/DgBOonqsesnr6g7wiCWOdmT3.jpg",
-   "cost": "$15 general, $10 senior, $5 student",
-   "description": "BUY TICKETS >> Sac State's Choral Union and University Chorale, under the direction of Dr. Brett Judson, present their popular annual holiday-inspired concert.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "d2f67f8d9ad1",
    "title": "String Project Recital",
@@ -3995,6 +3772,25 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f503d801e55d",
+   "title": "Women's Basketball vs UC Riverside",
+   "start": "2027-02-06T13:00",
+   "end": "2027-02-06T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757056",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-14"
   },
   {
    "id": "7a3b68e7d4ab",
