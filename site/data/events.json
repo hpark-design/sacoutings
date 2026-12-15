@@ -1,23 +1,21 @@
 {
- "updated": "2026-12-15T06:57-08:00",
+ "updated": "2026-12-15T14:25-08:00",
  "baseline": "2026-11-27",
- "count": 261,
+ "count": 274,
  "source_counts": {
   "Fairytale Town": 27,
-  "Old Sacramento": 84,
-  "Historic Folsom": 46,
+  "Old Sacramento": 98,
+  "Historic Folsom": 47,
+  "Downtown Davis": 41,
   "Visit Davis": 18,
   "Sacramento History Museum": 6,
   "Capital Stage": 43,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 26,
-  "Ticketmaster": 0,
-  "Downtown Davis": 37
+  "Sac State": 23,
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Downtown Davis"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "9a02a975ee15",
@@ -417,7 +415,7 @@
   },
   {
    "id": "908083c68cc8",
-   "title": "LabRats Live @ The Melon Ball",
+   "title": "LabRats Live @ The Melon Ball Cancelled",
    "start": "2026-12-18T19:30",
    "end": "2026-12-18T21:30",
    "all_day": false,
@@ -425,9 +423,9 @@
    "address": "1970 Lake Blvd.",
    "city": "Davis",
    "url": "https://visitdavis.org/event/labrats-live-the-melon-ball/",
-   "image": "https://visitdavis.org/wp-content/uploads/LabRats_Web-76hhXi.jpg",
+   "image": "https://visitdavis.org/wp-content/uploads/lab-rats-melon-ball-A3fInA.png",
    "cost": "$25",
-   "description": "Your Favorite Rapper’s Favorite Band in Davis! LabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music.",
+   "description": "Lab Rates have cancelled their appearance at the Melon Ball scheduled for Frdiay Dec 18th. If you purchased tickets, your purchase will be refunded to you.",
    "source": "Visit Davis",
    "tags": [],
    "first_seen": "2026-11-27"
@@ -472,19 +470,19 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "09d534b18e57",
+   "id": "ce9234d329f9",
    "title": "Davis Farmers Market",
    "start": "2026-12-19T08:00",
    "end": "2026-12-19T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2026-12-19/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2026-12-19/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -675,6 +673,27 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "8707ee2c4a68",
+   "title": "Guess What? An improvised guessing game show experience",
+   "start": "2026-12-19T19:00",
+   "end": "2026-12-19T20:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/guess-what-an-improvised-guessing-game-show-experience/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Guess_What_no_dates.jpg",
+   "cost": "",
+   "description": "Step into the world of high-stakes guessing games with this all-improvised comedy show where the performers take on lightning-fast, brain-bending guessing…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night",
+    "sports"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "a4dc04c14bb7",
    "title": "Justin Rivera – Live Comedy",
    "start": "2026-12-19T19:00",
@@ -693,6 +712,48 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "064ead4f361e",
+   "title": "Sharks Barksley: A live improv comedy show at the Geery Theater",
+   "start": "2026-12-19T20:00",
+   "end": "2026-12-19T21:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sharks-barksley-a-live-improv-comedy-show-at-the-geery-theater/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Sharks_Barksley__1_.jpg",
+   "cost": "",
+   "description": "Whose Line Is It Anyway? meets D&D!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "2027d8ed9ede",
+   "title": "Yes, Clef! An Improvised Musical Comedy Show at the Geery Theater",
+   "start": "2026-12-19T21:00",
+   "end": "2026-12-19T22:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/yes-clef-an-improvised-musical-comedy-show-at-the-geery-theater/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Yes__Clef_.jpg",
+   "cost": "",
+   "description": "Come check out Yes, Clef!, a brand-new musical improv comedy show that blends the spontaneity of unscripted theater with the joy of on-the-spot singing and…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "5cd572151158",
@@ -978,6 +1039,27 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "2b0fde939e94",
+   "title": "Holiday Passport",
+   "start": "2026-12-22T16:00",
+   "end": "2026-12-22T20:00",
+   "all_day": false,
+   "venue": "E Street Plaza",
+   "address": "",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/holiday-passport/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/holiday-passport-featured.jpg",
+   "cost": "Free",
+   "description": "Make an evening of it in Downtown Davis!",
+   "source": "Downtown Davis",
+   "tags": [
+    "food-drink",
+    "free",
+    "holiday"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "d25d1cb0ddb8",
    "title": "Wrapped with Care – Free Community Gift Wrapping",
    "start": "2026-12-22T16:00",
@@ -1195,19 +1277,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "4368c302e9a0",
+   "id": "422eb8d98c2e",
    "title": "Davis Farmers Market",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2026-12-26/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2026-12-26/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -1312,6 +1394,28 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "90246d80dfcd",
+   "title": "Deja Vuu Market – Vintage Holiday Market",
+   "start": "2026-12-27T09:00",
+   "end": "2026-12-27T16:00",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/deja-vuu-market-vintage-holiday-market/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/12/IMG_7367.jpg",
+   "cost": "",
+   "description": "Keep the holiday fun going with a little vintage flair! Spend the day in Historic Folsom shopping from 30+ vendors featuring vintage clothing and unique finds.",
+   "source": "Historic Folsom",
+   "tags": [
+    "family",
+    "food-drink",
+    "holiday",
+    "markets"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "5d0bbfaa14e0",
@@ -1569,19 +1673,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "e31d510c126c",
+   "id": "00cde9ba13ee",
    "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-02/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-02/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -1948,19 +2052,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "4aa3fb3eeae6",
+   "id": "7fe499a54dc3",
    "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-09/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-09/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -2301,19 +2405,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "aa19741b39b5",
+   "id": "8d9ef82187b0",
    "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-16/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-16/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -2439,6 +2543,70 @@
     "sports"
    ],
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "715c46d2b294",
+   "title": "Sharks Barksley: A live improv comedy show at the Eagle Theater",
+   "start": "2027-01-16T19:00",
+   "end": "2027-01-16T20:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sharks-barksley-a-live-improv-comedy-show-at-the-eagle-theater/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Sharks.jpg",
+   "cost": "",
+   "description": "Join us, intrepid adventurers, for Sharks Barksley: a short form improv show where our performers embark on an unpredictable, dice-fueled adventure with a…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "191719189b2d",
+   "title": "Guess What? An improvised guessing game show experience",
+   "start": "2027-01-16T20:00",
+   "end": "2027-01-16T21:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/guess-what-an-improvised-guessing-game-show-experience-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Guess_What__1_.jpg",
+   "cost": "",
+   "description": "Step into the world of high-stakes guessing games with this all-improvised comedy show where the performers take on lightning-fast, brain-bending guessing…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night",
+    "sports"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "f825c0c8b789",
+   "title": "Delta Baes: a musical improv show where they’re all in the band!",
+   "start": "2027-01-16T21:00",
+   "end": "2027-01-16T21:50",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/delta-baes-a-musical-improv-show-where-theyre-all-in-the-band/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Delta_Baes.jpg",
+   "cost": "",
+   "description": "A musical improv show where they're all in the band! What happens when you have a musical improv show with more instruments on stage than players?",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "e6bafef729fc",
@@ -2702,19 +2870,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "697c7c360fe0",
+   "id": "1bdeff36efa1",
    "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-23/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-23/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -2783,6 +2951,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "edd3a9ffe3c2",
+   "title": "Improv All Stars",
+   "start": "2027-01-23T19:00",
+   "end": "2027-01-23T20:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/improv-all-stars/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Content-Creator-Project__4_.jpg",
+   "cost": "",
+   "description": "Join us for Improv All Stars, a monthly show that features Sacramento's favorite improv comedians live on stage. Every ticket is an all-night pass!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "a7ebd5ce4efb",
    "title": "Men's Basketball vs Cal Baptist",
    "start": "2027-01-23T19:00",
@@ -2800,6 +2989,47 @@
     "sports"
    ],
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "309d6f7cd529",
+   "title": "Brief Tiny World: Live improvised theatre",
+   "start": "2027-01-23T20:00",
+   "end": "2027-01-23T21:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/brief-tiny-world-live-improvised-theatre/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_brief_tiny_world__1_.jpg",
+   "cost": "",
+   "description": "Join Brief Tiny World for an evening of improvised drama and delight using your suggestions! Perfect for a night out with friends or a date night in Sacramento!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "4629b707649e",
+   "title": "Super Scene: a live improv comedy show",
+   "start": "2027-01-23T21:00",
+   "end": "2027-01-23T22:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/super-scene-a-live-improv-comedy-show/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Super_Scene__6_.jpg",
+   "cost": "",
+   "description": "Five directors. One winner. Countless characters.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "b63fb036f2ed",
@@ -3225,19 +3455,19 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "8b682781a189",
+   "id": "e5e6d152ebc8",
    "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-30/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-30/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -3323,6 +3553,69 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "0d3396fbfcdd",
+   "title": "Sharks Barksley: A live improv comedy show at the Eagle Theater",
+   "start": "2027-01-30T19:00",
+   "end": "2027-01-30T20:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sharks-barksley-a-live-improv-comedy-show-at-the-eagle-theater-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Sharks1.jpg",
+   "cost": "",
+   "description": "Join us, intrepid adventurers, for Sharks Barksley: a short form improv show where our performers embark on an unpredictable, dice-fueled adventure with a…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "2c897005864a",
+   "title": "Yes, Clef! An Improvised Musical Comedy Show",
+   "start": "2027-01-30T20:00",
+   "end": "2027-01-30T21:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/yes-clef-an-improvised-musical-comedy-show/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Yes__Clef_-1.jpg",
+   "cost": "",
+   "description": "Come check out Yes, Clef!, a musical improv comedy show that blends the spontaneity of unscripted theater with the joy of on-the-spot singing and musical…",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "299b82e3feec",
+   "title": "Haus Team: live improv comedy show",
+   "start": "2027-01-30T21:00",
+   "end": "2027-01-30T22:00",
+   "all_day": false,
+   "venue": "Haus of Comedy",
+   "address": "921 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/haus-team-live-improv-comedy-show/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Haus_Team__2_.jpg",
+   "cost": "",
+   "description": "Join us for a live improv comedy show featuring members of our Haus Team! If you're a fan of \"Whose Line is it Anyway?\" you won't want to miss this!",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "b8893e34b23e",
@@ -3507,27 +3800,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "84c3be6fe46d",
-   "title": "Reception for Group Exhibition Curated by Tiffany Adams",
-   "start": "2027-02-04T17:00",
-   "end": "2027-02-04T19:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207083697",
-   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
-   "cost": "Free",
-   "description": "The Art Department and University Galleries presents: Reception for Group Exhibition Curated by Tiffany Adams The R.W.",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "festivals",
-    "free"
-   ],
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "f809b32a0a05",
    "title": "Thursday Night Market",
    "start": "2027-02-04T17:30",
@@ -3546,25 +3818,6 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "49ae5da2ef34",
-   "title": "Women's Basketball vs Cal Baptist",
-   "start": "2027-02-04T18:30",
-   "end": "2027-02-04T21:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757055",
-   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
-   "cost": "$17 adults, $12 youth (3-12)/staff",
-   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-13"
   },
   {
    "id": "1e2ac185985e",
@@ -3605,28 +3858,6 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "0fcb58ffb947",
-   "title": "UNIQUE Special Event",
-   "start": "2027-02-04T19:30",
-   "end": "2027-02-04T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "The University Union at Sacramento State 6000 J Street Sacramento, CA 95819-6017",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827324",
-   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
-   "cost": "Free",
-   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 7:30 pm EVENT LOCATION The University Union ADMISSION Free!!! All ages permitted.",
-   "source": "Sac State",
-   "tags": [
-    "date-night",
-    "family",
-    "free",
-    "music"
-   ],
-   "first_seen": "2026-12-13"
   },
   {
    "id": "7b97b7c4715a",
@@ -3749,19 +3980,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "7469dd190e3b",
+   "id": "31be6d36db8d",
    "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-06/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-06/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4116,19 +4347,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "e58f3c43ee93",
+   "id": "07c9d7a37f87",
    "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-13/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-13/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4544,19 +4775,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "1a52893a453f",
+   "id": "a3bb42a84438",
    "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-20/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-20/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4767,19 +4998,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "bbc1d471efb2",
+   "id": "1c32bf2e5adb",
    "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-27/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-27/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4967,19 +5198,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "1004a224d520",
+   "id": "3b89c902ada0",
    "title": "Davis Farmers Market",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-06/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-06/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -5169,19 +5400,19 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "2884a03f2c88",
+   "id": "570bb6469f15",
    "title": "Davis Farmers Market",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-13/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-13/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -5210,6 +5441,23 @@
    "first_seen": "2026-12-13"
   },
   {
+   "id": "be59cb1bf309",
+   "title": "Sacramento St. Patrick’s Day Sights & Sips Cruise",
+   "start": "2027-03-13T15:00",
+   "end": "2027-03-13T16:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sacramento-st-patricks-day-sights-sips-cruise/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-9.31.09-PM.jpg",
+   "cost": "",
+   "description": "Go green and get cruising! This St.",
+   "source": "Old Sacramento",
+   "tags": [],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "234acd2d23a6",
    "title": "Kortney Shane Williams – Live Comedy",
    "start": "2027-03-13T19:00",
@@ -5228,6 +5476,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "80892bc70334",
+   "title": "Sacramento St. Patrick’s Day Rock the Yacht Cruise",
+   "start": "2027-03-13T20:30",
+   "end": "2027-03-13T22:00",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sacramento-st-patricks-day-rock-the-yacht-cruise/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-8.48.27-PM.jpg",
+   "cost": "",
+   "description": "Step aboard the Sacramento St. Patrick’s Day Rock the Yacht Cruise for the ultimate green-themed party on the water.",
+   "source": "Old Sacramento",
+   "tags": [
+    "food-drink",
+    "music"
+   ],
+   "first_seen": "2026-12-15"
   },
   {
    "id": "002b38d7f7ac",
