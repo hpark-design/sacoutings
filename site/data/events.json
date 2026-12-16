@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T06:02-08:00",
+ "updated": "2026-12-16T13:47-08:00",
  "baseline": "2026-11-27",
- "count": 275,
+ "count": 287,
  "source_counts": {
   "Fairytale Town": 31,
   "Old Sacramento": 98,
   "Historic Folsom": 46,
-  "Downtown Davis": 39,
+  "Downtown Davis": 51,
   "Visit Davis": 18,
   "Sacramento History Museum": 6,
   "Capital Stage": 43,
@@ -822,6 +822,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "c331b2ff7153",
+   "title": "Cult Classics at the Varsity: Gremlins",
+   "start": "2026-12-20T12:30",
+   "end": "2026-12-20T14:31",
+   "all_day": false,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-gremlins/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch Gremlins (1984, PG, 1 hr 46 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons and Monday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "46df6980e914",
    "title": "Theater Show: Story Time Theatre",
    "start": "2026-12-20T13:00",
@@ -1000,6 +1020,26 @@
     "holiday"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "7cdfd2e7ccbf",
+   "title": "Cult Classics at the Varsity: Gremlins",
+   "start": "2026-12-21T20:30",
+   "end": "2026-12-21T22:31",
+   "all_day": false,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-gremlins-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch Gremlins (1984, PG, 1 hr 46 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons and Monday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "43ae94cd6d15",
@@ -1443,6 +1483,26 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "385cf888f8aa",
+   "title": "Cult Classics at the Varsity: The Good, the Bad and the Ugly",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T13:56",
+   "all_day": false,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-good-the-bad-and-the-ugly/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Good, the Bad and the Ugly (1966, R, 2 hr 41 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "5d0bbfaa14e0",
    "title": "Tractor Tales",
    "start": "2026-12-27T11:00",
@@ -1460,6 +1520,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "7233a1789535",
+   "title": "Cult Classics at the Varsity: The Good, the Bad and the Ugly",
+   "start": "2026-12-28T20:20",
+   "end": "2026-12-28T23:16",
+   "all_day": false,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-good-the-bad-and-the-ugly-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Good, the Bad and the Ugly (1966, R, 2 hr 41 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "32a9059fe82c",
@@ -1798,6 +1878,26 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "2cb5d4c0f93b",
+   "title": "Cult Classics at the Varsity: Blade Runner: The Final Cut",
+   "start": "2027-01-03T00:00",
+   "end": "2027-01-03T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-blade-runner-the-final-cut/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch Blade Runner: The Final Cut (1982, R, 1 hr 50 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "a99c4895a2cb",
    "title": "Ron Josol – Live Comedy",
    "start": "2027-01-03T19:00",
@@ -1816,6 +1916,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "c9ae5021ac45",
+   "title": "Cult Classics at the Varsity: Blade Runner: The Final Cut",
+   "start": "2027-01-04T00:00",
+   "end": "2027-01-04T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-blade-runner-the-final-cut-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch Blade Runner: The Final Cut (1982, R, 1 hr 50 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "2b14f3555b26",
@@ -2213,6 +2333,46 @@
     "date-night"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "13a7c6402685",
+   "title": "Cult Classics at the Varsity: The Matrix",
+   "start": "2027-01-10T00:00",
+   "end": "2027-01-10T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-matrix/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Matrix (1999, R, 2 hr 16 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons and…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "1a35775f96d1",
+   "title": "Cult Classics at the Varsity: The Matrix",
+   "start": "2027-01-11T00:00",
+   "end": "2027-01-11T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-matrix-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Matrix (1999, R, 2 hr 16 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons and…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "6b2660fd1244",
@@ -2653,6 +2813,46 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "6fd591ea6820",
+   "title": "Cult Classics at the Varsity: A Clockwork Orange",
+   "start": "2027-01-17T00:00",
+   "end": "2027-01-17T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-a-clockwork-orange/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch A Clockwork Orange (1971, R, 2 hr 16 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "fb58bb0bd6fe",
+   "title": "Cult Classics at the Varsity: A Clockwork Orange",
+   "start": "2027-01-18T00:00",
+   "end": "2027-01-18T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-a-clockwork-orange-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch A Clockwork Orange (1971, R, 2 hr 16 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "435ce38cb5da",
@@ -3097,6 +3297,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5bb065e10b04",
+   "title": "Cult Classics at the Varsity: The Fifth Element",
+   "start": "2027-01-24T00:00",
+   "end": "2027-01-24T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-fifth-element/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Fifth Element (1997, PG-13, 2 hr 6 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "1dad011595cd",
    "title": "Things That Are Round",
    "start": "2027-01-24T14:00",
@@ -3115,6 +3335,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "f0def719d634",
+   "title": "Cult Classics at the Varsity: The Fifth Element",
+   "start": "2027-01-25T00:00",
+   "end": "2027-01-25T23:59",
+   "all_day": true,
+   "venue": "Varsity Theatre",
+   "address": "616 Second Street",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-fifth-element-2/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
+   "cost": "$9",
+   "description": "Catch The Fifth Element (1997, PG-13, 2 hr 6 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons…",
+   "source": "Downtown Davis",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "52dbc4bd049f",
