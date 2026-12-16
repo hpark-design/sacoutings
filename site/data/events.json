@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T14:25-08:00",
+ "updated": "2026-12-16T06:02-08:00",
  "baseline": "2026-11-27",
- "count": 274,
+ "count": 275,
  "source_counts": {
-  "Fairytale Town": 27,
+  "Fairytale Town": 31,
   "Old Sacramento": 98,
-  "Historic Folsom": 47,
-  "Downtown Davis": 41,
+  "Historic Folsom": 46,
+  "Downtown Davis": 39,
   "Visit Davis": 18,
   "Sacramento History Museum": 6,
   "Capital Stage": 43,
@@ -17,65 +17,6 @@
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "9a02a975ee15",
-   "title": "Wrapped with Care – Free Community Gift Wrapping",
-   "start": "2026-12-15T16:00",
-   "end": "2026-12-15T19:00",
-   "all_day": false,
-   "venue": "E Street Plaza",
-   "address": "",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping-2/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
-   "cost": "",
-   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
-   "source": "Downtown Davis",
-   "tags": [
-    "free"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "6dc4fb85fe98",
-   "title": "Movies on Ice – Elf",
-   "start": "2026-12-15T18:00",
-   "end": "2026-12-15T20:00",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/movies-on-ice-elf/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/a_vibrant_detailed_promotional_poster_with_the_sa.png",
-   "cost": "",
-   "description": "🎬 Movies on Ice – Skating + Classic Holiday Films!",
-   "source": "Historic Folsom",
-   "tags": [
-    "arts",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "61481d961ddf",
-   "title": "Live Jazz: Jim Frink Trio",
-   "start": "2026-12-15T19:30",
-   "end": "2026-12-15T22:30",
-   "all_day": false,
-   "venue": "Root of Happiness Kava Bar",
-   "address": "211 F St",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/live-jazz-jim-frink-trio/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/jim-frink-trio-root-of-happiness.webp",
-   "cost": "",
-   "description": "Jim Frink is a drummer and educator based in Davis. The jazz trio plays improvisational music ranging from standards to modern jazz to Balkan folk and beyond.",
-   "source": "Downtown Davis",
-   "tags": [
-    "date-night",
-    "music"
-   ],
-   "first_seen": "2026-12-04"
-  },
   {
    "id": "2b7bf15f67c5",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
@@ -611,6 +552,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "bcf241c146e2",
+   "title": "Theater Show: Story Time Theatre",
+   "start": "2026-12-19T13:00",
+   "end": "2026-12-19T13:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-19/1/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
+   "cost": "",
+   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "759c976aa3c9",
    "title": "My Mama and the Full-Scale Invasion",
    "start": "2026-12-19T14:00",
@@ -629,6 +591,27 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "231c48f1e9ed",
+   "title": "Theater Show: Story Time Theatre",
+   "start": "2026-12-19T14:00",
+   "end": "2026-12-19T14:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-19/2/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
+   "cost": "",
+   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "7786c10e3f7d",
@@ -839,6 +822,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "46df6980e914",
+   "title": "Theater Show: Story Time Theatre",
+   "start": "2026-12-20T13:00",
+   "end": "2026-12-20T13:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-20/1/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
+   "cost": "",
+   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "de40e0d05ff2",
    "title": "Women's Basketball vs Simpson University",
    "start": "2026-12-20T13:00",
@@ -876,6 +880,27 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "4c2363e46904",
+   "title": "Theater Show: Story Time Theatre",
+   "start": "2026-12-20T14:00",
+   "end": "2026-12-20T14:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-20/2/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
+   "cost": "",
+   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family",
+    "free"
+   ],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "f6414f1093bc",
