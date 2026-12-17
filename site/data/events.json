@@ -1,62 +1,22 @@
 {
- "updated": "2026-12-16T13:47-08:00",
+ "updated": "2026-12-17T06:03-08:00",
  "baseline": "2026-11-27",
- "count": 287,
+ "count": 290,
  "source_counts": {
   "Fairytale Town": 31,
   "Old Sacramento": 98,
   "Historic Folsom": 46,
-  "Downtown Davis": 51,
+  "Downtown Davis": 50,
   "Visit Davis": 18,
   "Sacramento History Museum": 6,
   "Capital Stage": 43,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 23,
+  "Sac State": 27,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "2b7bf15f67c5",
-   "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
-   "start": "2026-12-16T15:00",
-   "end": "2026-12-16T18:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-year-round-fresh-local-in-central-park-50th-anniversary-year-2-3-2/2026-12-16/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "The Davis Farmers Market continues every Wednesday in Central Park with new fall hours!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "a78f0af2b08b",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-16T19:00",
-   "end": "2026-12-16T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-16/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "12f10da8bd46",
    "title": "Story Time in the Story Center",
@@ -4065,6 +4025,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "84c3be6fe46d",
+   "title": "Reception for Group Exhibition Curated by Tiffany Adams",
+   "start": "2027-02-04T17:00",
+   "end": "2027-02-04T19:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207083697",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: Reception for Group Exhibition Curated by Tiffany Adams The R.W.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "festivals",
+    "free"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "f809b32a0a05",
    "title": "Thursday Night Market",
    "start": "2027-02-04T17:30",
@@ -4083,6 +4064,25 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "49ae5da2ef34",
+   "title": "Women's Basketball vs Cal Baptist",
+   "start": "2027-02-04T18:30",
+   "end": "2027-02-04T21:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757055",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-17"
   },
   {
    "id": "1e2ac185985e",
@@ -4123,6 +4123,28 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "0fcb58ffb947",
+   "title": "UNIQUE Special Event",
+   "start": "2027-02-04T19:30",
+   "end": "2027-02-04T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "The University Union at Sacramento State 6000 J Street Sacramento, CA 95819-6017",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827324",
+   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
+   "cost": "Free",
+   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 7:30 pm EVENT LOCATION The University Union ADMISSION Free!!! All ages permitted.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-17"
   },
   {
    "id": "7b97b7c4715a",
@@ -4284,6 +4306,25 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f503d801e55d",
+   "title": "Women's Basketball vs UC Riverside",
+   "start": "2027-02-06T13:00",
+   "end": "2027-02-06T15:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212757056",
+   "image": "https://www.trumba.com/i/DgAupBGAkLjCFAoAga6u7%2Ae4.jpg",
+   "cost": "$17 adults, $12 youth (3-12)/staff",
+   "description": "All games held in the newly renovated Hornet Pavilion , located within The Well at Sacramento State.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-17"
   },
   {
    "id": "7a3b68e7d4ab",
@@ -5781,6 +5822,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-13"
+  },
+  {
+   "id": "11df22a6072d",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-17T19:00",
+   "end": "2027-03-17T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-17/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-17"
   }
  ]
 }
