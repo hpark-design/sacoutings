@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17T13:47-08:00",
+ "updated": "2026-12-18T05:58-08:00",
  "baseline": "2026-11-27",
- "count": 290,
+ "count": 287,
  "source_counts": {
-  "Fairytale Town": 30,
-  "Old Sacramento": 98,
+  "Fairytale Town": 32,
+  "Old Sacramento": 97,
   "Historic Folsom": 46,
-  "Downtown Davis": 50,
-  "Visit Davis": 18,
-  "Sacramento History Museum": 6,
-  "Capital Stage": 43,
+  "Downtown Davis": 49,
+  "Visit Davis": 17,
+  "Sacramento History Museum": 5,
+  "Capital Stage": 42,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 27,
@@ -17,162 +17,6 @@
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "12f10da8bd46",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-17T11:00",
-   "end": "2026-12-17T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-7/2026-12-17/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "d7659212d569",
-   "title": "Craft Time in the Story Center",
-   "start": "2026-12-17T14:30",
-   "end": "2026-12-17T15:00",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-6/2026-12-17/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thursday at 2:30pm in December for Craft Time! Craft time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "6457aeba5fc5",
-   "title": "Third Thursday: Felt Pickles",
-   "start": "2026-12-17T16:00",
-   "end": "2026-12-17T20:00",
-   "all_day": false,
-   "venue": "Sacramento History Museum",
-   "address": "101 I Street",
-   "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/third-thursday-felt-pickles/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/12/TT-pickle-Website-bug-1121026.jpg-sml.jpg",
-   "cost": "Free",
-   "description": "",
-   "source": "Sacramento History Museum",
-   "tags": [
-    "free"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "15ac1e79a4e1",
-   "title": "Third Thursdays",
-   "start": "2026-12-17T16:00",
-   "end": "2026-12-17T20:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/third-thursdays/2026-12-17/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/08/Credit_DonwntownSac3TGarcia_4.jpg",
-   "cost": "",
-   "description": "Third Thursdays at Old Sacramento Waterfront is a monthly evening event celebrating local artists, makers, and small businesses in Sacramento’s historic…",
-   "source": "Old Sacramento",
-   "tags": [
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "408c5d506062",
-   "title": "Thursday Night Market",
-   "start": "2026-12-17T17:30",
-   "end": "2026-12-17T20:30",
-   "all_day": false,
-   "venue": "Folsom Station Plaza",
-   "address": "915 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/thursday-night-market/2026-12-17/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
-   "cost": "",
-   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "6ee30307ed2c",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-17T19:00",
-   "end": "2026-12-17T21:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-17/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "52392ef3d4fd",
-   "title": "Adult Art Night",
-   "start": "2026-12-17T19:30",
-   "end": "2026-12-17T21:00",
-   "all_day": false,
-   "venue": "Bubblegum Art Studio",
-   "address": "305 D St",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/adult-art-night/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/bubblegum-adult-art-night.webp",
-   "cost": "",
-   "description": "A fun, social night out centered around making art together. Each session is instructor-led with an easy, approachable art project that anyone can do.",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "3ec7bce603d0",
-   "title": "CapChat",
-   "start": "2026-12-17T21:00",
-   "end": "2026-12-17T21:30",
-   "all_day": false,
-   "venue": "Capital Stage",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/capchat-32/2026-12-17/",
-   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
-   "cost": "",
-   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "e76ab5c28dfe",
    "title": "Ugly Sweater Day at the Rink",
@@ -313,23 +157,6 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "908083c68cc8",
-   "title": "LabRats Live @ The Melon Ball Cancelled",
-   "start": "2026-12-18T19:30",
-   "end": "2026-12-18T21:30",
-   "all_day": false,
-   "venue": "The Melon Ball – Watermelon Music",
-   "address": "1970 Lake Blvd.",
-   "city": "Davis",
-   "url": "https://visitdavis.org/event/labrats-live-the-melon-ball/",
-   "image": "https://visitdavis.org/wp-content/uploads/lab-rats-melon-ball-A3fInA.png",
-   "cost": "$25",
-   "description": "Lab Rates have cancelled their appearance at the Melon Ball scheduled for Frdiay Dec 18th. If you purchased tickets, your purchase will be refunded to you.",
-   "source": "Visit Davis",
-   "tags": [],
-   "first_seen": "2026-11-27"
   },
   {
    "id": "1e099725cd15",
@@ -2610,6 +2437,44 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "9bbe86d7366c",
+   "title": "Kinder Ready Club – Kickoff",
+   "start": "2027-01-16T10:15",
+   "end": "2027-01-16T11:45",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/kinder-ready-club-kickoff/2027-01-16/1/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images1.png",
+   "cost": "",
+   "description": "Introducing Kinder Ready Club at Fairytale Town!",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "4899f980d37f",
+   "title": "Kinder Ready Club – Kickoff",
+   "start": "2027-01-16T12:30",
+   "end": "2027-01-16T14:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/kinder-ready-club-kickoff/2027-01-16/2/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images1.png",
+   "cost": "",
+   "description": "Introducing Kinder Ready Club at Fairytale Town!",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "ac5b153e0b05",
    "title": "Artist Talk with Dayton Claudio",
    "start": "2027-01-16T14:00",
@@ -3094,6 +2959,44 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "3f9b46c1e556",
+   "title": "Kinder Ready Club – Color Detectives",
+   "start": "2027-01-23T10:15",
+   "end": "2027-01-23T11:45",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/kinder-ready-club-color-detectives/2027-01-23/1/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images1.png",
+   "cost": "",
+   "description": "Introducing Kinder Ready Club at Fairytale Town!",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "4c5c39b65edb",
+   "title": "Kinder Ready Club – Color Detectives",
+   "start": "2027-01-23T12:30",
+   "end": "2027-01-23T14:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/kinder-ready-club-color-detectives/2027-01-23/2/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images1.png",
+   "cost": "",
+   "description": "Introducing Kinder Ready Club at Fairytale Town!",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-18"
   },
   {
    "id": "8fe27ac1b33f",
@@ -5842,6 +5745,46 @@
     "date-night"
    ],
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "71095fa9fe92",
+   "title": "Thursday Night Market",
+   "start": "2027-03-18T17:30",
+   "end": "2027-03-18T20:30",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/thursday-night-market/2027-03-18/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
+   "cost": "",
+   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "125adc16bd89",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-18T19:00",
+   "end": "2027-03-18T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-18/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-18"
   }
  ]
 }
