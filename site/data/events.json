@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:45-08:00",
+ "updated": "2026-12-19T13:39-08:00",
  "baseline": "2026-11-27",
  "count": 289,
  "source_counts": {
@@ -8,16 +8,14 @@
   "Historic Folsom": 44,
   "Downtown Davis": 49,
   "Visit Davis": 17,
+  "Sacramento History Museum": 5,
   "Capital Stage": 42,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 28,
-  "Ticketmaster": 0,
-  "Sacramento History Museum": 2
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Sacramento History Museum"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "70ff76b66018",
