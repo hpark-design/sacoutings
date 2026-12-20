@@ -1,389 +1,22 @@
 {
- "updated": "2026-12-19T13:39-08:00",
+ "updated": "2026-12-20T05:58-08:00",
  "baseline": "2026-11-27",
- "count": 289,
+ "count": 277,
  "source_counts": {
-  "Fairytale Town": 36,
-  "Old Sacramento": 97,
-  "Historic Folsom": 44,
+  "Fairytale Town": 33,
+  "Old Sacramento": 90,
+  "Historic Folsom": 42,
   "Downtown Davis": 49,
   "Visit Davis": 17,
-  "Sacramento History Museum": 5,
+  "Sacramento History Museum": 4,
   "Capital Stage": 42,
-  "Blue Line Arts": 4,
+  "Blue Line Arts": 5,
   "Placer County Fair": 0,
   "Sac State": 28,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "70ff76b66018",
-   "title": "Holiday Cheer",
-   "start": "2026-12-19T03:00",
-   "end": "2026-12-19T18:00",
-   "all_day": false,
-   "venue": "The Hasting Annex",
-   "address": "1002 2nd Street",
-   "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/holiday-cheer-1219/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/11/Holiday_Cheer_1080x1080.png",
-   "cost": "",
-   "description": "",
-   "source": "Sacramento History Museum",
-   "tags": [
-    "holiday"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "ce9234d329f9",
-   "title": "Davis Farmers Market",
-   "start": "2026-12-19T08:00",
-   "end": "2026-12-19T13:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2026-12-19/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "11a8b4258ff6",
-   "title": "Farmers Market in the Plaza",
-   "start": "2026-12-19T08:00",
-   "end": "2026-12-19T13:00",
-   "all_day": false,
-   "venue": "Sutter Street Plaza – Railroad Turntable",
-   "address": "Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/farmers-market-in-the-plaza-5-4-2-3-2-2-2/2026-12-19/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/06/FarmersMarket-Option-4.png",
-   "cost": "Free",
-   "description": "🌿 Shop Fresh. Shop Local. Every Saturday! 🌿 Same Saturday tradition. New stewardship. Kindness leads the way.",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
-    "free",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "f7ea30e89e87",
-   "title": "Saturday Morning Skate School",
-   "start": "2026-12-19T08:30",
-   "end": "2026-12-19T10:30",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/saturday-morning-skate-school/2026-12-19/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2025/10/KidsThumbs-up-EDIT-EDIT-1.jpg",
-   "cost": "",
-   "description": "Skate Classes 2026–2027 Make the most of your time on the ice this holiday season!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "6c4582d81d34",
-   "title": "Holiday Gift Wrapping",
-   "start": "2026-12-19T11:00",
-   "end": "2026-12-19T17:00",
-   "all_day": false,
-   "venue": "726 Sutter Street",
-   "address": "726 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/6302/2026-12-19/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/ShoppingWrap.png",
-   "cost": "",
-   "description": "🎁🎄 HOLIDAY GIFT WRAPPING IN HISTORIC FOLSOM! 🎄🎁 Make your holiday season a little merrier and your gift-giving a whole lot easier!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "dd5808627f6d",
-   "title": "Sacramento Holiday Cruise",
-   "start": "2026-12-19T11:00",
-   "end": "2026-12-19T17:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/sacramento-holiday-cruise/2026-12-19/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-4.35.03-PM.jpg",
-   "cost": "",
-   "description": "Spend your December afternoon cruising along the Sacramento River for a Sacramento Holiday Cruise!",
-   "source": "Old Sacramento",
-   "tags": [
-    "family",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "168233f31809",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-19T11:00",
-   "end": "2026-12-19T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-7/2026-12-19/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "2df7da67156c",
-   "title": "ALL AGES Comedy & Magic with Justin Rivera",
-   "start": "2026-12-19T13:00",
-   "end": "2026-12-19T14:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/all-ages-comedy-magic-with-justin-rivera-3/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-152.jpg",
-   "cost": "",
-   "description": "Justin Rivera is a nationally recognized, professional comedian and magician, who has appeared on many, worldwide stages and national television shows.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "bcf241c146e2",
-   "title": "Theater Show: Story Time Theatre",
-   "start": "2026-12-19T13:00",
-   "end": "2026-12-19T13:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-19/1/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
-   "cost": "",
-   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "759c976aa3c9",
-   "title": "My Mama and the Full-Scale Invasion",
-   "start": "2026-12-19T14:00",
-   "end": "2026-12-19T16:00",
-   "all_day": false,
-   "venue": "Capital Stage Theatre",
-   "address": "2215 J Street",
-   "city": "Sacramento",
-   "url": "https://capstage.org/events/my-mama-and-the-full-scale-invasion/2026-12-19/",
-   "image": "https://capstage.org/wp-content/uploads/MY-MAMA-logo-w-title-1080x1080-1.png",
-   "cost": "",
-   "description": "@ My Mama and the Full-Scale Invasion by Sasha Denisova Translated by Misha Kachman | Adapted by Kellie Mecleary Directed by Michael Stevenson November 18 …",
-   "source": "Capital Stage",
-   "tags": [
-    "arts",
-    "date-night"
-   ],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "231c48f1e9ed",
-   "title": "Theater Show: Story Time Theatre",
-   "start": "2026-12-19T14:00",
-   "end": "2026-12-19T14:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/theater-show-story-time-theatre-5/2026-12-19/2/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2025/12/Website-Banner-NorCal-Theater-Shows-1-1.png",
-   "cost": "",
-   "description": "Visit this weekend and enjoy the interactive show “Story Time Theater” with Cynthia Speakman in the Children’s Theater!",
-   "source": "Fairytale Town",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "7786c10e3f7d",
-   "title": "ALL AGES Comedy & Magic with Justin Rivera",
-   "start": "2026-12-19T15:00",
-   "end": "2026-12-19T16:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/all-ages-comedy-magic-with-justin-rivera-4/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-153.jpg",
-   "cost": "",
-   "description": "Justin Rivera is a nationally recognized, professional comedian and magician, who has appeared on many, worldwide stages and national television shows.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night",
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3689b0a94647",
-   "title": "Holiday Cheer!",
-   "start": "2026-12-19T15:00",
-   "end": "2026-12-19T18:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/holiday-cheer/2026-12-19/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Holiday-cheer-Website-bug-26-1111926.jpg",
-   "cost": "",
-   "description": "Thousands of Sacramentans come down to Old Sacramento during the Holidays to see the K Street Christmas Tree, attend Theatre of Lights, get in some holiday…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "8707ee2c4a68",
-   "title": "Guess What? An improvised guessing game show experience",
-   "start": "2026-12-19T19:00",
-   "end": "2026-12-19T20:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/guess-what-an-improvised-guessing-game-show-experience/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Guess_What_no_dates.jpg",
-   "cost": "",
-   "description": "Step into the world of high-stakes guessing games with this all-improvised comedy show where the performers take on lightning-fast, brain-bending guessing…",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night",
-    "sports"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "a4dc04c14bb7",
-   "title": "Justin Rivera – Live Comedy",
-   "start": "2026-12-19T19:00",
-   "end": "2026-12-19T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/justin-rivera-live-comedy-2/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-171.jpg",
-   "cost": "",
-   "description": "Justin Rivera is a nationally recognized, professional comedian and magician, who has appeared on many, worldwide stages and national television shows.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "064ead4f361e",
-   "title": "Sharks Barksley: A live improv comedy show at the Geery Theater",
-   "start": "2026-12-19T20:00",
-   "end": "2026-12-19T21:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/sharks-barksley-a-live-improv-comedy-show-at-the-geery-theater/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Sharks_Barksley__1_.jpg",
-   "cost": "",
-   "description": "Whose Line Is It Anyway? meets D&D!",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "2027d8ed9ede",
-   "title": "Yes, Clef! An Improvised Musical Comedy Show at the Geery Theater",
-   "start": "2026-12-19T21:00",
-   "end": "2026-12-19T22:00",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/yes-clef-an-improvised-musical-comedy-show-at-the-geery-theater/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/large_Yes__Clef_.jpg",
-   "cost": "",
-   "description": "Come check out Yes, Clef!, a brand-new musical improv comedy show that blends the spontaneity of unscripted theater with the joy of on-the-spot singing and…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "5cd572151158",
-   "title": "Justin Rivera – Live Comedy",
-   "start": "2026-12-19T21:30",
-   "end": "2026-12-19T23:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/justin-rivera-live-comedy-3/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/10/data-172.jpg",
-   "cost": "",
-   "description": "Justin Rivera is a nationally recognized, professional comedian and magician, who has appeared on many, worldwide stages and national television shows.",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "e1ff0106d94a",
    "title": "Davis Craft and Vintage Fair",
@@ -5342,6 +4975,26 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "a23df2ff4661",
+   "title": "World Series of Comedy – Live Comedy",
+   "start": "2027-03-05T21:30",
+   "end": "2027-03-20T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/world-series-of-comedy-live-comedy-4/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-43.jpg",
+   "cost": "",
+   "description": "The World Series of Comedy (WSOC) is North America’s largest touring comedy festival and contest, featuring over 500 comics each season.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
    "id": "3b89c902ada0",
    "title": "Davis Farmers Market",
    "start": "2027-03-06T08:00",
@@ -5821,6 +5474,107 @@
     "date-night"
    ],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "27c7e3eb2aba",
+   "title": "Davis Farmers Market",
+   "start": "2027-03-20T08:00",
+   "end": "2027-03-20T13:00",
+   "all_day": false,
+   "venue": "Central Park",
+   "address": "301 C St.",
+   "city": "Davis",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-20/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
+   "cost": "",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "dfed3ae0cf8a",
+   "title": "Farmers Market in the Plaza",
+   "start": "2027-03-20T08:00",
+   "end": "2027-03-20T13:00",
+   "all_day": false,
+   "venue": "Sutter Street Plaza – Railroad Turntable",
+   "address": "Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/farmers-market-in-the-plaza-5-4-2-3-2-2-2/2027-03-20/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/06/FarmersMarket-Option-4.png",
+   "cost": "Free",
+   "description": "🌿 Shop Fresh. Shop Local. Every Saturday! 🌿 Same Saturday tradition. New stewardship. Kindness leads the way.",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "free",
+    "markets"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "ee03e3b0b1c9",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-20T14:00",
+   "end": "2027-03-20T16:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran-2/2027-03-20/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "a09b581507ca",
+   "title": "3rd Saturday Reception | Fur Real: The Beasties Are Back—The Art of Maija Peeples-Bright",
+   "start": "2027-03-20T17:00",
+   "end": "2027-03-20T19:00",
+   "all_day": false,
+   "venue": "Blue Line Arts",
+   "address": "405 Vernon Street #100, Roseville, CA 95678",
+   "city": "Roseville",
+   "url": "https://www.bluelinearts.org/event/3rd-saturday-reception-fur-real-the-beasties-are-back-the-art-of-maija-peeples-bright",
+   "image": "https://www.bluelinearts.org/wp-content/uploads/2026/11/Opening-Reception-Maija-032027.jpg",
+   "cost": "",
+   "description": "Fur Real: The Beasties Are Back, is a vibrant solo exhibition by celebrated California artist Maija Peeples-Bright, whose joyful, unconventional work is deeply…",
+   "source": "Blue Line Arts",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-20"
+  },
+  {
+   "id": "d63ff69f57a7",
+   "title": "Jordan Conley – Live Comedy",
+   "start": "2027-03-20T19:00",
+   "end": "2027-03-20T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/jordan-conley-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-52.jpg",
+   "cost": "",
+   "description": "“You genuinely crack me up,” That’s what Simon Cowell said after watching Jordan Conley‘s performance in his AGT audition.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-20"
   }
  ]
 }
