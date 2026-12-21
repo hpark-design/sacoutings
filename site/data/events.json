@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T06:11-08:00",
+ "updated": "2026-12-21T13:49-08:00",
  "baseline": "2026-11-27",
- "count": 270,
+ "count": 272,
  "source_counts": {
   "Fairytale Town": 30,
   "Old Sacramento": 89,
   "Historic Folsom": 42,
   "Downtown Davis": 47,
-  "Visit Davis": 17,
+  "Visit Davis": 19,
   "Sacramento History Museum": 4,
   "Capital Stage": 42,
   "Blue Line Arts": 5,
@@ -1230,6 +1230,27 @@
     "outdoors"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "b23f260db485",
+   "title": "2nd Friday ArtAbout at the Pence Gallery",
+   "start": "2027-01-08T18:00",
+   "end": "2027-01-08T21:00",
+   "all_day": false,
+   "venue": "Pence Gallery",
+   "address": "212 D Street, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/2nd-friday-artabout-at-the-pence-gallery-21/",
+   "image": "https://visitdavis.org/wp-content/uploads/Jan-8-Reception-Banner-RpJJDz.jpg",
+   "cost": "Free",
+   "description": "Join us at the Pence Gallery in Davis for our 2nd Friday ArtAbout reception on January 8th, 6-9 PM.",
+   "source": "Visit Davis",
+   "tags": [
+    "arts",
+    "food-drink",
+    "free"
+   ],
+   "first_seen": "2026-12-21"
   },
   {
    "id": "93c241474228",
@@ -3596,6 +3617,23 @@
     "date-night"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "7d90314c2dee",
+   "title": "Sculptural Papermaking with Bev Barnett",
+   "start": "2027-02-07T10:00",
+   "end": "2027-02-07T14:00",
+   "all_day": false,
+   "venue": "Pence Gallery",
+   "address": "212 D Street, Davis, CA 95616",
+   "city": "Davis",
+   "url": "https://visitdavis.org/event/sculptural-papermaking-with-bev-barnett-2/",
+   "image": "https://visitdavis.org/wp-content/uploads/Bev-Barnett-Side-Road-6x6-copy-4r5SFm.jpg",
+   "cost": "$115 – $125",
+   "description": "Sculptural Papermaking with Bev Barnett in Davis Sunday, February 7, 10 AM – 2 PM $115 Members, $125 Non-Members (All materials included) Embark on a unique…",
+   "source": "Visit Davis",
+   "tags": [],
+   "first_seen": "2026-12-21"
   },
   {
    "id": "fec97023b13a",
