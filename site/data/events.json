@@ -1,141 +1,26 @@
 {
- "updated": "2026-12-21T13:49-08:00",
+ "updated": "2026-12-22T06:09-08:00",
  "baseline": "2026-11-27",
- "count": 272,
+ "count": 267,
  "source_counts": {
-  "Fairytale Town": 30,
-  "Old Sacramento": 89,
+  "Fairytale Town": 29,
+  "Old Sacramento": 88,
   "Historic Folsom": 42,
-  "Downtown Davis": 47,
-  "Visit Davis": 19,
-  "Sacramento History Museum": 4,
+  "Downtown Davis": 45,
   "Capital Stage": 42,
-  "Blue Line Arts": 5,
   "Placer County Fair": 0,
-  "Sac State": 27,
-  "Ticketmaster": 0
+  "Sac State": 26,
+  "Ticketmaster": 0,
+  "Blue Line Arts": 5,
+  "Sacramento History Museum": 1,
+  "Visit Davis": 6
  },
- "failed_sources": [],
+ "failed_sources": [
+  "Visit Davis",
+  "Sacramento History Museum",
+  "Blue Line Arts"
+ ],
  "events": [
-  {
-   "id": "f6414f1093bc",
-   "title": "Mystery of the Christmas Star Planetarium Shows - 11:30am, 1pm & 2:30pm",
-   "start": "2026-12-21T00:00",
-   "end": "2026-12-22T00:00",
-   "all_day": true,
-   "venue": "Sacramento State",
-   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175525",
-   "image": "https://www.trumba.com/i/DgDmrxsG1ApdXm6D4ipsYcpc.jpeg",
-   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
-   "description": "Come join us as we explore the fascinating field of astronomical transients.",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "89a3b1284814",
-   "title": "Solstice Fundraiser for HEART of Davis",
-   "start": "2026-12-21T00:00",
-   "end": "2026-12-21T23:59",
-   "all_day": false,
-   "venue": "Tim’s Hawaiian BBQ",
-   "address": "516 2nd St",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/solstice-fundraiser-for-heart-of-davis/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/heart-of-davis-dine-out.webp",
-   "cost": "",
-   "description": "HEART of Davis is a small, volunteer-led nonprofit working to make a difference in the lives of homeless neighbors.",
-   "source": "Downtown Davis",
-   "tags": [],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "77f8fd81ccee",
-   "title": "Winter Workshop l – Handmade Holiday Frames & Cards",
-   "start": "2026-12-21T09:00",
-   "end": "2026-12-21T12:00",
-   "all_day": false,
-   "venue": "Blue Line Arts",
-   "address": "405 Vernon Street #100, Roseville, CA 95678",
-   "city": "Roseville",
-   "url": "https://www.bluelinearts.org/event/winter-workshop-l-handmade-holiday-frames-cards",
-   "image": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-l-Handmade-Holiday-Frames-Handmade-Cards.jpg",
-   "cost": "",
-   "description": "Create heartfelt handmade gifts just in time for the holiday season!",
-   "source": "Blue Line Arts",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "e84fb6e8a61d",
-   "title": "Kid's Day at the Planetarium: Choose Your Own Astronomy Show",
-   "start": "2026-12-21T10:00",
-   "end": "2026-12-21T11:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175652",
-   "image": "https://www.trumba.com/i/DgB5Yg9-V1ge-NERp3pTulGS.jpg",
-   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
-   "description": "Have a budding astronomer in your house? Looking for something to do while school is out for winter break? How about a trip to the Sac State Planetarium?!",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "6d95f6a15125",
-   "title": "The Ghost Writers of Christmas Past",
-   "start": "2026-12-21T18:00",
-   "end": "2026-12-21T20:30",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-21/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
-   "cost": "",
-   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "holiday"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "7cdfd2e7ccbf",
-   "title": "Cult Classics at the Varsity: Gremlins",
-   "start": "2026-12-21T20:30",
-   "end": "2026-12-21T22:31",
-   "all_day": false,
-   "venue": "Varsity Theatre",
-   "address": "616 Second Street",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-gremlins-2/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
-   "cost": "$9",
-   "description": "Catch Gremlins (1984, PG, 1 hr 46 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday afternoons and Monday…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "family"
-   ],
-   "first_seen": "2026-12-16"
-  },
   {
    "id": "43ae94cd6d15",
    "title": "Mystery of the Christmas Star Planetarium Shows - 10am, 11:30am & 2:30pm",
@@ -438,7 +323,7 @@
   },
   {
    "id": "422eb8d98c2e",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
@@ -874,7 +759,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -1314,7 +1199,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -1707,7 +1592,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -2250,7 +2135,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -2913,7 +2798,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -3500,7 +3385,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -3694,6 +3579,28 @@
     "free"
    ],
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "08d7609ff65f",
+   "title": "Noon Live Concert- TBA",
+   "start": "2027-02-10T12:00",
+   "end": "2027-02-10T13:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "The University Union at Sacramento State 6000 J Street Sacramento, CA 95819-6017",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D214827305",
+   "image": "https://www.trumba.com/i/DgBn7384TtUDI6ktB7w6lpgm.jpg",
+   "cost": "Free",
+   "description": "DESCRIPTION More info to come. Stay tuned! EVENT TIME 12 pm EVENT LOCATION The University Union ADMISSION Free!!! All ages permitted.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "family",
+    "free",
+    "music"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "af70af1bd538",
@@ -3923,7 +3830,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -4389,7 +4296,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -4650,7 +4557,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
@@ -4870,7 +4777,7 @@
   },
   {
    "id": "3b89c902ada0",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
@@ -5072,7 +4979,7 @@
   },
   {
    "id": "570bb6469f15",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
@@ -5351,7 +5258,7 @@
   },
   {
    "id": "27c7e3eb2aba",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-20T08:00",
    "end": "2027-03-20T13:00",
    "all_day": false,
