@@ -1,25 +1,21 @@
 {
- "updated": "2026-12-22T06:09-08:00",
+ "updated": "2026-12-22T13:45-08:00",
  "baseline": "2026-11-27",
- "count": 267,
+ "count": 274,
  "source_counts": {
   "Fairytale Town": 29,
-  "Old Sacramento": 88,
+  "Old Sacramento": 93,
   "Historic Folsom": 42,
   "Downtown Davis": 45,
+  "Visit Davis": 19,
+  "Sacramento History Museum": 3,
   "Capital Stage": 42,
+  "Blue Line Arts": 6,
   "Placer County Fair": 0,
   "Sac State": 26,
-  "Ticketmaster": 0,
-  "Blue Line Arts": 5,
-  "Sacramento History Museum": 1,
-  "Visit Davis": 6
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Visit Davis",
-  "Sacramento History Museum",
-  "Blue Line Arts"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "43ae94cd6d15",
@@ -323,7 +319,7 @@
   },
   {
    "id": "422eb8d98c2e",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
@@ -759,7 +755,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -816,6 +812,26 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "815c8eaca897",
+   "title": "Monthly Family Activity Day | January",
+   "start": "2027-01-02T11:00",
+   "end": "2027-01-02T14:00",
+   "all_day": false,
+   "venue": "Blue Line Arts",
+   "address": "405 Vernon Street #100, Roseville, CA 95678",
+   "city": "Roseville",
+   "url": "https://www.bluelinearts.org/event/monthly-family-activity-day-january",
+   "image": "https://www.bluelinearts.org/wp-content/uploads/2023/10/1st-Saturday-January.jpg",
+   "cost": "",
+   "description": "Bring your family into the gallery for Monthly Family Activity Day to enjoy an art project as a family- drop-in arts and crafts activities are a great way for…",
+   "source": "Blue Line Arts",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "bce66792ad54",
@@ -1199,7 +1215,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -1592,7 +1608,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -2135,7 +2151,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -2798,7 +2814,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -3385,7 +3401,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -3423,6 +3439,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "85770d3380f3",
+   "title": "Monthly Family Activity Day | February",
+   "start": "2027-02-06T11:00",
+   "end": "2027-02-06T14:00",
+   "all_day": false,
+   "venue": "Blue Line Arts",
+   "address": "405 Vernon Street #100, Roseville, CA 95678",
+   "city": "Roseville",
+   "url": "https://www.bluelinearts.org/event/monthly-family-activity-day-february",
+   "image": "https://www.bluelinearts.org/wp-content/uploads/2023/10/1st-Saturday-February.jpg",
+   "cost": "",
+   "description": "Bring your family into the gallery for Monthly Family Activity Day to enjoy an art project as a family- drop-in arts and crafts activities are a great way for…",
+   "source": "Blue Line Arts",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "f503d801e55d",
@@ -3830,7 +3866,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -4296,7 +4332,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -4516,6 +4552,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ea8cec326e5e",
+   "title": "Philip Lindsay – Live Comedy",
+   "start": "2027-02-26T07:00",
+   "end": "2027-02-26T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/philip-lindsay-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-35.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "339ce99c72a7",
    "title": "Phillip Lindsay – Special Comedy Event",
    "start": "2027-02-26T19:00",
@@ -4534,6 +4590,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "c47558673341",
+   "title": "Philip Lindsay – Live Comedy",
+   "start": "2027-02-26T21:30",
+   "end": "2027-02-26T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/philip-lindsay-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-36.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "6d9598d67071",
@@ -4557,7 +4633,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
@@ -4597,6 +4673,26 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "9349a6572723",
+   "title": "Philip Lindsay – Live Comedy",
+   "start": "2027-02-27T19:00",
+   "end": "2027-02-27T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/philip-lindsay-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-37.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "e0b214091822",
    "title": "Phillip Lindsay – Special Comedy Event",
    "start": "2027-02-27T19:00",
@@ -4615,6 +4711,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8324877371b0",
+   "title": "Philip Lindsay – Live Comedy",
+   "start": "2027-02-27T21:30",
+   "end": "2027-02-27T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/philip-lindsay-live-comedy-4/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-38.jpg",
+   "cost": "",
+   "description": "Philip Lindsay is a middle school teacher, and viral content creator whose comedy is rooted in real life and relentlessly funny.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "2b2aa2f9c54d",
@@ -4777,7 +4893,7 @@
   },
   {
    "id": "3b89c902ada0",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
@@ -4979,7 +5095,7 @@
   },
   {
    "id": "570bb6469f15",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
@@ -5034,6 +5150,26 @@
    "source": "Old Sacramento",
    "tags": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "7e8e7ae59237",
+   "title": "Sacramento St. Patrick’s Day Alive After Five Cruise",
+   "start": "2027-03-13T18:00",
+   "end": "2027-03-13T19:30",
+   "all_day": false,
+   "venue": "",
+   "address": "",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/sacramento-st-patricks-day-alive-after-five-cruise/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-4.09.18-PM.jpg",
+   "cost": "",
+   "description": "Wear your green and join us aboard the Alive After Five Cruise for the ultimate happy hour on the water.",
+   "source": "Old Sacramento",
+   "tags": [
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "234acd2d23a6",
@@ -5258,7 +5394,7 @@
   },
   {
    "id": "27c7e3eb2aba",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-20T08:00",
    "end": "2027-03-20T13:00",
    "all_day": false,
