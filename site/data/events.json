@@ -1,163 +1,26 @@
 {
- "updated": "2026-12-22T13:45-08:00",
+ "updated": "2026-12-23T06:07-08:00",
  "baseline": "2026-11-27",
- "count": 274,
+ "count": 268,
  "source_counts": {
   "Fairytale Town": 29,
-  "Old Sacramento": 93,
+  "Old Sacramento": 92,
   "Historic Folsom": 42,
-  "Downtown Davis": 45,
-  "Visit Davis": 19,
-  "Sacramento History Museum": 3,
+  "Downtown Davis": 43,
   "Capital Stage": 42,
-  "Blue Line Arts": 6,
   "Placer County Fair": 0,
-  "Sac State": 26,
-  "Ticketmaster": 0
+  "Sac State": 24,
+  "Ticketmaster": 0,
+  "Blue Line Arts": 6,
+  "Sacramento History Museum": 1,
+  "Visit Davis": 6
  },
- "failed_sources": [],
+ "failed_sources": [
+  "Visit Davis",
+  "Sacramento History Museum",
+  "Blue Line Arts"
+ ],
  "events": [
-  {
-   "id": "43ae94cd6d15",
-   "title": "Mystery of the Christmas Star Planetarium Shows - 10am, 11:30am & 2:30pm",
-   "start": "2026-12-22T00:00",
-   "end": "2026-12-23T00:00",
-   "all_day": true,
-   "venue": "Sacramento State",
-   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175527",
-   "image": "https://www.trumba.com/i/DgDmrxsG1ApdXm6D4ipsYcpc.jpeg",
-   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
-   "description": "Come join us as we explore the fascinating field of astronomical transients.",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "a6d338080279",
-   "title": "Winter Workshop ll – Tote Bags & Handmade Cards",
-   "start": "2026-12-22T09:00",
-   "end": "2026-12-22T12:00",
-   "all_day": false,
-   "venue": "Blue Line Arts",
-   "address": "405 Vernon Street #100, Roseville, CA 95678",
-   "city": "Roseville",
-   "url": "https://www.bluelinearts.org/event/winter-workshop-ll-tote-bags-handmade-cards",
-   "image": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-ll-Tote-Bags-Handmade-Cards.jpg",
-   "cost": "",
-   "description": "Design a one-of-a-kind tote bag and matching holiday cards in this festive maker workshop!",
-   "source": "Blue Line Arts",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "51aec5b41c50",
-   "title": "Kid's Day at the Planetarium: Choose Your Own Astronomy Show",
-   "start": "2026-12-22T13:00",
-   "end": "2026-12-22T14:00",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Sacramento State Planetarium at the Ernest E Tschannen Science Complex goo.gl…",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215175587",
-   "image": "https://www.trumba.com/i/DgB5Yg9-V1ge-NERp3pTulGS.jpg",
-   "cost": "General Admission: $7 | Kids 12 and under: FREE (but must cl",
-   "description": "Have a budding astronomer in your house? Looking for something to do while school is out for winter break? How about a trip to the Sac State Planetarium?!",
-   "source": "Sac State",
-   "tags": [
-    "arts",
-    "family",
-    "free"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "id": "2b0fde939e94",
-   "title": "Holiday Passport",
-   "start": "2026-12-22T16:00",
-   "end": "2026-12-22T20:00",
-   "all_day": false,
-   "venue": "E Street Plaza",
-   "address": "",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/holiday-passport/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/holiday-passport-featured.jpg",
-   "cost": "Free",
-   "description": "Make an evening of it in Downtown Davis!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "free",
-    "holiday"
-   ],
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "d25d1cb0ddb8",
-   "title": "Wrapped with Care – Free Community Gift Wrapping",
-   "start": "2026-12-22T16:00",
-   "end": "2026-12-22T19:00",
-   "all_day": false,
-   "venue": "E Street Plaza",
-   "address": "",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/wrapped-with-care-free-community-gift-wrapping-3/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/wrapped-with-care-gift-wrapping.webp",
-   "cost": "",
-   "description": "A free community gift-wrapping station, presented by the City of Davis Parks & Community Services with Davis Downtown.",
-   "source": "Downtown Davis",
-   "tags": [
-    "free"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "e089327012f3",
-   "title": "The Ghost Writers of Christmas Past",
-   "start": "2026-12-22T18:00",
-   "end": "2026-12-22T20:30",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-22/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
-   "cost": "",
-   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "holiday"
-   ],
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "a10ba8f4d656",
-   "title": "Men's Basketball vs Pacific",
-   "start": "2026-12-22T19:00",
-   "end": "2026-12-22T21:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746830",
-   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
-   "cost": "$32-$47",
-   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-01"
-  },
   {
    "id": "a7a4e5bdc271",
    "title": "Winter Workshop lll – Trinket Box & Handmade Cards",
@@ -319,7 +182,7 @@
   },
   {
    "id": "422eb8d98c2e",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2026-12-26T08:00",
    "end": "2026-12-26T13:00",
    "all_day": false,
@@ -755,7 +618,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -1215,7 +1078,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -1608,7 +1471,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -2151,7 +2014,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -2814,7 +2677,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -3401,7 +3264,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -3680,6 +3543,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "e15fa01f3778",
+   "title": "Guest Artist: James Beauton, percussion",
+   "start": "2027-02-10T19:00",
+   "end": "2027-02-10T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215558751",
+   "image": "https://www.trumba.com/i/DgBwLsktJ4qV6cqgY5oX2mPJ.jpg",
+   "cost": "$15 general, $10 senior, $5 student",
+   "description": "Guest artist recital of James Beauton, faculty percussionist at San Francisco State University.",
+   "source": "Sac State",
+   "tags": [
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "08d6b031c500",
    "title": "Things That Are Round",
    "start": "2027-02-10T19:00",
@@ -3866,7 +3749,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -4332,7 +4215,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -4633,7 +4516,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
@@ -4893,7 +4776,7 @@
   },
   {
    "id": "3b89c902ada0",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
@@ -5095,7 +4978,7 @@
   },
   {
    "id": "570bb6469f15",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
@@ -5394,7 +5277,7 @@
   },
   {
    "id": "27c7e3eb2aba",
-   "title": "Davis Farmers Market",
+   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
    "start": "2027-03-20T08:00",
    "end": "2027-03-20T13:00",
    "all_day": false,
