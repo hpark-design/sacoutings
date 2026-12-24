@@ -1,82 +1,22 @@
 {
- "updated": "2026-12-23T22:26-08:00",
+ "updated": "2026-12-24T06:06-08:00",
  "baseline": "2026-11-27",
- "count": 268,
+ "count": 267,
  "source_counts": {
   "Fairytale Town": 29,
-  "Old Sacramento": 92,
+  "Old Sacramento": 91,
   "Historic Folsom": 42,
-  "Downtown Davis": 43,
+  "Downtown Davis": 42,
   "Visit Davis": 19,
-  "Sacramento History Museum": 2,
-  "Capital Stage": 42,
-  "Blue Line Arts": 5,
+  "Sacramento History Museum": 1,
+  "Capital Stage": 44,
+  "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 24,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "a7a4e5bdc271",
-   "title": "Winter Workshop lll – Trinket Box & Handmade Cards",
-   "start": "2026-12-23T09:00",
-   "end": "2026-12-23T12:00",
-   "all_day": false,
-   "venue": "Blue Line Arts",
-   "address": "405 Vernon Street #100, Roseville, CA 95678",
-   "city": "Roseville",
-   "url": "https://www.bluelinearts.org/event/winter-workshop-lll-trinket-box-handmade-cards",
-   "image": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-lll-Trinket-Box-Handmade-Cards.jpg",
-   "cost": "",
-   "description": "Get creative and make meaningful handmade gifts in this festive holiday workshop!",
-   "source": "Blue Line Arts",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-30"
-  },
-  {
-   "id": "808df205e900",
-   "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
-   "start": "2026-12-23T15:00",
-   "end": "2026-12-23T18:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-year-round-fresh-local-in-central-park-50th-anniversary-year-2-3-2/2026-12-23/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "The Davis Farmers Market continues every Wednesday in Central Park with new fall hours!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "9503ed127cf2",
-   "title": "The Ghost Writers of Christmas Past",
-   "start": "2026-12-23T18:00",
-   "end": "2026-12-23T20:30",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-ghost-writers-of-christmas-past/2026-12-23/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/Ghost-writers-TAM-bug-1111326.jpg",
-   "cost": "",
-   "description": "Step inside “A Christmas Carol” as five literary legends—Mary Shelley, Mark Twain, Edgar Allan Poe, Herman Melville, and Emily Dickinson—take turns rewriting…",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "holiday"
-   ],
-   "first_seen": "2026-12-11"
-  },
   {
    "id": "dcac1dff4bdd",
    "title": "Rudolf’s Christmas Party",
@@ -5391,6 +5331,47 @@
     "date-night"
    ],
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "2b226da94e32",
+   "title": "Wine Wednesday",
+   "start": "2027-03-24T18:00",
+   "end": "2027-03-24T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/wine-wednesday-13/2027-03-24/",
+   "image": "https://capstage.org/wp-content/uploads/2324-Wine-Wed-1080x1080-generic.png",
+   "cost": "",
+   "description": "@ Wine Wednesdays Join us on our patio from 6:00-7:00 pm for select Wednesday performances throughout the season for wine tasting from our season wine sponsor…",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "ddf5fead64eb",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-24T19:00",
+   "end": "2027-03-24T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-24/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-24"
   }
  ]
 }
