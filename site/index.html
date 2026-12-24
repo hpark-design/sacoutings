@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Browser safety policy: only this site's own scripts and Google Analytics may run; no inline scripts. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://*.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Explore 916 — Date nights &amp; family days around Sacramento</title>
   <meta name="description" content="Find things to do in Sacramento and nearby: date night ideas, family and kids events, free events, concerts, festivals and more. Updated daily.">
@@ -14,28 +16,12 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131313" media="(prefers-color-scheme: dark)">
-  <script>
-    // Apply a saved light/dark choice before the page draws, so it never flashes the wrong theme.
-    try { var t = localStorage.getItem("explore916:theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
-  </script>
+  <script src="head.js?v=1"></script>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=17">
-  <!-- Google Analytics (GA4). The tag only loads on the live domain, so local previews aren't counted. -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    if (location.hostname === "explore916.com") {
-      var ga = document.createElement("script");
-      ga.async = true;
-      ga.src = "https://www.googletagmanager.com/gtag/js?id=G-SXTX2GCQ88";
-      document.head.appendChild(ga);
-    }
-    gtag("js", new Date());
-    gtag("config", "G-SXTX2GCQ88");
-  </script>
 </head>
 <body>
   <header class="topbar">
@@ -136,6 +122,6 @@
   </nav>
 
   <script src="data/events.js"></script>
-  <script src="app.js?v=13"></script>
+  <script src="app.js?v=14"></script>
 </body>
 </html>

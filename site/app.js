@@ -87,13 +87,14 @@
   });
 
   // ---------- state (kept in the URL hash so views can be shared) ----------
+  const ROW_TITLES = ["Happening today", "Coming up this week", "This weekend", "Date night ideas", "Family days out", "Free things to do", "Just added"];
   const DEFAULTS = { topic: "", q: "", when: "", area: "", free: false, new: false, saved: false, title: "" };
   const state = { ...DEFAULTS, shown: PAGE };
   function readHash() {
     Object.assign(state, DEFAULTS, { shown: PAGE });
     const p = new URLSearchParams(location.hash.slice(1));
     state.topic = p.get("topic") || p.get("who") || (p.get("cats") || "").split(",")[0] || "";
-    if (!TOPIC[state.topic]) state.topic = "";
+    if (!Object.keys(TOPIC).includes(state.topic)) state.topic = "";
     state.q = p.get("q") || "";
     state.when = p.get("when") || "";
     if (state.when === "any") state.when = "";
@@ -101,7 +102,9 @@
     state.free = p.get("free") === "1";
     state.new = p.get("new") === "1";
     state.saved = p.get("saved") === "1";
-    state.title = p.get("title") || "";
+    // Only our own row headings are accepted, so a crafted link can't put its own words on the page.
+    const title = p.get("title") || "";
+    state.title = ROW_TITLES.includes(title) ? title : "";
   }
   function writeHash() {
     const p = new URLSearchParams();
@@ -169,7 +172,7 @@
     const link = (inner, cls) => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
     const badges = [isNewSince(e, addDays(today, -3)) ? '<span class="badge new">New</span>' : "", free ? '<span class="badge free">Free</span>' : ""].join("");
     return `<article class="card" data-id="${esc(e.id)}">
-      ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="ph" aria-hidden="true">${phIcon}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
+      ${link(`${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ""}<span class="ph" aria-hidden="true">${phIcon}</span>${badges ? `<span class="badges">${badges}</span>` : ""}`, "media")}
       <div class="info">
         <div class="title-row">
           <h3>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>
@@ -366,6 +369,8 @@
     const arrow = ev.target.closest(".arrow");
     if (arrow) { const t = arrow.closest(".row").querySelector(".track"); t.scrollBy({ left: +arrow.dataset.dir * t.clientWidth * 0.9 }); }
   });
+  // A photo that fails to load is removed, which reveals the placeholder icon behind it.
+  document.addEventListener("error", (ev) => { if (ev.target.matches && ev.target.matches(".media img")) ev.target.remove(); }, true);
   document.getElementById("home").addEventListener("scroll", (ev) => {
     const row = ev.target.closest && ev.target.closest(".row"); if (row) updateArrows(row);
   }, true);
