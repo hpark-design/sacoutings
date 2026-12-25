@@ -1,105 +1,24 @@
 {
- "updated": "2026-12-24T13:45-08:00",
+ "updated": "2026-12-25T05:57-08:00",
  "baseline": "2026-11-27",
- "count": 267,
+ "count": 266,
  "source_counts": {
-  "Fairytale Town": 29,
+  "Fairytale Town": 28,
   "Old Sacramento": 91,
-  "Historic Folsom": 42,
+  "Historic Folsom": 41,
   "Downtown Davis": 42,
-  "Capital Stage": 44,
+  "Sacramento History Museum": 1,
+  "Capital Stage": 45,
+  "Blue Line Arts": 4,
   "Placer County Fair": 0,
   "Sac State": 24,
   "Ticketmaster": 0,
-  "Sacramento History Museum": 1,
-  "Blue Line Arts": 4,
   "Visit Davis": 6
  },
  "failed_sources": [
-  "Visit Davis",
-  "Sacramento History Museum",
-  "Blue Line Arts"
+  "Visit Davis"
  ],
  "events": [
-  {
-   "id": "dcac1dff4bdd",
-   "title": "Rudolf’s Christmas Party",
-   "start": "2026-12-24T10:00",
-   "end": "2026-12-24T21:30",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/rudolfs-christmas-party/2026-12-24/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Rudolphs-Historic-Folsom-Christmas-Party.png",
-   "cost": "",
-   "description": "🦌 Rudolph’s Christmas Party at the Historic Folsom Ice Rink!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "781645305a98",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-24T11:00",
-   "end": "2026-12-24T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-8/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "2ccde8ad0085",
-   "title": "Thursday Night Market",
-   "start": "2026-12-24T17:30",
-   "end": "2026-12-24T20:30",
-   "all_day": false,
-   "venue": "Folsom Station Plaza",
-   "address": "915 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/thursday-night-market/2026-12-24/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
-   "cost": "",
-   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ead12c0524fe",
-   "title": "Trivia Night",
-   "start": "2026-12-24T18:00",
-   "end": "2026-12-24T20:00",
-   "all_day": false,
-   "venue": "Parliament Wine Lounge",
-   "address": "1001 2nd Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/trivianight/2026-12-24/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/08/ParliamentTrivia-scaled.jpg",
-   "cost": "",
-   "description": "Join us for an evening of wine and wit! Entry is free; reservations are recommended.",
-   "source": "Old Sacramento",
-   "tags": [
-    "food-drink",
-    "free"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "52f8f3e7f5eb",
    "title": "Rudolf’s Christmas Party",
@@ -5376,6 +5295,66 @@
     "date-night"
    ],
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "5b80ba7f998b",
+   "title": "Thursday Night Market",
+   "start": "2027-03-25T17:30",
+   "end": "2027-03-25T20:30",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/thursday-night-market/2027-03-25/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
+   "cost": "",
+   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "db29e381f93f",
+   "title": "Trivia Night",
+   "start": "2027-03-25T18:00",
+   "end": "2027-03-25T20:00",
+   "all_day": false,
+   "venue": "Parliament Wine Lounge",
+   "address": "1001 2nd Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/trivianight/2027-03-25/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/08/ParliamentTrivia-scaled.jpg",
+   "cost": "",
+   "description": "Join us for an evening of wine and wit! Entry is free; reservations are recommended.",
+   "source": "Old Sacramento",
+   "tags": [
+    "food-drink",
+    "free"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "4ee53616a7a1",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-25T19:00",
+   "end": "2027-03-25T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-25/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-25"
   }
  ]
 }
