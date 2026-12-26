@@ -1,42 +1,22 @@
 {
- "updated": "2026-12-25T13:43-08:00",
+ "updated": "2026-12-26T05:49-08:00",
  "baseline": "2026-11-27",
- "count": 266,
+ "count": 272,
  "source_counts": {
-  "Fairytale Town": 28,
-  "Old Sacramento": 91,
-  "Historic Folsom": 41,
+  "Fairytale Town": 27,
+  "Old Sacramento": 93,
+  "Historic Folsom": 40,
   "Downtown Davis": 42,
   "Visit Davis": 19,
   "Sacramento History Museum": 1,
-  "Capital Stage": 45,
+  "Capital Stage": 47,
   "Blue Line Arts": 4,
   "Placer County Fair": 0,
-  "Sac State": 24,
+  "Sac State": 27,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "52f8f3e7f5eb",
-   "title": "Rudolf’s Christmas Party",
-   "start": "2026-12-25T10:00",
-   "end": "2026-12-25T21:30",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/rudolfs-christmas-party/2026-12-25/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Rudolphs-Historic-Folsom-Christmas-Party.png",
-   "cost": "",
-   "description": "🦌 Rudolph’s Christmas Party at the Historic Folsom Ice Rink!",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "422eb8d98c2e",
    "title": "Davis Farmers Market",
@@ -614,10 +594,10 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "a99c4895a2cb",
+   "id": "20abfc8c3f0f",
    "title": "Ron Josol – Live Comedy",
-   "start": "2027-01-03T19:00",
-   "end": "2027-01-03T20:30",
+   "start": "2027-01-03T20:00",
+   "end": "2027-01-03T21:30",
    "all_day": false,
    "venue": "Laughs Unlimited",
    "address": "1207 Front Street",
@@ -631,7 +611,7 @@
     "comedy",
     "date-night"
    ],
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-26"
   },
   {
    "id": "c9ae5021ac45",
@@ -3440,6 +3420,27 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "f0a74231728c",
+   "title": "Reception for Recent Work by Sydney Ades",
+   "start": "2027-02-11T17:00",
+   "end": "2027-02-11T19:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207083698",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: Reception for Recent Work by Sydney Ades The R.W. & Joyce Witt Gallery is located in Kadema Hall.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "festivals",
+    "free"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "ec6fc5f45ae9",
    "title": "Thursday Night Market",
    "start": "2027-02-11T17:30",
@@ -3477,6 +3478,46 @@
     "food-drink"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ec595a2b39cb",
+   "title": "Men's Basketball vs UCSD",
+   "start": "2027-02-11T19:00",
+   "end": "2027-02-11T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746971",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "38b4b5a5191c",
+   "title": "New Millennium Series: Blake Pouliot and Henry Kramer",
+   "start": "2027-02-11T19:00",
+   "end": "2027-02-11T20:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Capistrano Concert Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D215178341",
+   "image": "https://www.trumba.com/i/DgDFuDFwZMZaANZd08CkLeKc.jpg",
+   "cost": "$40 general, $30 senior, $10 student",
+   "description": "BUY TICKETS >> Rising star Canadian violinist Blake Pouliot and close collaborator, American pianist Henry Kramer , recipient of an Avery Fisher Career Grant…",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "date-night",
+    "music"
+   ],
+   "first_seen": "2026-12-26"
   },
   {
    "id": "9dfa12d2a1bc",
@@ -5353,6 +5394,91 @@
     "date-night"
    ],
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "3e6a5440b891",
+   "title": "Beer Friday",
+   "start": "2027-03-26T18:00",
+   "end": "2027-03-26T19:00",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/beer-friday-7/2027-03-26/",
+   "image": "https://capstage.org/wp-content/uploads/2223-Beer-Fridays-square-calendar-logo.png",
+   "cost": "",
+   "description": "@ Beer Friday Beer Fridays at Capital Stage are beer tastings hosted by Oak Park Brewing Co. 6:00-7:00pm every 2nd Friday performance!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "273cffe45577",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-26T19:00",
+   "end": "2027-03-26T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-26/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "2eeab6efb14b",
+   "title": "Cody Woods – Live Comedy",
+   "start": "2027-03-26T19:00",
+   "end": "2027-03-26T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/cody-woods-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-6.jpg",
+   "cost": "",
+   "description": "Cody Woods was hand picked by Kevin Hart to showcase on Comedy Central and Sirius XM after Woods won a comedy competition with his resonating wit at a soul…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night",
+    "family",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "609b8fec68e0",
+   "title": "Cody Woods – Live Comedy",
+   "start": "2027-03-26T21:30",
+   "end": "2027-03-26T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/cody-woods-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-61.jpg",
+   "cost": "",
+   "description": "Cody Woods was hand picked by Kevin Hart to showcase on Comedy Central and Sirius XM after Woods won a comedy competition with his resonating wit at a soul…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night",
+    "family",
+    "food-drink"
+   ],
+   "first_seen": "2026-12-26"
   }
  ]
 }
