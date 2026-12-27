@@ -1,23 +1,21 @@
 {
- "updated": "2026-12-27T05:51-08:00",
+ "updated": "2026-12-27T13:40-08:00",
  "baseline": "2026-11-27",
  "count": 275,
  "source_counts": {
   "Fairytale Town": 28,
   "Old Sacramento": 93,
   "Historic Folsom": 39,
+  "Downtown Davis": 42,
   "Visit Davis": 19,
   "Sacramento History Museum": 1,
   "Capital Stage": 48,
   "Blue Line Arts": 5,
   "Placer County Fair": 0,
   "Sac State": 28,
-  "Ticketmaster": 0,
-  "Downtown Davis": 39
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Downtown Davis"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "90246d80dfcd",
@@ -337,19 +335,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "e31d510c126c",
+   "id": "00cde9ba13ee",
    "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-02/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-02/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -797,19 +795,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "4aa3fb3eeae6",
+   "id": "7fe499a54dc3",
    "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-09/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-09/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -1190,19 +1188,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "aa19741b39b5",
+   "id": "8d9ef82187b0",
    "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-16/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-16/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -1733,19 +1731,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "697c7c360fe0",
+   "id": "1bdeff36efa1",
    "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-23/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-23/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -2396,19 +2394,19 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "8b682781a189",
+   "id": "e5e6d152ebc8",
    "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-01-30/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-01-30/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -2983,19 +2981,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "7469dd190e3b",
+   "id": "31be6d36db8d",
    "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-06/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-06/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -3551,19 +3549,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "e58f3c43ee93",
+   "id": "07c9d7a37f87",
    "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-13/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-13/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4017,19 +4015,19 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "1a52893a453f",
+   "id": "a3bb42a84438",
    "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-20/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-20/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4318,19 +4316,19 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "bbc1d471efb2",
+   "id": "1c32bf2e5adb",
    "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-02-27/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-02-27/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4578,19 +4576,19 @@
    "first_seen": "2026-12-20"
   },
   {
-   "id": "1004a224d520",
+   "id": "3b89c902ada0",
    "title": "Davis Farmers Market",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-06/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-06/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -4780,19 +4778,19 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "2884a03f2c88",
+   "id": "570bb6469f15",
    "title": "Davis Farmers Market",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-13/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-13/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -5079,19 +5077,19 @@
    "first_seen": "2026-12-19"
   },
   {
-   "id": "c87b6fd92373",
+   "id": "27c7e3eb2aba",
    "title": "Davis Farmers Market",
    "start": "2027-03-20T08:00",
    "end": "2027-03-20T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-20/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-20/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
@@ -5386,19 +5384,19 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "199e54d69d88",
+   "id": "edac00b3a3b9",
    "title": "Davis Farmers Market",
    "start": "2027-03-27T08:00",
    "end": "2027-03-27T13:00",
    "all_day": false,
    "venue": "Central Park",
-   "address": "301 C Street",
+   "address": "301 C St.",
    "city": "Davis",
-   "url": "https://visitdavis.org/event/davis-farmers-market-88/2027-03-27/",
-   "image": "https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg",
+   "url": "https://davisdowntown.com/event/davis-farmers-market-every-saturday-from-8am-1pm/2027-03-27/",
+   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
    "cost": "",
-   "description": "Year-round at Central Park in downtown Davis, thousands gather each week to shop for what is grown, raised, and made locally at our markets.",
-   "source": "Visit Davis",
+   "description": "Experience the heart and soul of Davis every Saturday at the Davis Farmers Market in Central Park!",
+   "source": "Downtown Davis",
    "tags": [
     "food-drink",
     "markets"
