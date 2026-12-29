@@ -1,62 +1,22 @@
 {
- "updated": "2026-12-28T13:47-08:00",
+ "updated": "2026-12-29T12:46-08:00",
  "baseline": "2026-11-27",
  "count": 274,
  "source_counts": {
-  "Fairytale Town": 27,
-  "Old Sacramento": 93,
-  "Historic Folsom": 38,
-  "Downtown Davis": 41,
+  "Fairytale Town": 26,
+  "Old Sacramento": 92,
+  "Historic Folsom": 37,
+  "Downtown Davis": 40,
   "Visit Davis": 19,
   "Sacramento History Museum": 1,
   "Capital Stage": 50,
   "Blue Line Arts": 5,
   "Placer County Fair": 0,
-  "Sac State": 28,
+  "Sac State": 29,
   "Ticketmaster": 0
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "7233a1789535",
-   "title": "Cult Classics at the Varsity: The Good, the Bad and the Ugly",
-   "start": "2026-12-28T20:20",
-   "end": "2026-12-28T23:16",
-   "all_day": false,
-   "venue": "Varsity Theatre",
-   "address": "616 Second Street",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/cult-classics-at-the-varsity-the-good-the-bad-and-the-ugly-2/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/varsity-cult-classics-featured.jpg",
-   "cost": "$9",
-   "description": "Catch The Good, the Bad and the Ugly (1966, R, 2 hr 41 min) on the big screen as part of the Varsity Theatre’s Cult Classics series, with screenings on Sunday…",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "family"
-   ],
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "32a9059fe82c",
-   "title": "A Victorian Holiday in Historic Folsom – Photos at Santa’s Cottage",
-   "start": "2026-12-30T12:00",
-   "end": "2026-12-30T14:00",
-   "all_day": false,
-   "venue": "Folsom Station Plaza",
-   "address": "915 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/a-victorian-holiday-in-historic-folsom-photos-at-santas-cottage/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/12/1000028825.jpg",
-   "cost": "",
-   "description": "A Victorian Holiday in Historic Folsom Proudly sponsored by the Rotary Club of Historic Folsom.",
-   "source": "Historic Folsom",
-   "tags": [
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-12-11"
-  },
   {
    "id": "23464c3ff45e",
    "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
@@ -97,7 +57,7 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "397d6f65f66b",
+   "id": "396ba0925e89",
    "title": "The H8ted Eight – Live Comedy",
    "start": "2026-12-30T19:00",
    "end": "2026-12-30T20:30",
@@ -105,8 +65,8 @@
    "venue": "Laughs Unlimited",
    "address": "1207 Front Street",
    "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-h8ted-eight-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-10.jpg",
+   "url": "https://www.oldsacramento.com/event/the-h8ted-eight-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-101.jpg",
    "cost": "",
    "description": "Four comedy outlaws. Eight untested minutes. No safety net. Ever wonder where your favorite jokes begin?",
    "source": "Old Sacramento",
@@ -114,7 +74,7 @@
     "comedy",
     "date-night"
    ],
-   "first_seen": "2026-12-08"
+   "first_seen": "2026-12-29"
   },
   {
    "id": "49c222aedc37",
@@ -392,6 +352,27 @@
     "sports"
    ],
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "49af3f33ef3e",
+   "title": "Kalea McNeill – Live Comedy",
+   "start": "2027-01-02T21:30",
+   "end": "2027-01-02T23:00",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/kalea-mcneill-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-171.jpg",
+   "cost": "",
+   "description": "Kalea McNeill is an actor and stand-up comedian from the Bay Area.",
+   "source": "Old Sacramento",
+   "tags": [
+    "arts",
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-29"
   },
   {
    "id": "2cb5d4c0f93b",
@@ -3607,6 +3588,25 @@
     "holiday"
    ],
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "4ae8849ee4ff",
+   "title": "Men's Basketball vs UC Irvine",
+   "start": "2027-02-13T19:00",
+   "end": "2027-02-13T21:30",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746972",
+   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
+   "cost": "$32-$47",
+   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
+   "source": "Sac State",
+   "tags": [
+    "sports"
+   ],
+   "first_seen": "2026-12-29"
   },
   {
    "id": "a157748eb90b",
