@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:13-08:00",
+ "updated": "2026-12-30T17:42-08:00",
  "baseline": "2026-11-27",
  "count": 274,
  "source_counts": {
@@ -7,19 +7,15 @@
   "Old Sacramento": 92,
   "Historic Folsom": 37,
   "Downtown Davis": 40,
+  "Visit Davis": 19,
+  "Sacramento History Museum": 1,
   "Capital Stage": 50,
+  "Blue Line Arts": 5,
   "Placer County Fair": 0,
   "Sac State": 29,
-  "Ticketmaster": 0,
-  "Sacramento History Museum": 1,
-  "Blue Line Arts": 5,
-  "Visit Davis": 6
+  "Ticketmaster": 0
  },
- "failed_sources": [
-  "Visit Davis",
-  "Sacramento History Museum",
-  "Blue Line Arts"
- ],
+ "failed_sources": [],
  "events": [
   {
    "id": "23464c3ff45e",
@@ -239,7 +235,7 @@
   },
   {
    "id": "00cde9ba13ee",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
    "end": "2027-01-02T13:00",
    "all_day": false,
@@ -720,7 +716,7 @@
   },
   {
    "id": "7fe499a54dc3",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-09T08:00",
    "end": "2027-01-09T13:00",
    "all_day": false,
@@ -1113,7 +1109,7 @@
   },
   {
    "id": "8d9ef82187b0",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-16T08:00",
    "end": "2027-01-16T13:00",
    "all_day": false,
@@ -1656,7 +1652,7 @@
   },
   {
    "id": "1bdeff36efa1",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-23T08:00",
    "end": "2027-01-23T13:00",
    "all_day": false,
@@ -2319,7 +2315,7 @@
   },
   {
    "id": "e5e6d152ebc8",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-01-30T08:00",
    "end": "2027-01-30T13:00",
    "all_day": false,
@@ -2906,7 +2902,7 @@
   },
   {
    "id": "31be6d36db8d",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-06T08:00",
    "end": "2027-02-06T13:00",
    "all_day": false,
@@ -3474,7 +3470,7 @@
   },
   {
    "id": "07c9d7a37f87",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-13T08:00",
    "end": "2027-02-13T13:00",
    "all_day": false,
@@ -3959,7 +3955,7 @@
   },
   {
    "id": "a3bb42a84438",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-20T08:00",
    "end": "2027-02-20T13:00",
    "all_day": false,
@@ -4260,7 +4256,7 @@
   },
   {
    "id": "1c32bf2e5adb",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-02-27T08:00",
    "end": "2027-02-27T13:00",
    "all_day": false,
@@ -4520,7 +4516,7 @@
   },
   {
    "id": "3b89c902ada0",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-06T08:00",
    "end": "2027-03-06T13:00",
    "all_day": false,
@@ -4722,7 +4718,7 @@
   },
   {
    "id": "570bb6469f15",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-13T08:00",
    "end": "2027-03-13T13:00",
    "all_day": false,
@@ -5021,7 +5017,7 @@
   },
   {
    "id": "27c7e3eb2aba",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-20T08:00",
    "end": "2027-03-20T13:00",
    "all_day": false,
@@ -5328,7 +5324,7 @@
   },
   {
    "id": "edac00b3a3b9",
-   "title": "Davis Farmers Market – Every Saturday from 8am – 1pm",
+   "title": "Davis Farmers Market",
    "start": "2027-03-27T08:00",
    "end": "2027-03-27T13:00",
    "all_day": false,
