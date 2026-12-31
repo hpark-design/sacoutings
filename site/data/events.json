@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T17:42-08:00",
+ "updated": "2026-12-31T12:30-08:00",
  "baseline": "2026-11-27",
- "count": 274,
+ "count": 284,
  "source_counts": {
-  "Fairytale Town": 26,
-  "Old Sacramento": 92,
+  "Fairytale Town": 27,
+  "Old Sacramento": 102,
   "Historic Folsom": 37,
-  "Downtown Davis": 40,
+  "Downtown Davis": 38,
   "Visit Davis": 19,
   "Sacramento History Museum": 1,
-  "Capital Stage": 50,
+  "Capital Stage": 51,
   "Blue Line Arts": 5,
   "Placer County Fair": 0,
   "Sac State": 29,
@@ -17,65 +17,6 @@
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "23464c3ff45e",
-   "title": "Davis Farmers Market – Wednesday Evenings (50th Anniversary Year)",
-   "start": "2026-12-30T15:00",
-   "end": "2026-12-30T18:00",
-   "all_day": false,
-   "venue": "Central Park",
-   "address": "301 C St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/davis-farmers-market-year-round-fresh-local-in-central-park-50th-anniversary-year-2-3-2/2026-12-30/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/07/DFM-50.jpg",
-   "cost": "",
-   "description": "The Davis Farmers Market continues every Wednesday in Central Park with new fall hours!",
-   "source": "Downtown Davis",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "133bc36fb454",
-   "title": "KDRT Suds & Sounds Mixer",
-   "start": "2026-12-30T16:00",
-   "end": "2026-12-30T18:00",
-   "all_day": false,
-   "venue": "Armadillo Music",
-   "address": "207 F St",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/kdrt-suds-sounds-mixer/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/kdrt-suds-and-sounds.webp",
-   "cost": "",
-   "description": "Meet and greet KDRT DJs, volunteers, friends and fans. Pick some vinyl to spin and enjoy a beverage at the Bootleg Bar.",
-   "source": "Downtown Davis",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "396ba0925e89",
-   "title": "The H8ted Eight – Live Comedy",
-   "start": "2026-12-30T19:00",
-   "end": "2026-12-30T20:30",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/the-h8ted-eight-live-comedy-2/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-101.jpg",
-   "cost": "",
-   "description": "Four comedy outlaws. Eight untested minutes. No safety net. Ever wonder where your favorite jokes begin?",
-   "source": "Old Sacramento",
-   "tags": [
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-12-29"
-  },
   {
    "id": "49c222aedc37",
    "title": "Noon Year’s Eve!",
@@ -492,6 +433,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "662cc8dff2f2",
+   "title": "Bad Decisions Comedy Show",
+   "start": "2027-01-06T19:00",
+   "end": "2027-01-06T21:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/bad-decisions-comedy-show/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-321.jpg",
+   "cost": "",
+   "description": "Bad decisions make great stories—and even better comedy.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "798ba39b0f65",
@@ -951,6 +912,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "00f7d5941473",
+   "title": "Top Shelf Comedy",
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/top-shelf-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-381.jpg",
+   "cost": "",
+   "description": "Great drinks. Top shelf jokes. Join host Drew Shafer and some of Sacramento’s best comics for a night of signature sips and stand-up at Laughs Unlimited.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "e01c9efefc65",
    "title": "Ice Skating Classes",
    "start": "2027-01-14T16:00",
@@ -1026,6 +1007,26 @@
     "family"
    ],
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "a4e02eef348b",
+   "title": "Funny Meeting You Here – Live Comedy",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/funny-meeting-you-here-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-341.jpg",
+   "cost": "",
+   "description": "Meet new people. Share a table. Have a laugh.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "cb66421826c8",
@@ -1472,6 +1473,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "406b3e0edba4",
+   "title": "Laugh At First Sight – Live Comedy",
+   "start": "2027-01-20T19:00",
+   "end": "2027-01-20T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/laugh-at-first-sight-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-351.jpg",
+   "cost": "",
+   "description": "Bring a date or meet one.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "9120c0648829",
    "title": "Things That Are Round",
    "start": "2027-01-20T19:00",
@@ -1510,6 +1531,26 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "b61d48bb3e64",
+   "title": "Comedy Bingo Night – Live Comedy",
+   "start": "2027-01-21T19:00",
+   "end": "2027-01-21T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/comedy-bingo-night-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-39.jpg",
+   "cost": "",
+   "description": "Ever won a prize during a stand-up show? Now’s your chance!",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "ed5192948594",
@@ -2073,6 +2114,26 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "b885f33c72b0",
+   "title": "By All Means – Live Comedy",
+   "start": "2027-01-27T19:00",
+   "end": "2027-01-27T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/by-all-means-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-361.jpg",
+   "cost": "",
+   "description": "A local stand up competition hosted by Josh Means highlighting the up and coming talent in and around the Sacramento area.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "628537588217",
    "title": "Things That Are Round",
    "start": "2027-01-27T19:00",
@@ -2091,6 +2152,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "6f77f39a6a99",
+   "title": "Theme Week: Crayola Creativity",
+   "start": "2027-01-28T11:00",
+   "end": "2027-01-31T12:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/theme-week-crayola-creativity/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images.png",
+   "cost": "",
+   "description": "Join us for Crayola Creativity Week in the Story Center! There will be Story Time and guided crafts from January 28–31 at 11am!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "d392ba249efd",
@@ -2657,6 +2738,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "ea66672258fb",
+   "title": "We Own The Laughs – Live Comedy",
+   "start": "2027-02-03T19:00",
+   "end": "2027-02-03T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/we-own-the-laughs-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/GMoney3.jpg",
+   "cost": "",
+   "description": "We Own The Laughs Presents Andrew “G Money” Nunez Sacramento, get ready for a hilarious night of comedy, culture, and unforgettable entertainment as We Own The…",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "84c3be6fe46d",
@@ -4135,6 +4236,26 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "46f33e8e51dc",
+   "title": "By All Means – Live Comedy",
+   "start": "2027-02-24T19:00",
+   "end": "2027-02-24T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/by-all-means-live-comedy-2/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-362.jpg",
+   "cost": "",
+   "description": "A local stand up competition hosted by Josh Means highlighting the up and coming talent in and around the Sacramento area.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "3d84beb7f234",
    "title": "Thursday Night Market",
    "start": "2027-02-25T17:30",
@@ -4855,6 +4976,46 @@
    "first_seen": "2026-12-13"
   },
   {
+   "id": "76427bf91a7d",
+   "title": "Luz Pazos – Live Comedy",
+   "start": "2027-03-14T19:00",
+   "end": "2027-03-14T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/luz-pazos-live-comedy/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-241.jpg",
+   "cost": "",
+   "description": "Luz Pazos is a Peruvian-born stand-up comedian based in Los Angeles, known for her bold, razor-sharp, and unapologetically fearless comedy.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "eab75aa41cb7",
+   "title": "Tuesday Night Out – Live Comedy",
+   "start": "2027-03-16T19:00",
+   "end": "2027-03-16T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/tuesday-night-out-live-comedy-6/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-95.jpg",
+   "cost": "",
+   "description": "Your Tuesday plans just got funnier.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "11df22a6072d",
    "title": "Andy Warhol In Iran",
    "start": "2027-03-17T19:00",
@@ -5176,6 +5337,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "a34a45af3d0d",
+   "title": "By All Means – Live Comedy",
+   "start": "2027-03-24T19:00",
+   "end": "2027-03-24T20:30",
+   "all_day": false,
+   "venue": "Laughs Unlimited",
+   "address": "1207 Front Street",
+   "city": "Sacramento",
+   "url": "https://www.oldsacramento.com/event/by-all-means-live-comedy-3/",
+   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/12/data-363.jpg",
+   "cost": "",
+   "description": "A local stand up competition hosted by Josh Means highlighting the up and coming talent in and around the Sacramento area.",
+   "source": "Old Sacramento",
+   "tags": [
+    "comedy",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "5b80ba7f998b",
@@ -5524,6 +5705,26 @@
     "date-night"
    ],
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "97c017169352",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-03-31T19:00",
+   "end": "2027-03-31T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-03-31/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2026-12-31"
   }
  ]
 }
