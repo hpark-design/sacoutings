@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T12:30-08:00",
+ "updated": "2026-12-31T17:53-08:00",
  "baseline": "2026-11-27",
- "count": 284,
+ "count": 308,
  "source_counts": {
-  "Fairytale Town": 27,
+  "Fairytale Town": 50,
   "Old Sacramento": 102,
-  "Historic Folsom": 37,
+  "Historic Folsom": 38,
   "Downtown Davis": 38,
   "Visit Davis": 19,
   "Sacramento History Museum": 1,
@@ -175,6 +175,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "a88972a6e759",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-01T11:00",
+   "end": "2027-01-01T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-01/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "00cde9ba13ee",
    "title": "Davis Farmers Market",
    "start": "2027-01-02T08:00",
@@ -253,6 +272,25 @@
     "family"
    ],
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "5c8a8f9edd95",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-02T11:00",
+   "end": "2027-01-02T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-02/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "bce66792ad54",
@@ -334,6 +372,25 @@
     "family"
    ],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "a48cfacea7c0",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-03T11:00",
+   "end": "2027-01-03T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-03/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "20abfc8c3f0f",
@@ -455,6 +512,45 @@
    "first_seen": "2026-12-31"
   },
   {
+   "id": "84b5c8547a20",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-07T11:00",
+   "end": "2027-01-07T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-07/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "2e76fb03ef40",
+   "title": "Craft Time in the Story Center",
+   "start": "2027-01-07T14:30",
+   "end": "2027-01-07T15:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-7/2027-01-07/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thursday at 2:30pm in January for Craft Time! Craft time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "798ba39b0f65",
    "title": "Ice Skating Classes",
    "start": "2027-01-07T16:00",
@@ -571,6 +667,25 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "6c47c8a4f1df",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-08T11:00",
+   "end": "2027-01-08T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-08/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "d51d16ff8d26",
@@ -755,6 +870,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "a0ff98a04c9b",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-09T11:00",
+   "end": "2027-01-09T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-09/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "b6348433dfd4",
    "title": "Women's Basketball vs UC San Diego",
    "start": "2027-01-09T13:00",
@@ -832,6 +966,25 @@
     "family"
    ],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "7a2eaac56e35",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-10/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "1a35775f96d1",
@@ -928,6 +1081,45 @@
    "tags": [
     "comedy",
     "date-night"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "fe5922c5492a",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-14T11:00",
+   "end": "2027-01-14T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-14/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "29f5d551b7ab",
+   "title": "Craft Time in the Story Center",
+   "start": "2027-01-14T14:30",
+   "end": "2027-01-14T15:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-7/2027-01-14/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thursday at 2:30pm in January for Craft Time! Craft time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family"
    ],
    "first_seen": "2026-12-31"
   },
@@ -1067,6 +1259,25 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "dd70141e1323",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-15T11:00",
+   "end": "2027-01-15T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-15/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "340f819c9b4a",
    "title": "Mario Hodge – Live Comedy",
    "start": "2027-01-15T19:00",
@@ -1186,6 +1397,25 @@
     "family"
    ],
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "4cc94e8adf04",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-16T11:00",
+   "end": "2027-01-16T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-16/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "4899f980d37f",
@@ -1392,6 +1622,25 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "f3ec40283b45",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-17T11:00",
+   "end": "2027-01-17T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-17/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "fb58bb0bd6fe",
    "title": "Cult Classics at the Varsity: A Clockwork Orange",
    "start": "2027-01-18T00:00",
@@ -1513,6 +1762,45 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "da4ad4630f21",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-21T11:00",
+   "end": "2027-01-21T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-21/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "1025520f3e64",
+   "title": "Craft Time in the Story Center",
+   "start": "2027-01-21T14:30",
+   "end": "2027-01-21T15:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-7/2027-01-21/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thursday at 2:30pm in January for Craft Time! Craft time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "128d06968432",
    "title": "Thursday Night Market",
    "start": "2027-01-21T17:30",
@@ -1609,6 +1897,25 @@
     "family"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "f9e43f4eb66e",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-22T11:00",
+   "end": "2027-01-22T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-22/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "121bcbd03021",
@@ -1750,6 +2057,44 @@
     "family"
    ],
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "bb0ba75823e1",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-23T11:00",
+   "end": "2027-01-23T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-23/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "76b160ae6f8a",
+   "title": "Wedding Experience at Lake Natoma Inn",
+   "start": "2027-01-23T12:00",
+   "end": "2027-01-23T16:00",
+   "all_day": false,
+   "venue": "Lake Natomas Inn",
+   "address": "702 Gold Lake Drive",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/wedding-experience-at-lake-natoma-inn/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/12/Wedding-Open-House-Jan-2027_Page_1.png",
+   "cost": "",
+   "description": "Planning your dream wedding? Join Lake Natoma Inn for a special Wedding Experience Open House in the heart of Historic Folsom.",
+   "source": "Historic Folsom",
+   "tags": [
+    "outdoors"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "4c5c39b65edb",
@@ -1950,6 +2295,25 @@
     "family"
    ],
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "5fb454cb9f3a",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-24T11:00",
+   "end": "2027-01-24T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-24/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "1dad011595cd",
@@ -2154,6 +2518,25 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "04839631854b",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-28T11:00",
+   "end": "2027-01-28T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-28/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "6f77f39a6a99",
    "title": "Theme Week: Crayola Creativity",
    "start": "2027-01-28T11:00",
@@ -2166,6 +2549,26 @@
    "image": "https://www.fairytaletown.org/wp-content/uploads/2026/12/2027-Website-Calendar-Images.png",
    "cost": "",
    "description": "Join us for Crayola Creativity Week in the Story Center! There will be Story Time and guided crafts from January 28–31 at 11am!",
+   "source": "Fairytale Town",
+   "tags": [
+    "arts",
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "052d0b1d2dd8",
+   "title": "Craft Time in the Story Center",
+   "start": "2027-01-28T14:30",
+   "end": "2027-01-28T15:00",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/craft-time-in-the-story-center-7/2027-01-28/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-4.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thursday at 2:30pm in January for Craft Time! Craft time is free with park admission.",
    "source": "Fairytale Town",
    "tags": [
     "arts",
@@ -2315,6 +2718,25 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "b5fa5f51a38b",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-29T11:00",
+   "end": "2027-01-29T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-29/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "30d025ebc2c0",
    "title": "Bistro Nights at Upper Crust Baking Co.",
    "start": "2027-01-29T16:00",
@@ -2434,6 +2856,25 @@
     "markets"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "a39ffcb038eb",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-30T11:00",
+   "end": "2027-01-30T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-30/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "c03c805dbbc4",
@@ -2576,6 +3017,25 @@
     "date-night"
    ],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "06c07840bb2f",
+   "title": "Story Time in the Story Center",
+   "start": "2027-01-31T11:00",
+   "end": "2027-01-31T11:30",
+   "all_day": false,
+   "venue": "Fairytale Town",
+   "address": "3901 Land Park Drive",
+   "city": "Sacramento",
+   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-10/2027-01-31/",
+   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
+   "cost": "",
+   "description": "Join us in the Story Center every Thur – Sun in January for Story Time at 11am! Story time is free with park admission.",
+   "source": "Fairytale Town",
+   "tags": [
+    "family"
+   ],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "9b2d61923bb6",
