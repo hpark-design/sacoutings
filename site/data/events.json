@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T17:53-08:00",
+ "updated": "2027-01-01T12:51-08:00",
  "baseline": "2026-11-27",
- "count": 308,
+ "count": 304,
  "source_counts": {
-  "Fairytale Town": 50,
-  "Old Sacramento": 102,
-  "Historic Folsom": 38,
-  "Downtown Davis": 38,
+  "Fairytale Town": 49,
+  "Old Sacramento": 100,
+  "Historic Folsom": 37,
+  "Downtown Davis": 37,
   "Visit Davis": 19,
-  "Sacramento History Museum": 1,
-  "Capital Stage": 51,
+  "Sacramento History Museum": 0,
+  "Capital Stage": 53,
   "Blue Line Arts": 5,
   "Placer County Fair": 0,
   "Sac State": 29,
@@ -17,163 +17,6 @@
  },
  "failed_sources": [],
  "events": [
-  {
-   "id": "49c222aedc37",
-   "title": "Noon Year’s Eve!",
-   "start": "2026-12-31T10:00",
-   "end": "2026-12-31T13:00",
-   "all_day": false,
-   "venue": "Sacramento History Museum",
-   "address": "101 I Street",
-   "city": "Sacramento",
-   "url": "https://sachistorymuseum.org/event/noon-years-eve/",
-   "image": "https://sachistorymuseum.org/wp-content/uploads/2026/12/Noon_Years_Eve_1080x1080.png",
-   "cost": "$5",
-   "description": "",
-   "source": "Sacramento History Museum",
-   "tags": [],
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "070f91c492be",
-   "title": "Rockin’ New Year’s Eve at the Historic Folsom Ice Rink!",
-   "start": "2026-12-31T10:00",
-   "end": "2026-12-31T21:30",
-   "all_day": false,
-   "venue": "Historic Folsom Ice Rink",
-   "address": "905 Leidesdorff St #100",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/rockin-new-years-eve-at-the-historic-folsom-ice-rink/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Glamorous-New-Years-Eve-Ice-Rink-Poster.png",
-   "cost": "",
-   "description": "🎉 Rockin’ New Year’s Eve at the Historic Folsom Ice Rink!",
-   "source": "Historic Folsom",
-   "tags": [
-    "arts",
-    "family",
-    "holiday"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "73a2619a7b68",
-   "title": "Story Time in the Story Center",
-   "start": "2026-12-31T11:00",
-   "end": "2026-12-31T11:30",
-   "all_day": false,
-   "venue": "Fairytale Town",
-   "address": "3901 Land Park Drive",
-   "city": "Sacramento",
-   "url": "https://www.fairytaletown.org/calendar/story-time-in-the-story-center-9/",
-   "image": "https://www.fairytaletown.org/wp-content/uploads/2026/09/Website-Calendar-Images-623-x-265-px-2026-3.png",
-   "cost": "",
-   "description": "Join us in the Story Center every Thur – Sun in December for Story Time at 11am! Story time is free with park admission.",
-   "source": "Fairytale Town",
-   "tags": [
-    "family"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "1b44c6c7cc41",
-   "title": "Men's Basketball vs CSUN",
-   "start": "2026-12-31T13:00",
-   "end": "2026-12-31T15:30",
-   "all_day": false,
-   "venue": "Sacramento State",
-   "address": "Hornet Pavilion - accessed through Gate 2a at Hornet Stadium (located inside The Well) Map to the ticket office/stadium ",
-   "city": "Sacramento",
-   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D212746902",
-   "image": "https://www.trumba.com/i/DgD4MwXtgdRGnjPHlHTN292S.jpg",
-   "cost": "$32-$47",
-   "description": "All games held in the Hornet Pavilion , located within The Well at Sacramento State. PLEASE DO NOT ATTEMPT TO ENTER THROUGH THE WELL'S FRONT ENTRANCE.",
-   "source": "Sac State",
-   "tags": [
-    "sports"
-   ],
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "9f2487f02a04",
-   "title": "Thursday Night Market",
-   "start": "2026-12-31T17:30",
-   "end": "2026-12-31T20:30",
-   "all_day": false,
-   "venue": "Folsom Station Plaza",
-   "address": "915 Sutter Street",
-   "city": "Folsom",
-   "url": "https://historicfolsom.org/event/thursday-night-market/2026-12-31/",
-   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
-   "cost": "",
-   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
-   "source": "Historic Folsom",
-   "tags": [
-    "food-drink",
-    "markets"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "17db432e469c",
-   "title": "NYE @ Laughs Unlimited! – Live Comedy",
-   "start": "2026-12-31T19:30",
-   "end": "2026-12-31T21:00",
-   "all_day": false,
-   "venue": "Laughs Unlimited",
-   "address": "1207 Front Street",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/nye-laughs-unlimited-live-comedy/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/data-10.jpg",
-   "cost": "",
-   "description": "Kalea McNeill is an actor and stand-up comedian from the Bay Area.",
-   "source": "Old Sacramento",
-   "tags": [
-    "arts",
-    "comedy",
-    "date-night"
-   ],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "f0f4eea097ff",
-   "title": "Mumbo Gumbo New Year’s Eve",
-   "start": "2026-12-31T20:30",
-   "end": "2026-12-31T23:59",
-   "all_day": false,
-   "venue": "Davis Odd Fellows",
-   "address": "415 2nd St.",
-   "city": "Davis",
-   "url": "https://davisdowntown.com/event/mumbo-gumbo-new-years-eve/",
-   "image": "https://davisdowntown.com/wp-content/uploads/2026/12/mumbo-gumbo-nye-dance-party.webp",
-   "cost": "",
-   "description": "Ring in the new year with a dance party in the Upper Hall with the popular Mumbo Gumbo, playing soul, zydeco, blues, Cajun and country.",
-   "source": "Downtown Davis",
-   "tags": [
-    "arts",
-    "holiday"
-   ],
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "840cdeeae19f",
-   "title": "Sacramento New Year’s Eve Rock the Yacht Cruise",
-   "start": "2026-12-31T22:30",
-   "end": "2027-01-01T00:30",
-   "all_day": false,
-   "venue": "",
-   "address": "",
-   "city": "Sacramento",
-   "url": "https://www.oldsacramento.com/event/sacramento-new-years-eve-rock-the-yacht-cruise/",
-   "image": "https://www.oldsacramento.com/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-4.55.32-PM.jpg",
-   "cost": "",
-   "description": "Ring in the new year in style and countdown to midnight with a Sacramento New Year’s Eve Rock the Yacht Cruise on the Sacramento River.",
-   "source": "Old Sacramento",
-   "tags": [
-    "holiday",
-    "music"
-   ],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "a88972a6e759",
    "title": "Story Time in the Story Center",
@@ -4294,6 +4137,27 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "474d9b870c64",
+   "title": "Print Club Group Exhibition",
+   "start": "2027-02-16T12:00",
+   "end": "2027-02-19T16:00",
+   "all_day": false,
+   "venue": "Sacramento State",
+   "address": "R.W. & Joyce Witt Gallery, Kadema Hall",
+   "city": "Sacramento",
+   "url": "https://events.csus.edu/?trumbaEmbed=view%3Devent%26eventid%3D207083716",
+   "image": "https://www.trumba.com/i/DgDzYk2esW%2ArUbrBG3IlK82s.jpg",
+   "cost": "Free",
+   "description": "The Art Department and University Galleries presents: A Print Club Group Exhibition Reception: TBA The R.W. & Joyce Witt Gallery is located in Kadema Hall.",
+   "source": "Sac State",
+   "tags": [
+    "arts",
+    "festivals",
+    "free"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "5be13645168f",
    "title": "Tuesday Night Out – Live Comedy",
    "start": "2027-02-16T19:00",
@@ -6185,6 +6049,66 @@
     "date-night"
    ],
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "17bf0b6a65a8",
+   "title": "Thursday Night Market",
+   "start": "2027-04-01T17:30",
+   "end": "2027-04-01T20:30",
+   "all_day": false,
+   "venue": "Folsom Station Plaza",
+   "address": "915 Sutter Street",
+   "city": "Folsom",
+   "url": "https://historicfolsom.org/event/thursday-night-market/2027-04-01/",
+   "image": "https://historicfolsom.org/wp-content/uploads/2026/11/Untitled-October-21-2026-at-18.28.58-1.png",
+   "cost": "",
+   "description": "✨ Thursday Nights Just Got a Little More Magical in Historic Folsom!",
+   "source": "Historic Folsom",
+   "tags": [
+    "food-drink",
+    "markets"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "af9b984cb1c8",
+   "title": "Andy Warhol In Iran",
+   "start": "2027-04-01T19:00",
+   "end": "2027-04-01T21:00",
+   "all_day": false,
+   "venue": "Capital Stage Theatre",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/andy-warhol-in-iran/2027-04-01/",
+   "image": "https://capstage.org/wp-content/uploads/WARHOL-logo-w-title-1080x1080-1.png",
+   "cost": "",
+   "description": "@ Andy Warhol In Iran by Brent Askari Directed by Benjamin T.",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2027-01-01"
+  },
+  {
+   "id": "f8a5f62243ac",
+   "title": "CapChat",
+   "start": "2027-04-01T21:00",
+   "end": "2027-04-01T21:30",
+   "all_day": false,
+   "venue": "Capital Stage",
+   "address": "2215 J Street",
+   "city": "Sacramento",
+   "url": "https://capstage.org/events/capchat-32/2027-04-01/",
+   "image": "https://capstage.org/wp-content/uploads/1920-Capchat-logo-flipped-red.png",
+   "cost": "",
+   "description": "@ CapChat CapChats – Join Capital Stage staff and artists in discussion immediately following select performances of each production!",
+   "source": "Capital Stage",
+   "tags": [
+    "arts",
+    "date-night"
+   ],
+   "first_seen": "2027-01-01"
   }
  ]
 }
